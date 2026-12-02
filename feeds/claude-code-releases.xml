@@ -6,7 +6,29 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 18:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.334</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.334</link>
+      <guid isPermaLink="false">v2.1.334</guid>
+      <pubDate>Tue, 01 Dec 2026 22:12:28 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code99239) (anthropics/claude-code107237)
+- Windows: Added /desktop and claude --desktop on Arm computers
+- Added an Auto-compact window</description>
+    </item>
+    <item>
+      <title>v2.1.333</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.333</link>
+      <guid isPermaLink="false">v2.1.333</guid>
+      <pubDate>Mon, 30 Nov 2026 22:30:49 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository&apos;s default branch
+- Added the ability for Claude to stop one running agent of a workflow while the others continue
+- Gateway: Added error.details.errorcode: spendlimitreached to th</description>
+    </item>
     <item>
       <title>v2.1.332</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.332</link>
@@ -498,27 +520,6 @@
       <category>claude-code-releases</category>
       <description>What&apos;s changed
 - Fixed every request failing with 400 … Input tag &apos;advisor20260301&apos; when ANTHROPICBASEURL points at a proxy or gateway (2.1.275 regression)</description>
-    </item>
-    <item>
-      <title>v2.1.275</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.275</link>
-      <guid isPermaLink="false">v2.1.275</guid>
-      <pubDate>Thu, 17 Sep 2026 22:33:17 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added the signed-in account to Claude apps gateway sign-in: when the gateway names it, you confirm it before the credential is saved, and /status shows it
-- Added a send-now key (ctrl+enter, or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages at once; se</description>
-    </item>
-    <item>
-      <title>v2.1.274</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.274</link>
-      <guid isPermaLink="false">v2.1.274</guid>
-      <pubDate>Thu, 17 Sep 2026 00:12:02 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added a visible warning when memory usage is critical, with steps to free memory or restart safely
-- Added CLAUDECODEMCPSTARTUPWAITMS to bound how long the first non-interactive turn waits for connecting MCP servers (0 = don&apos;t wait)
-- Added effort attribute to the claudecode.llmrequ</description>
     </item>
   </channel>
 </rss>

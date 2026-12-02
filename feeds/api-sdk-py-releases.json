@@ -5,9 +5,31 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-11-30T18:41:02.362Z",
+  "generated": "2026-12-02T01:35:07.059Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "v2.16.0",
+      "title": "v2.16.0",
+      "date": "2026-12-01T16:38:55Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "snippet": "Features\n api: add support for Claude Managed Agents on Amazon Bedrock\n api: add the storagenotready error code\n tools: add maxconcurrentcalls to the session tool runner and the environment worker\n  With a value above 1, or None for no limit, the calls of different session threads run concurrently. ",
+      "source": "api-sdk-py-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK Python Releases",
+      "uniqueKey": "v2.16.0|api-sdk-py-releases"
+    },
+    {
+      "id": "v2.15.0",
+      "title": "v2.15.0",
+      "date": "2026-11-30T19:30:21Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "snippet": "Features\n api: add apikeyrequesterunconfirmed error code to the Admin API\n api: add error codes for cost report size limits\n api: add the userprofilecleared error code to workspace updates\n Bug Fixes\n client: tighten argument checks in structured output helpers\n credentials: refresh after a 401 even",
+      "source": "api-sdk-py-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK Python Releases",
+      "uniqueKey": "v2.15.0|api-sdk-py-releases"
+    },
     {
       "id": "v2.14.0",
       "title": "v2.14.0",
@@ -535,28 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Anthropic SDK Python Releases",
       "uniqueKey": "v0.115.1|api-sdk-py-releases"
-    },
-    {
-      "id": "v0.115.0",
-      "title": "v0.115.0",
-      "date": "2026-06-30T19:47:18Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.115.0",
-      "snippet": "0.115.0 (2026-06-30)\nFull Changelog: v0.114.0...v0.115.0\n Features\n api: add support for Managed Agents event delta streaming, agent overrides, reverse pagination, vault credential injection scoping, and agent and deployment webhook events (8c23f7e)",
-      "source": "api-sdk-py-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK Python Releases",
-      "uniqueKey": "v0.115.0|api-sdk-py-releases"
-    },
-    {
-      "id": "v0.114.0",
-      "title": "v0.114.0",
-      "date": "2026-06-30T17:48:39Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.114.0",
-      "snippet": "0.114.0 (2026-06-30)\nFull Changelog: v0.113.0...v0.114.0\n Features\n api: add support for claude-sonnet-5 (b893033)\n Bug Fixes\n agenttoolset: allow absolute paths that resolve inside workdir (121) (0105529)",
-      "source": "api-sdk-py-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK Python Releases",
-      "uniqueKey": "v0.114.0|api-sdk-py-releases"
     }
   ]
 }

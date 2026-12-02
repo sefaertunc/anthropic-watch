@@ -5,9 +5,64 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-11-30T18:41:02.360Z",
+  "generated": "2026-12-02T01:35:07.056Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "bedrock-sdk-v1.2.0",
+      "title": "bedrock-sdk-v1.2.0",
+      "date": "2026-12-01T16:39:23Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
+      "snippet": "Features\n api: add support for Claude Managed Agents on Amazon Bedrock",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "bedrock-sdk-v1.2.0|api-sdk-ts-releases"
+    },
+    {
+      "id": "sdk-v1.16.0",
+      "title": "sdk-v1.16.0",
+      "date": "2026-12-01T16:39:20Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
+      "snippet": "Features\n api: add support for Claude Managed Agents on Amazon Bedrock\n api: add the storagenotready error code\n tools: add maxConcurrentCalls to the session tool runner and the environment worker\n  With a value above 1, or null for no limit, the calls of different session threads run concurrently. ",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "sdk-v1.16.0|api-sdk-ts-releases"
+    },
+    {
+      "id": "bedrock-sdk-v1.1.4",
+      "title": "bedrock-sdk-v1.1.4",
+      "date": "2026-11-30T19:30:42Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
+      "snippet": "Bug Fixes\n bedrock: refuse the Admin API with a clear error\n  organization is no longer on the type of AnthropicBedrock['beta'], and reading it throws an AnthropicError.",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "bedrock-sdk-v1.1.4|api-sdk-ts-releases"
+    },
+    {
+      "id": "vertex-sdk-v1.1.4",
+      "title": "vertex-sdk-v1.1.4",
+      "date": "2026-11-30T19:30:38Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+      "snippet": "Bug Fixes\n vertex: refuse the Admin API with a clear error\n  organization is no longer on the type of AnthropicVertex['beta'], and reading it throws an AnthropicError.",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "vertex-sdk-v1.1.4|api-sdk-ts-releases"
+    },
+    {
+      "id": "sdk-v1.15.0",
+      "title": "sdk-v1.15.0",
+      "date": "2026-11-30T19:30:35Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "snippet": "Features\n api: add apikeyrequesterunconfirmed error code to the Admin API\n api: add error codes for cost report size limits\n api: add the userprofilecleared error code to workspace updates\n Chores\n api: remove retired Claude Sonnet 4.5 models\n docs: clarify which speed needs the fast mode beta heade",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "sdk-v1.15.0|api-sdk-ts-releases"
+    },
     {
       "id": "sdk-v1.14.0",
       "title": "sdk-v1.14.0",
@@ -502,61 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Anthropic SDK TypeScript Releases",
       "uniqueKey": "sdk-v0.135.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "google-cloud-sdk-v0.1.0",
-      "title": "google-cloud-sdk-v0.1.0",
-      "date": "2026-10-14T17:13:24Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v0.1.0",
-      "snippet": "Features\n api: add executionidentity to Managed Agents agents\n client: add native support for OpenTelemetry tracing\n  If your app registers a global tracer provider, the SDK will create spans with it after upgrading, and they'll be exported with the rest of your traces. Requests will also get trace ",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "google-cloud-sdk-v0.1.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "aws-sdk-v0.8.0",
-      "title": "aws-sdk-v0.8.0",
-      "date": "2026-10-14T17:13:22Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v0.8.0",
-      "snippet": "Features\n api: add executionidentity to Managed Agents agents\n client: add native support for OpenTelemetry tracing\n  If your app registers a global tracer provider, the SDK will create spans with it after upgrading, and they'll be exported with the rest of your traces. Requests will also get trace ",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "aws-sdk-v0.8.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "foundry-sdk-v0.6.0",
-      "title": "foundry-sdk-v0.6.0",
-      "date": "2026-10-14T17:13:19Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v0.6.0",
-      "snippet": "Features\n api: add executionidentity to Managed Agents agents\n client: add native support for OpenTelemetry tracing\n  If your app registers a global tracer provider, the SDK will create spans with it after upgrading, and they'll be exported with the rest of your traces. Requests will also get trace ",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "foundry-sdk-v0.6.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "bedrock-sdk-v0.35.0",
-      "title": "bedrock-sdk-v0.35.0",
-      "date": "2026-10-14T17:13:16Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v0.35.0",
-      "snippet": "Features\n api: add executionidentity to Managed Agents agents\n client: add native support for OpenTelemetry tracing\n  If your app registers a global tracer provider, the SDK will create spans with it after upgrading, and they'll be exported with the rest of your traces. Requests will also get trace ",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "bedrock-sdk-v0.35.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "vertex-sdk-v0.21.0",
-      "title": "vertex-sdk-v0.21.0",
-      "date": "2026-10-14T17:13:14Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v0.21.0",
-      "snippet": "Features\n api: add executionidentity to Managed Agents agents\n client: add native support for OpenTelemetry tracing\n  If your app registers a global tracer provider, the SDK will create spans with it after upgrading, and they'll be exported with the rest of your traces. Requests will also get trace ",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "vertex-sdk-v0.21.0|api-sdk-ts-releases"
     }
   ]
 }

@@ -6,7 +6,33 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 18:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <item>
+      <title>v2.16.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0</link>
+      <guid isPermaLink="false">v2.16.0</guid>
+      <pubDate>Tue, 01 Dec 2026 16:38:55 GMT</pubDate>
+      <category>api-sdk-py-releases</category>
+      <description>Features
+ api: add support for Claude Managed Agents on Amazon Bedrock
+ api: add the storagenotready error code
+ tools: add maxconcurrentcalls to the session tool runner and the environment worker
+  With a value above 1, or None for no limit, the calls of different session threads run concurrently. </description>
+    </item>
+    <item>
+      <title>v2.15.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0</link>
+      <guid isPermaLink="false">v2.15.0</guid>
+      <pubDate>Mon, 30 Nov 2026 19:30:21 GMT</pubDate>
+      <category>api-sdk-py-releases</category>
+      <description>Features
+ api: add apikeyrequesterunconfirmed error code to the Admin API
+ api: add error codes for cost report size limits
+ api: add the userprofilecleared error code to workspace updates
+ Bug Fixes
+ client: tighten argument checks in structured output helpers
+ credentials: refresh after a 401 even</description>
+    </item>
     <item>
       <title>v2.14.0</title>
       <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0</link>
@@ -641,30 +667,6 @@ Full Changelog: v0.115.1...v0.116.0
 Full Changelog: v0.115.0...v0.115.1
  Chores
  api: remove some nonfunctional types from the SDKs (5e7c431)</description>
-    </item>
-    <item>
-      <title>v0.115.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.115.0</link>
-      <guid isPermaLink="false">v0.115.0</guid>
-      <pubDate>Tue, 30 Jun 2026 19:47:18 GMT</pubDate>
-      <category>api-sdk-py-releases</category>
-      <description>0.115.0 (2026-06-30)
-Full Changelog: v0.114.0...v0.115.0
- Features
- api: add support for Managed Agents event delta streaming, agent overrides, reverse pagination, vault credential injection scoping, and agent and deployment webhook events (8c23f7e)</description>
-    </item>
-    <item>
-      <title>v0.114.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v0.114.0</link>
-      <guid isPermaLink="false">v0.114.0</guid>
-      <pubDate>Tue, 30 Jun 2026 17:48:39 GMT</pubDate>
-      <category>api-sdk-py-releases</category>
-      <description>0.114.0 (2026-06-30)
-Full Changelog: v0.113.0...v0.114.0
- Features
- api: add support for claude-sonnet-5 (b893033)
- Bug Fixes
- agenttoolset: allow absolute paths that resolve inside workdir (121) (0105529)</description>
     </item>
   </channel>
 </rss>

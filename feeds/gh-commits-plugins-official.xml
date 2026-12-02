@@ -6,7 +6,39 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 18:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #7259 from anthropics/bump/aws-startup-advisor</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499</link>
+      <guid isPermaLink="false">5b63c10</guid>
+      <pubDate>Tue, 01 Dec 2026 22:38:40 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>bump(aws-startup-advisor): b310d1c4 → ac9c3f9e</description>
+    </item>
+    <item>
+      <title>Merge pull request #7258 from anthropics/scan-plugins-review-in-parts</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/ced2fd37d768999db82a2f95fe90ea8c0e8cc34b</link>
+      <guid isPermaLink="false">ced2fd3</guid>
+      <pubDate>Tue, 01 Dec 2026 22:05:27 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>scan-plugins: review large plugins in parts</description>
+    </item>
+    <item>
+      <title>scan-plugins: pin the version that reviews large plugins in parts</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/903c81b780fce8e1fb3bd7bddf8f3011983161fa</link>
+      <guid isPermaLink="false">903c81b</guid>
+      <pubDate>Tue, 01 Dec 2026 21:58:13 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Co-authored-by: jordanecker &lt;jordanecker@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>Remove convex plugin (#7238)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938</link>
+      <guid isPermaLink="false">d9e78ca</guid>
+      <pubDate>Tue, 01 Dec 2026 01:16:56 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Removes the convex entry from the marketplace. Maps the name to null in renames, because convex-backend still points to it.  Co-authored-by: abibbs-ant &lt;222481445+abibbs-ant@users.noreply.github.com&gt;</description>
+    </item>
     <item>
       <title>Merge pull request #7224 from anthropics/claude-security-v0.13.1</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/0fbfda5a91f4adc311daca25acc99132f40f0b6e</link>
@@ -374,38 +406,6 @@
       <pubDate>Fri, 13 Nov 2026 15:24:22 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>Close every pull request opened by a non-member</description>
-    </item>
-    <item>
-      <title>Merge pull request #7096 from anthropics/bump/crowdstrike-falcon-foundry</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/34bbc04912d2827b63e39ad3c48da6ede6fbf45c</link>
-      <guid isPermaLink="false">34bbc04</guid>
-      <pubDate>Fri, 13 Nov 2026 15:24:00 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>bump(crowdstrike-falcon-foundry): 61572f38 → 90082f82</description>
-    </item>
-    <item>
-      <title>Merge pull request #7094 from anthropics/mhegazy/sg-bump-2020</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/f75f5b25ae94f4332be4ff5f18435741d2589bdb</link>
-      <guid isPermaLink="false">f75f5b2</guid>
-      <pubDate>Fri, 13 Nov 2026 00:10:35 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: bump version to 2.0.20</description>
-    </item>
-    <item>
-      <title>Merge pull request #7093 from anthropics/mhegazy/sg-ordinary-checkouts</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/ca69627d20f9c42ae6d10ae2aee8f3226d9e2e02</link>
-      <guid isPermaLink="false">ca69627</guid>
-      <pubDate>Fri, 13 Nov 2026 00:10:24 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: only run git in ordinary checkouts</description>
-    </item>
-    <item>
-      <title>Keep git out of folders without a .git entry on older git versions</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/141a7256071c54e00afaee4c9f6455ed745be841</link>
-      <guid isPermaLink="false">141a725</guid>
-      <pubDate>Thu, 12 Nov 2026 22:18:36 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Git before 2.38 has no safe.bareRepository. Check before the prompt and Stop hooks run git, following the same search git uses to find a repository, and let a work tree kept elsewhere through core.worktree through.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
     </item>
   </channel>
 </rss>

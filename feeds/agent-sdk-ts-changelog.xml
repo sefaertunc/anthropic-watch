@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 18:41:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <item>
+      <title>0.3.334</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.334</guid>
+      <pubDate>Wed, 02 Dec 2026 01:34:17 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Added durationms to tasknotification for shell commands: how long the command ran
+- Added consumertermsreviewinterminal and consumertermsacceptonweb to startupfailurereason, for a start that ends because the updated Consumer Terms wait for an answer
+- Added oldcelltype to NotebookEdit tool results</description>
+    </item>
     <item>
       <title>0.3.332</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -458,15 +468,6 @@
       <description>- Added resultindex to result messages: the result&apos;s position in delivery order within the run, from 0
 - Added localcommand to the result message of a turn that ran a slash command without entering the model loop, carrying the command&apos;s name
 - Added holdoncacheimpact to the reloadplugins control req</description>
-    </item>
-    <item>
-      <title>0.3.267</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.267</guid>
-      <pubDate>Thu, 10 Sep 2026 10:52:35 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Added getCcrEvent(query, message) and getSseLastSequenceNum(query) to the browser SDK&apos;s SSE transport, plus fromSequenceNum, onCatchUpTruncated and onDeliveryUpdate SSE options
-- Changed systemPrompt recording to default on for custom prompts and appends (a mid-session prompt change takes effect a</description>
     </item>
   </channel>
 </rss>

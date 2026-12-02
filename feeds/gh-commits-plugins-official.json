@@ -5,9 +5,53 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-11-30T18:41:02.380Z",
+  "generated": "2026-12-02T01:35:07.071Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "5b63c10",
+      "title": "Merge pull request #7259 from anthropics/bump/aws-startup-advisor",
+      "date": "2026-12-01T22:38:40Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499",
+      "snippet": "bump(aws-startup-advisor): b310d1c4 → ac9c3f9e",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "5b63c10|gh-commits-plugins-official"
+    },
+    {
+      "id": "ced2fd3",
+      "title": "Merge pull request #7258 from anthropics/scan-plugins-review-in-parts",
+      "date": "2026-12-01T22:05:27Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/ced2fd37d768999db82a2f95fe90ea8c0e8cc34b",
+      "snippet": "scan-plugins: review large plugins in parts",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "ced2fd3|gh-commits-plugins-official"
+    },
+    {
+      "id": "903c81b",
+      "title": "scan-plugins: pin the version that reviews large plugins in parts",
+      "date": "2026-12-01T21:58:13Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/903c81b780fce8e1fb3bd7bddf8f3011983161fa",
+      "snippet": "Co-authored-by: jordanecker <jordanecker@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "903c81b|gh-commits-plugins-official"
+    },
+    {
+      "id": "d9e78ca",
+      "title": "Remove convex plugin (#7238)",
+      "date": "2026-12-01T01:16:56Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938",
+      "snippet": "Removes the convex entry from the marketplace. Maps the name to null in renames, because convex-backend still points to it.  Co-authored-by: abibbs-ant <222481445+abibbs-ant@users.noreply.github.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "d9e78ca|gh-commits-plugins-official"
+    },
     {
       "id": "0fbfda5",
       "title": "Merge pull request #7224 from anthropics/claude-security-v0.13.1",
@@ -513,50 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "a4a813d|gh-commits-plugins-official"
-    },
-    {
-      "id": "34bbc04",
-      "title": "Merge pull request #7096 from anthropics/bump/crowdstrike-falcon-foundry",
-      "date": "2026-11-13T15:24:00Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/34bbc04912d2827b63e39ad3c48da6ede6fbf45c",
-      "snippet": "bump(crowdstrike-falcon-foundry): 61572f38 → 90082f82",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "34bbc04|gh-commits-plugins-official"
-    },
-    {
-      "id": "f75f5b2",
-      "title": "Merge pull request #7094 from anthropics/mhegazy/sg-bump-2020",
-      "date": "2026-11-13T00:10:35Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/f75f5b25ae94f4332be4ff5f18435741d2589bdb",
-      "snippet": "security-guidance: bump version to 2.0.20",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "f75f5b2|gh-commits-plugins-official"
-    },
-    {
-      "id": "ca69627",
-      "title": "Merge pull request #7093 from anthropics/mhegazy/sg-ordinary-checkouts",
-      "date": "2026-11-13T00:10:24Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/ca69627d20f9c42ae6d10ae2aee8f3226d9e2e02",
-      "snippet": "security-guidance: only run git in ordinary checkouts",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "ca69627|gh-commits-plugins-official"
-    },
-    {
-      "id": "141a725",
-      "title": "Keep git out of folders without a .git entry on older git versions",
-      "date": "2026-11-12T22:18:36Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/141a7256071c54e00afaee4c9f6455ed745be841",
-      "snippet": "Git before 2.38 has no safe.bareRepository. Check before the prompt and Stop hooks run git, following the same search git uses to find a repository, and let a work tree kept elsewhere through core.worktree through.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "141a725|gh-commits-plugins-official"
     }
   ]
 }
