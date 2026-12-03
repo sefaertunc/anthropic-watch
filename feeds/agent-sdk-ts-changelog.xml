@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <item>
+      <title>0.3.335</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.335</guid>
+      <pubDate>Thu, 03 Dec 2026 06:32:20 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Added the Interrupt hook event and InterruptHookInput type
+- Added utilizationprecise to the getusage response&apos;s rate-limit windows and modelscoped rows: the same percentage to one decimal place, when the server sends it
+- Changed the Agent tool&apos;s tooluseresult so content no longer opens with the </description>
+    </item>
     <item>
       <title>0.3.334</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -458,16 +468,6 @@
       <description>- Changed usermessageuuid, usermessageuuids and resumereason to be stamped on a turn&apos;s first complete assistant message as well as its first stream event when partial messages are on
 - Fixed result.permissiondenials omitting Read, Edit and Write calls blocked by a path-scoped deny rule
 - Fixed inter</description>
-    </item>
-    <item>
-      <title>0.3.268</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.268</guid>
-      <pubDate>Fri, 11 Sep 2026 10:49:24 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Added resultindex to result messages: the result&apos;s position in delivery order within the run, from 0
-- Added localcommand to the result message of a turn that ran a slash command without entering the model loop, carrying the command&apos;s name
-- Added holdoncacheimpact to the reloadplugins control req</description>
     </item>
   </channel>
 </rss>

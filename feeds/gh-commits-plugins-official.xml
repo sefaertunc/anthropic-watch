@@ -6,7 +6,15 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 01:35:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #7250 from anthropics/code-modernization-1.2.0</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/9555ab2ea7f859f614e6302923fc9a4b559c3f99</link>
+      <guid isPermaLink="false">9555ab2</guid>
+      <pubDate>Wed, 02 Dec 2026 03:39:02 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>code-modernization: choose rule-extraction depth, and smaller shards</description>
+    </item>
     <item>
       <title>Merge pull request #7259 from anthropics/bump/aws-startup-advisor</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499</link>
@@ -30,6 +38,14 @@
       <pubDate>Tue, 01 Dec 2026 21:58:13 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>Co-authored-by: jordanecker &lt;jordanecker@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>code-modernization: choose rule-extraction depth and approve a number of agents</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/6f410661a18fefb6768fe37f5f6ffc599204eb10</link>
+      <guid isPermaLink="false">6f41066</guid>
+      <pubDate>Tue, 01 Dec 2026 09:19:25 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Add --depth standard|thorough. Standard, the default, keeps the previous extraction wording; Thorough writes one rule per decision and costs more. Every run shows the estimate for both and never starts more agents than were approved.  Spread batches over the system and size them by the densest shard</description>
     </item>
     <item>
       <title>Remove convex plugin (#7238)</title>
@@ -390,22 +406,6 @@
       <pubDate>Fri, 13 Nov 2026 15:52:27 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>bump(crowdstrike-falcon-fusion): 38527dc5 → d4e2abf9</description>
-    </item>
-    <item>
-      <title>Merge pull request #7083 from anthropics/bump/qodo</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/2ca121908cc670ea7fbe49a353672c61f7459ee7</link>
-      <guid isPermaLink="false">2ca1219</guid>
-      <pubDate>Fri, 13 Nov 2026 15:24:57 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>bump(qodo): b8c21854 → 588e413a</description>
-    </item>
-    <item>
-      <title>Merge pull request #7100 from anthropics/close-nonmember-prs</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/a4a813ddf22620daf141443a2c8c1ebcf60a5fb1</link>
-      <guid isPermaLink="false">a4a813d</guid>
-      <pubDate>Fri, 13 Nov 2026 15:24:22 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Close every pull request opened by a non-member</description>
     </item>
   </channel>
 </rss>

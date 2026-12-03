@@ -5,9 +5,20 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-02T01:35:07.071Z",
+  "generated": "2026-12-03T06:33:11.710Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "9555ab2",
+      "title": "Merge pull request #7250 from anthropics/code-modernization-1.2.0",
+      "date": "2026-12-02T03:39:02Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+      "snippet": "code-modernization: choose rule-extraction depth, and smaller shards",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "9555ab2|gh-commits-plugins-official"
+    },
     {
       "id": "5b63c10",
       "title": "Merge pull request #7259 from anthropics/bump/aws-startup-advisor",
@@ -40,6 +51,17 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "903c81b|gh-commits-plugins-official"
+    },
+    {
+      "id": "6f41066",
+      "title": "code-modernization: choose rule-extraction depth and approve a number of agents",
+      "date": "2026-12-01T09:19:25Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/6f410661a18fefb6768fe37f5f6ffc599204eb10",
+      "snippet": "Add --depth standard|thorough. Standard, the default, keeps the previous extraction wording; Thorough writes one rule per decision and costs more. Every run shows the estimate for both and never starts more agents than were approved.  Spread batches over the system and size them by the densest shard",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "6f41066|gh-commits-plugins-official"
     },
     {
       "id": "d9e78ca",
@@ -535,28 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "099387b|gh-commits-plugins-official"
-    },
-    {
-      "id": "2ca1219",
-      "title": "Merge pull request #7083 from anthropics/bump/qodo",
-      "date": "2026-11-13T15:24:57Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/2ca121908cc670ea7fbe49a353672c61f7459ee7",
-      "snippet": "bump(qodo): b8c21854 → 588e413a",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "2ca1219|gh-commits-plugins-official"
-    },
-    {
-      "id": "a4a813d",
-      "title": "Merge pull request #7100 from anthropics/close-nonmember-prs",
-      "date": "2026-11-13T15:24:22Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/a4a813ddf22620daf141443a2c8c1ebcf60a5fb1",
-      "snippet": "Close every pull request opened by a non-member",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "a4a813d|gh-commits-plugins-official"
     }
   ]
 }
