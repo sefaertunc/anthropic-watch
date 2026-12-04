@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Thu, 03 Dec 2026 06:33:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:29:50 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.336</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.336</link>
+      <guid isPermaLink="false">v2.1.336</guid>
+      <pubDate>Thu, 03 Dec 2026 20:16:11 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic&apos;s Enterprise Admin Console, including hooks already saved in the console
+- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud&apos;s Agent Platform and Micro</description>
+    </item>
     <item>
       <title>v2.1.335</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.335</link>
@@ -511,16 +521,6 @@
       <category>claude-code-releases</category>
       <description>What&apos;s changed
 - Changed auto mode for Claude API and Enterprise users, and on Bedrock, Vertex, Foundry and gateways, to default to the server-side classifier, which does not charge for classifier overhead (CLAUDECODEAUTOMODESERVER=0 opts out on Bedrock, Vertex, Foundry and gateways); warns on bille</description>
-    </item>
-    <item>
-      <title>v2.1.277</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.277</link>
-      <guid isPermaLink="false">v2.1.277</guid>
-      <pubDate>Fri, 18 Sep 2026 18:06:32 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead; change it under &quot;Project instructions&quot; in /config (not yet on Bedrock, Vertex or Foundry)
-- Added CLAUDEGATEWAYPROXYISEGRESSBOUNDARY=1 for Claude apps gateways whose only egress is a forwar</description>
     </item>
   </channel>
 </rss>

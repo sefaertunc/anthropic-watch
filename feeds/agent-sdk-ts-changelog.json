@@ -5,9 +5,20 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-03T06:33:11.658Z",
+  "generated": "2026-12-04T14:29:50.311Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "0.3.336",
+      "title": "0.3.336",
+      "date": "2026-12-04T14:29:00.956Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
+      "snippet": "- Added config to PermissionDecisionClassification, so a host can report a permission answer that it made without asking anyone\n- Fixed SDK-hosted Remote Control sessions losing messages and tool results when an upload was rejected: it is now sent again in smaller parts, leaving out oversized conten",
+      "source": "agent-sdk-ts-changelog",
+      "sourceCategory": "core",
+      "sourceName": "Agent SDK TypeScript Changelog",
+      "uniqueKey": "0.3.336|agent-sdk-ts-changelog"
+    },
     {
       "id": "0.3.335",
       "title": "0.3.335",
@@ -546,17 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Agent SDK TypeScript Changelog",
       "uniqueKey": "0.3.270|agent-sdk-ts-changelog"
-    },
-    {
-      "id": "0.3.269",
-      "title": "0.3.269",
-      "date": "2026-09-12T10:17:47.443Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
-      "snippet": "- Changed usermessageuuid, usermessageuuids and resumereason to be stamped on a turn's first complete assistant message as well as its first stream event when partial messages are on\n- Fixed result.permissiondenials omitting Read, Edit and Write calls blocked by a path-scoped deny rule\n- Fixed inter",
-      "source": "agent-sdk-ts-changelog",
-      "sourceCategory": "core",
-      "sourceName": "Agent SDK TypeScript Changelog",
-      "uniqueKey": "0.3.269|agent-sdk-ts-changelog"
     }
   ]
 }
