@@ -5,9 +5,86 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-06T15:24:06.437Z",
+  "generated": "2026-12-07T18:45:36.322Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "47b2221",
+      "title": "Merge pull request #7328 from anthropics/mhegazy/sg-keep-edits-git-fails",
+      "date": "2026-12-07T18:07:04Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/47b2221ef66c75c7595190e2271160123894f268",
+      "snippet": "security-guidance: keep a turn's edits when git fails at its end",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "47b2221|gh-commits-plugins-official"
+    },
+    {
+      "id": "99f40fd",
+      "title": "Merge pull request #7325 from anthropics/mhegazy/sg-review-sign-in",
+      "date": "2026-12-07T16:56:57Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/99f40fddc9a3945daac1137a3298822f86c09861",
+      "snippet": "security-guidance: choose the sign-in for reviews more strictly",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "99f40fd|gh-commits-plugins-official"
+    },
+    {
+      "id": "c15aa69",
+      "title": "Merge pull request #7324 from anthropics/mhegazy/sg-other-repo-settings",
+      "date": "2026-12-07T16:56:52Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/c15aa691a189d63ce43de66f31952cc7f954da34",
+      "snippet": "security-guidance: leave out more repositories with unusual settings",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "c15aa69|gh-commits-plugins-official"
+    },
+    {
+      "id": "5463366",
+      "title": "security-guidance: count a turn's git failures once",
+      "date": "2026-12-07T16:46:00Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/5463366448f9d9309d8aa0b7f7e8a130b3d11390",
+      "snippet": "Where git failed on the commits and on the diff of one turn, the second failure set the count back and the old baseline could stay for ever.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "5463366|gh-commits-plugins-official"
+    },
+    {
+      "id": "9386264",
+      "title": "security-guidance: one unreadable file does not cost the next turns their review",
+      "date": "2026-12-07T16:40:42Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/938626444caa1c10ae727f0bccdeb15f4784036e",
+      "snippet": "A diff that fails is tried again without the files that cannot be opened. If it still fails, the edits are kept for one turn instead of three: what it failed on can be in the next turn's diff too.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "9386264|gh-commits-plugins-official"
+    },
+    {
+      "id": "112a042",
+      "title": "security-guidance: kept edits survive a prompt that came first",
+      "date": "2026-12-07T16:31:24Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/112a0425d835a21f67dc6b80927fc0595e858730",
+      "snippet": "The earlier baseline is also put back where the next prompt stored the same commit, with the new files in its list, and where a second message had put the next turn's baseline aside.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "112a042|gh-commits-plugins-official"
+    },
+    {
+      "id": "7d0054d",
+      "title": "security-guidance: hold back no edits whose diff takes too long",
+      "date": "2026-12-07T16:16:50Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/7d0054d0f2bc70a903d3f1b1baf03386310797e3",
+      "snippet": "A diff that ran out of time kept the turn's old starting point, so the next turns' diffs held the same files and ran out of time too. Those turns had a review before. Edits are now kept only after other failures of git.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "7d0054d|gh-commits-plugins-official"
+    },
     {
       "id": "6690391",
       "title": "Merge pull request #7279 from anthropics/recommender-add-atlassian",
@@ -18,6 +95,28 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "6690391|gh-commits-plugins-official"
+    },
+    {
+      "id": "2301481",
+      "title": "security-guidance: keep a turn's edits when git fails at its end",
+      "date": "2026-12-05T21:01:29Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2301481a3d2c7c0efcdb00af2f4ab588fea31828",
+      "snippet": "A failed git status, diff or lookup of the repository or of the turn's commits counted as no changes, and the edits were never reviewed. The files that the edit tools wrote now go to the next Stop review, with the same baseline, in at most three turns in a row. If only the turn's commits cannot be r",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2301481|gh-commits-plugins-official"
+    },
+    {
+      "id": "2876754",
+      "title": "security-guidance: leave out repositories whose settings are links",
+      "date": "2026-12-05T20:52:28Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2876754922932dc9a0d5ee05bdfce430b5289a14",
+      "snippet": "The hooks stay out of a repository other than the session's own when its .git folder, its config or the folder its worktrees share is reached through a symbolic link.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2876754|gh-commits-plugins-official"
     },
     {
       "id": "0222014",
@@ -458,105 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "e6143c9|gh-commits-plugins-official"
-    },
-    {
-      "id": "668a0c6",
-      "title": "Merge branch 'main' into eoger/discord-list-emojis",
-      "date": "2026-11-18T01:28:25Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/668a0c6542d1da594f2d49ddab382198abbddbb2",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "668a0c6|gh-commits-plugins-official"
-    },
-    {
-      "id": "c64782a",
-      "title": "Merge pull request #7153 from anthropics/eoger/discord-create-thread",
-      "date": "2026-11-18T01:25:33Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/c64782a7157f8cbde0236b4f80ef4d77e619efd8",
-      "snippet": "feat(discord): add create_thread tool",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "c64782a|gh-commits-plugins-official"
-    },
-    {
-      "id": "0a5c676",
-      "title": "security-guidance: let a killed holder's lock be released late in a test",
-      "date": "2026-11-18T00:11:54Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/0a5c67674bfba7cf9e67f4b1bbb4464d881ccb91",
-      "snippet": "Windows can release a killed process's file lock a moment after the process ended, so the wait that follows may see it held once more.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "0a5c676|gh-commits-plugins-official"
-    },
-    {
-      "id": "bdbd27d",
-      "title": "Merge remote-tracking branch 'origin/main' into mhegazy/sg-commit-diff-memory",
-      "date": "2026-11-18T00:11:54Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/bdbd27da1d3b535eabfdf7dc5bf2e308858d7d3a",
-      "snippet": "Co-authored-by: mhegazy <mhegazy@anthropic.com>  # Conflicts: #\tplugins/security-guidance/hooks/security_reminder_hook.py",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "bdbd27d|gh-commits-plugins-official"
-    },
-    {
-      "id": "1331242",
-      "title": "Merge pull request #7108 from anthropics/mhegazy/sg-lead-review-keys",
-      "date": "2026-11-18T00:11:12Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/1331242ea877583fc40794a535514bd9591cf20c",
-      "snippet": "security-guidance: keep a review's result and time on full metric rows",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "1331242|gh-commits-plugins-official"
-    },
-    {
-      "id": "a3a5523",
-      "title": "Merge pull request #7105 from anthropics/mhegazy/sg-renamed-into-code",
-      "date": "2026-11-18T00:11:03Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/a3a5523d7d9eb445eb308cf1a263ac75bff66d13",
-      "snippet": "security-guidance: review text files renamed to code names",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "a3a5523|gh-commits-plugins-official"
-    },
-    {
-      "id": "0d578e7",
-      "title": "Merge pull request #7102 from anthropics/mhegazy/sg-reviewer-no-prose",
-      "date": "2026-11-18T00:10:40Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/0d578e77027faa943f443e39327db993a0ff8813",
-      "snippet": "security-guidance: tell the commit reviewer its text is not read",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "0d578e7|gh-commits-plugins-official"
-    },
-    {
-      "id": "87be9f0",
-      "title": "Merge pull request #7103 from anthropics/mhegazy/sg-chained-push-no-verdict",
-      "date": "2026-11-18T00:10:02Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/87be9f0b583385c00a17b624bb03efa06bca71f6",
-      "snippet": "security-guidance: review a commit-and-push again when the commit review gave no verdict",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "87be9f0|gh-commits-plugins-official"
-    },
-    {
-      "id": "41448d4",
-      "title": "feat(discord): add create_thread tool",
-      "date": "2026-11-17T21:13:36Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/41448d4184f113d70ee758a024b5bab1ef2ab0b5",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "41448d4|gh-commits-plugins-official"
     }
   ]
 }

@@ -6,45 +6,151 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 15:24:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:45:36 GMT</lastBuildDate>
     <item>
-      <title>fix: align legacy finalization mode and closure guidance (#2882)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526</link>
-      <guid isPermaLink="false">c191c42</guid>
-      <pubDate>Sun, 06 Dec 2026 11:26:19 GMT</pubDate>
+      <title>google-cloud-sdk-v1.1.5</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5</link>
+      <guid isPermaLink="false">google-cloud-sdk-v1.1.5</guid>
+      <pubDate>Mon, 07 Dec 2026 18:38:11 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Bug Fixes
+ client: raise APIConnectionError when a Google token request loses its connection
+  A request to Google for an access token used to raise google-auth-library&apos;s GaxiosError when its connection dropped.
+  It now raises APIConnectionError, with that error as its cause.
+  A token request that</description>
+    </item>
+    <item>
+      <title>sdk-v1.18.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0</link>
+      <guid isPermaLink="false">sdk-v1.18.0</guid>
+      <pubDate>Mon, 07 Dec 2026 18:38:07 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Features
+ api: add pluginid to organization skills analytics
+ api: add policy attestations and eligibility lists to beta user profiles
+  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policyattestations. It ke</description>
+    </item>
+    <item>
+      <title>v2.18.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0</link>
+      <guid isPermaLink="false">v2.18.0</guid>
+      <pubDate>Mon, 07 Dec 2026 18:36:26 GMT</pubDate>
+      <category>api-sdk-py-releases</category>
+      <description>Features
+ api: add pluginid to organization skills analytics
+ api: add policy attestations and eligibility lists to beta user profiles
+  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policyattestations. It ke</description>
+    </item>
+    <item>
+      <title>Merge pull request #7328 from anthropics/mhegazy/sg-keep-edits-git-fails</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/47b2221ef66c75c7595190e2271160123894f268</link>
+      <guid isPermaLink="false">47b2221</guid>
+      <pubDate>Mon, 07 Dec 2026 18:07:04 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: keep a turn&apos;s edits when git fails at its end</description>
+    </item>
+    <item>
+      <title>chore: Update mods/</title>
+      <link>https://github.com/anthropics/claude-code/commit/cf4609ea088d62d0e7c6b8bf1a5123218a8a3c4a</link>
+      <guid isPermaLink="false">cf4609e</guid>
+      <pubDate>Mon, 07 Dec 2026 17:48:51 GMT</pubDate>
+      <category>gh-commits-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>Merge pull request #7325 from anthropics/mhegazy/sg-review-sign-in</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/99f40fddc9a3945daac1137a3298822f86c09861</link>
+      <guid isPermaLink="false">99f40fd</guid>
+      <pubDate>Mon, 07 Dec 2026 16:56:57 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: choose the sign-in for reviews more strictly</description>
+    </item>
+    <item>
+      <title>Merge pull request #7324 from anthropics/mhegazy/sg-other-repo-settings</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/c15aa691a189d63ce43de66f31952cc7f954da34</link>
+      <guid isPermaLink="false">c15aa69</guid>
+      <pubDate>Mon, 07 Dec 2026 16:56:52 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: leave out more repositories with unusual settings</description>
+    </item>
+    <item>
+      <title>fix: enable 227 reviewed AAS Core bundles in Codex (#2917)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5</link>
+      <guid isPermaLink="false">286110b</guid>
+      <pubDate>Mon, 07 Dec 2026 16:56:18 GMT</pubDate>
       <category>gh-commits-antigravity-awesome-skills</category>
       <description/>
     </item>
     <item>
-      <title>feat: close consolidated maintenance PRs at exact reviewed heads (#2880)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/47d10af6805b0e2a7ed7f7b8a93b9f4e979f5e97</link>
-      <guid isPermaLink="false">47d10af</guid>
-      <pubDate>Sun, 06 Dec 2026 11:03:37 GMT</pubDate>
+      <title>security-guidance: count a turn&apos;s git failures once</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/5463366448f9d9309d8aa0b7f7e8a130b3d11390</link>
+      <guid isPermaLink="false">5463366</guid>
+      <pubDate>Mon, 07 Dec 2026 16:46:00 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Where git failed on the commits and on the diff of one turn, the second failure set the count back and the old baseline could stay for ever.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: one unreadable file does not cost the next turns their review</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/938626444caa1c10ae727f0bccdeb15f4784036e</link>
+      <guid isPermaLink="false">9386264</guid>
+      <pubDate>Mon, 07 Dec 2026 16:40:42 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>A diff that fails is tried again without the files that cannot be opened. If it still fails, the edits are kept for one turn instead of three: what it failed on can be in the next turn&apos;s diff too.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>fix: enable 21 additional reviewed AAS Core bundles (#2916)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/6fc0772b37dd1a63d33da835a8705ec3a95037da</link>
+      <guid isPermaLink="false">6fc0772</guid>
+      <pubDate>Mon, 07 Dec 2026 16:32:02 GMT</pubDate>
       <category>gh-commits-antigravity-awesome-skills</category>
       <description/>
     </item>
     <item>
-      <title>fix: preserve Vercel release detection on hosted builds (#2881)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/2ec2bc560912016156acc9c0d11614473c544624</link>
-      <guid isPermaLink="false">2ec2bc5</guid>
-      <pubDate>Sun, 06 Dec 2026 10:58:26 GMT</pubDate>
+      <title>fix: restore 57 reviewed AAS Core bundles in Codex (#2915)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/f037bfc10b02e30da7d89538be4ecc212606f9f6</link>
+      <guid isPermaLink="false">f037bfc</guid>
+      <pubDate>Mon, 07 Dec 2026 16:25:02 GMT</pubDate>
       <category>gh-commits-antigravity-awesome-skills</category>
       <description/>
     </item>
     <item>
-      <title>chore: restrict Vercel production builds to releases (#2879)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/3f7f71161fc304ca4b3fbb33f20c7cead881cce8</link>
-      <guid isPermaLink="false">3f7f711</guid>
-      <pubDate>Sun, 06 Dec 2026 10:50:33 GMT</pubDate>
+      <title>chore: release v21.12.0 (#2910)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/4f100670bac7eaaa43d11912a860df53db0e66a4</link>
+      <guid isPermaLink="false">4f10067</guid>
+      <pubDate>Mon, 07 Dec 2026 11:32:52 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description>Prepare protected release v21.12.0.</description>
+    </item>
+    <item>
+      <title>docs: draft v21.12.0 release notes in CHANGELOG.md (#2908)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/05a8b46aa96fb08a4be80cea0d7170a5dde83499</link>
+      <guid isPermaLink="false">05a8b46</guid>
+      <pubDate>Mon, 07 Dec 2026 11:18:03 GMT</pubDate>
       <category>gh-commits-antigravity-awesome-skills</category>
       <description/>
     </item>
     <item>
-      <title>docs: streamline maintainer entry points and lint commands (#2878)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/e6eda958b7ef750bb048e4c4745588d9f8eab654</link>
-      <guid isPermaLink="false">e6eda95</guid>
-      <pubDate>Sun, 06 Dec 2026 10:30:40 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
+      <title>Elevated errors for multiple models</title>
+      <link>https://stspg.io/cqvbn61lxbwh</link>
+      <guid isPermaLink="false">ghh37vs48662</guid>
+      <pubDate>Mon, 07 Dec 2026 07:30:15 GMT</pubDate>
+      <category>status-page</category>
+      <description>[critical] resolved — The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7.</description>
+    </item>
+    <item>
+      <title>Ask HN: What Happened to Model Hardware Standard?</title>
+      <link>https://news.ycombinator.com/item?id=50788290</link>
+      <guid isPermaLink="false">50788290</guid>
+      <pubDate>Sun, 06 Dec 2026 22:02:07 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description>On 27 August 2026, Anthropic announced that they were developing a Model Hardware Standard[1] (think MCP for hardware). Has anyone heard anything about it since?&lt;p&gt;1. https:&amp;#x2F;&amp;#x2F;www.anthropic.com&amp;#x2F;news&amp;#x2F;model-hardware-standard-research-preview</description>
+    </item>
+    <item>
+      <title>chore: Update mods/</title>
+      <link>https://github.com/anthropics/claude-code/commit/2bc9f90a9b120b87be901fc32c371b59728655ce</link>
+      <guid isPermaLink="false">2bc9f90</guid>
+      <pubDate>Sun, 06 Dec 2026 20:30:22 GMT</pubDate>
+      <category>gh-commits-claude-code</category>
       <description/>
     </item>
     <item>
@@ -54,14 +160,6 @@
       <pubDate>Sun, 06 Dec 2026 02:48:24 GMT</pubDate>
       <category>gh-commits-claude-code</category>
       <description/>
-    </item>
-    <item>
-      <title>Merge pull request #7279 from anthropics/recommender-add-atlassian</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/669039194fe272fe458c3c112cb6441b6dcc25a2</link>
-      <guid isPermaLink="false">6690391</guid>
-      <pubDate>Sun, 06 Dec 2026 02:37:25 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>recommender: add Atlassian MCP next to Linear</description>
     </item>
     <item>
       <title>v1.0.296</title>
@@ -142,59 +240,11 @@
       <description/>
     </item>
     <item>
-      <title>chore: Update mods/</title>
-      <link>https://github.com/anthropics/claude-code/commit/389a15de8a5fb5b2ad4fbe6ec4f365e36839535f</link>
-      <guid isPermaLink="false">389a15d</guid>
-      <pubDate>Sat, 05 Dec 2026 00:39:15 GMT</pubDate>
-      <category>gh-commits-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #7295 from anthropics/mhegazy/sg-bump-2023</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/0222014ee4c005916dd3662a736fa3d0409b89ab</link>
-      <guid isPermaLink="false">0222014</guid>
-      <pubDate>Sat, 05 Dec 2026 00:13:01 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: bump version to 2.0.23</description>
-    </item>
-    <item>
-      <title>Merge pull request #7192 from anthropics/mhegazy/sg-fenced-reply</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/d3ff5763962a8cd2ddad2990841676a66b0beddf</link>
-      <guid isPermaLink="false">d3ff576</guid>
-      <pubDate>Fri, 04 Dec 2026 23:46:15 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: read a review&apos;s reply that is wholly a code fence</description>
-    </item>
-    <item>
-      <title>Merge pull request #7213 from anthropics/mhegazy/sg-named-folder-commits</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/6fd5b0414f42805a6558abda5f3098ba705f1604</link>
-      <guid isPermaLink="false">6fd5b04</guid>
-      <pubDate>Fri, 04 Dec 2026 23:45:45 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: review a printed commit in the folder where it was made</description>
-    </item>
-    <item>
-      <title>Merge pull request #7290 from anthropics/mhegazy/sg-crypto-more</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/a5ec399100838a6de913d41ac9c95e11dcec4454</link>
-      <guid isPermaLink="false">a5ec399</guid>
-      <pubDate>Fri, 04 Dec 2026 23:45:26 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: warn about more cryptography mistakes</description>
-    </item>
-    <item>
       <title>Orbital simulations for ESA&apos;s newly announced dormant stellar-mass black holes</title>
       <link>https://claude.ai/artifact/VYJJP3GRTKX4FUM6b17aNj</link>
       <guid isPermaLink="false">50767260</guid>
       <pubDate>Fri, 04 Dec 2026 21:37:57 GMT</pubDate>
       <category>hn-claude-ai</category>
-      <description/>
-    </item>
-    <item>
-      <title>chore: Update mods/</title>
-      <link>https://github.com/anthropics/claude-code/commit/9daa0338746179e23e82fb698b5a0518809759a7</link>
-      <guid isPermaLink="false">9daa033</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:42 GMT</pubDate>
-      <category>gh-commits-claude-code</category>
       <description/>
     </item>
     <item>
@@ -275,14 +325,6 @@ Like coding in 2025, mode</title>
       <description>You&apos;d be surprised how many Anthropic engineers studied poetry or something (hi) and I would like to inform you that LLMs are actually excellent at helping you write better.
 
 Like coding in 2025, models sadly still need to be prompted correctly: https://t.co/9QtR2nUMxf</description>
-    </item>
-    <item>
-      <title>What work can robots do?</title>
-      <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-      <guid isPermaLink="false">50764300</guid>
-      <pubDate>Fri, 04 Dec 2026 17:52:14 GMT</pubDate>
-      <category>hn-anthropic-com</category>
-      <description/>
     </item>
     <item>
       <title>Update claude-api skill: harness audit, vision, and SDK examples (#2335)</title>
@@ -686,27 +728,6 @@ Add support to your plugin so teams can automatically connect to it when they lo
 Start building: https://t.co/XbsRhyXIT5</description>
     </item>
     <item>
-      <title>bedrock-sdk-v1.2.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0</link>
-      <guid isPermaLink="false">bedrock-sdk-v1.2.0</guid>
-      <pubDate>Tue, 01 Dec 2026 16:39:23 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Features
- api: add support for Claude Managed Agents on Amazon Bedrock</description>
-    </item>
-    <item>
-      <title>sdk-v1.16.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0</link>
-      <guid isPermaLink="false">sdk-v1.16.0</guid>
-      <pubDate>Tue, 01 Dec 2026 16:39:20 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Features
- api: add support for Claude Managed Agents on Amazon Bedrock
- api: add the storagenotready error code
- tools: add maxConcurrentCalls to the session tool runner and the environment worker
-  With a value above 1, or null for no limit, the calls of different session threads run concurrently. </description>
-    </item>
-    <item>
       <title>v2.16.0</title>
       <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0</link>
       <guid isPermaLink="false">v2.16.0</guid>
@@ -942,22 +963,6 @@ I made some fun demos: https://t.co/aKzHuVxYZ3 https://t.co/0BuddittfE</descript
       <pubDate>Tue, 24 Nov 2026 17:19:31 GMT</pubDate>
       <category>status-page</category>
       <description>[major] resolved — The issue affecting Claude services has been resolved. Impact occurred from 09:09 PT / 17:09 UTC to 09:27 PT / 17:27 UTC.</description>
-    </item>
-    <item>
-      <title>Claude for Microsoft 365 add-in missing for some users</title>
-      <link>https://stspg.io/ffdq2qfv8frk</link>
-      <guid isPermaLink="false">3vbyqgnswwxq</guid>
-      <pubDate>Tue, 24 Nov 2026 00:10:40 GMT</pubDate>
-      <category>status-page</category>
-      <description>[minor] investigating — We are continuing to investigate an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. In the meantime, we recommend using the web versions of Excel, Word, and PowerPo</description>
-    </item>
-    <item>
-      <title>November 24, 2026</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886</link>
-      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>support-release-notes</category>
-      <description/>
     </item>
   </channel>
 </rss>

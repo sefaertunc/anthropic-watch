@@ -6,7 +6,63 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 15:24:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:45:36 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #7328 from anthropics/mhegazy/sg-keep-edits-git-fails</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/47b2221ef66c75c7595190e2271160123894f268</link>
+      <guid isPermaLink="false">47b2221</guid>
+      <pubDate>Mon, 07 Dec 2026 18:07:04 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: keep a turn&apos;s edits when git fails at its end</description>
+    </item>
+    <item>
+      <title>Merge pull request #7325 from anthropics/mhegazy/sg-review-sign-in</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/99f40fddc9a3945daac1137a3298822f86c09861</link>
+      <guid isPermaLink="false">99f40fd</guid>
+      <pubDate>Mon, 07 Dec 2026 16:56:57 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: choose the sign-in for reviews more strictly</description>
+    </item>
+    <item>
+      <title>Merge pull request #7324 from anthropics/mhegazy/sg-other-repo-settings</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/c15aa691a189d63ce43de66f31952cc7f954da34</link>
+      <guid isPermaLink="false">c15aa69</guid>
+      <pubDate>Mon, 07 Dec 2026 16:56:52 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: leave out more repositories with unusual settings</description>
+    </item>
+    <item>
+      <title>security-guidance: count a turn&apos;s git failures once</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/5463366448f9d9309d8aa0b7f7e8a130b3d11390</link>
+      <guid isPermaLink="false">5463366</guid>
+      <pubDate>Mon, 07 Dec 2026 16:46:00 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Where git failed on the commits and on the diff of one turn, the second failure set the count back and the old baseline could stay for ever.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: one unreadable file does not cost the next turns their review</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/938626444caa1c10ae727f0bccdeb15f4784036e</link>
+      <guid isPermaLink="false">9386264</guid>
+      <pubDate>Mon, 07 Dec 2026 16:40:42 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>A diff that fails is tried again without the files that cannot be opened. If it still fails, the edits are kept for one turn instead of three: what it failed on can be in the next turn&apos;s diff too.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: kept edits survive a prompt that came first</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/112a0425d835a21f67dc6b80927fc0595e858730</link>
+      <guid isPermaLink="false">112a042</guid>
+      <pubDate>Mon, 07 Dec 2026 16:31:24 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>The earlier baseline is also put back where the next prompt stored the same commit, with the new files in its list, and where a second message had put the next turn&apos;s baseline aside.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: hold back no edits whose diff takes too long</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/7d0054d0f2bc70a903d3f1b1baf03386310797e3</link>
+      <guid isPermaLink="false">7d0054d</guid>
+      <pubDate>Mon, 07 Dec 2026 16:16:50 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>A diff that ran out of time kept the turn&apos;s old starting point, so the next turns&apos; diffs held the same files and ran out of time too. Those turns had a review before. Edits are now kept only after other failures of git.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
     <item>
       <title>Merge pull request #7279 from anthropics/recommender-add-atlassian</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/669039194fe272fe458c3c112cb6441b6dcc25a2</link>
@@ -14,6 +70,22 @@
       <pubDate>Sun, 06 Dec 2026 02:37:25 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>recommender: add Atlassian MCP next to Linear</description>
+    </item>
+    <item>
+      <title>security-guidance: keep a turn&apos;s edits when git fails at its end</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/2301481a3d2c7c0efcdb00af2f4ab588fea31828</link>
+      <guid isPermaLink="false">2301481</guid>
+      <pubDate>Sat, 05 Dec 2026 21:01:29 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>A failed git status, diff or lookup of the repository or of the turn&apos;s commits counted as no changes, and the edits were never reviewed. The files that the edit tools wrote now go to the next Stop review, with the same baseline, in at most three turns in a row. If only the turn&apos;s commits cannot be r</description>
+    </item>
+    <item>
+      <title>security-guidance: leave out repositories whose settings are links</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/2876754922932dc9a0d5ee05bdfce430b5289a14</link>
+      <guid isPermaLink="false">2876754</guid>
+      <pubDate>Sat, 05 Dec 2026 20:52:28 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>The hooks stay out of a repository other than the session&apos;s own when its .git folder, its config or the folder its worktrees share is reached through a symbolic link.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
     </item>
     <item>
       <title>Merge pull request #7295 from anthropics/mhegazy/sg-bump-2023</title>
@@ -334,78 +406,6 @@
       <pubDate>Wed, 18 Nov 2026 01:59:13 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>security-guidance: commit and push reviews no longer hold a large diff in memory</description>
-    </item>
-    <item>
-      <title>Merge branch &apos;main&apos; into eoger/discord-list-emojis</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/668a0c6542d1da594f2d49ddab382198abbddbb2</link>
-      <guid isPermaLink="false">668a0c6</guid>
-      <pubDate>Wed, 18 Nov 2026 01:28:25 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #7153 from anthropics/eoger/discord-create-thread</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/c64782a7157f8cbde0236b4f80ef4d77e619efd8</link>
-      <guid isPermaLink="false">c64782a</guid>
-      <pubDate>Wed, 18 Nov 2026 01:25:33 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>feat(discord): add create_thread tool</description>
-    </item>
-    <item>
-      <title>security-guidance: let a killed holder&apos;s lock be released late in a test</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/0a5c67674bfba7cf9e67f4b1bbb4464d881ccb91</link>
-      <guid isPermaLink="false">0a5c676</guid>
-      <pubDate>Wed, 18 Nov 2026 00:11:54 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Windows can release a killed process&apos;s file lock a moment after the process ended, so the wait that follows may see it held once more.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
-    </item>
-    <item>
-      <title>Merge remote-tracking branch &apos;origin/main&apos; into mhegazy/sg-commit-diff-memory</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/bdbd27da1d3b535eabfdf7dc5bf2e308858d7d3a</link>
-      <guid isPermaLink="false">bdbd27d</guid>
-      <pubDate>Wed, 18 Nov 2026 00:11:54 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;  # Conflicts: #	plugins/security-guidance/hooks/security_reminder_hook.py</description>
-    </item>
-    <item>
-      <title>Merge pull request #7108 from anthropics/mhegazy/sg-lead-review-keys</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/1331242ea877583fc40794a535514bd9591cf20c</link>
-      <guid isPermaLink="false">1331242</guid>
-      <pubDate>Wed, 18 Nov 2026 00:11:12 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: keep a review&apos;s result and time on full metric rows</description>
-    </item>
-    <item>
-      <title>Merge pull request #7105 from anthropics/mhegazy/sg-renamed-into-code</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/a3a5523d7d9eb445eb308cf1a263ac75bff66d13</link>
-      <guid isPermaLink="false">a3a5523</guid>
-      <pubDate>Wed, 18 Nov 2026 00:11:03 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: review text files renamed to code names</description>
-    </item>
-    <item>
-      <title>Merge pull request #7102 from anthropics/mhegazy/sg-reviewer-no-prose</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/0d578e77027faa943f443e39327db993a0ff8813</link>
-      <guid isPermaLink="false">0d578e7</guid>
-      <pubDate>Wed, 18 Nov 2026 00:10:40 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: tell the commit reviewer its text is not read</description>
-    </item>
-    <item>
-      <title>Merge pull request #7103 from anthropics/mhegazy/sg-chained-push-no-verdict</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/87be9f0b583385c00a17b624bb03efa06bca71f6</link>
-      <guid isPermaLink="false">87be9f0</guid>
-      <pubDate>Wed, 18 Nov 2026 00:10:02 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: review a commit-and-push again when the commit review gave no verdict</description>
-    </item>
-    <item>
-      <title>feat(discord): add create_thread tool</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/41448d4184f113d70ee758a024b5bab1ef2ab0b5</link>
-      <guid isPermaLink="false">41448d4</guid>
-      <pubDate>Tue, 17 Nov 2026 21:13:36 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description/>
     </item>
   </channel>
 </rss>

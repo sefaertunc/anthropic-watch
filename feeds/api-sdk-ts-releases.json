@@ -5,9 +5,31 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-06T15:24:06.417Z",
+  "generated": "2026-12-07T18:45:36.307Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "google-cloud-sdk-v1.1.5",
+      "title": "google-cloud-sdk-v1.1.5",
+      "date": "2026-12-07T18:38:11Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "snippet": "Bug Fixes\n client: raise APIConnectionError when a Google token request loses its connection\n  A request to Google for an access token used to raise google-auth-library's GaxiosError when its connection dropped.\n  It now raises APIConnectionError, with that error as its cause.\n  A token request that",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "google-cloud-sdk-v1.1.5|api-sdk-ts-releases"
+    },
+    {
+      "id": "sdk-v1.18.0",
+      "title": "sdk-v1.18.0",
+      "date": "2026-12-07T18:38:07Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "snippet": "Features\n api: add pluginid to organization skills analytics\n api: add policy attestations and eligibility lists to beta user profiles\n  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policyattestations. It ke",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "sdk-v1.18.0|api-sdk-ts-releases"
+    },
     {
       "id": "bedrock-sdk-v1.2.1",
       "title": "bedrock-sdk-v1.2.1",
@@ -535,28 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Anthropic SDK TypeScript Releases",
       "uniqueKey": "aws-sdk-v0.9.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "bedrock-sdk-v0.36.0",
-      "title": "bedrock-sdk-v0.36.0",
-      "date": "2026-10-20T18:46:02Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v0.36.0",
-      "snippet": "Features\n bedrock: send userprofileid in the request body on AnthropicBedrockMantle Messages and token counting requests\n bedrock: throw an AnthropicError when userProfiles or beta.userProfiles is read on AnthropicBedrock, which doesn't serve user profiles",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "bedrock-sdk-v0.36.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "vertex-sdk-v0.22.0",
-      "title": "vertex-sdk-v0.22.0",
-      "date": "2026-10-20T18:45:59Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v0.22.0",
-      "snippet": "Features\n vertex: throw an AnthropicError when userProfiles or beta.userProfiles is read on AnthropicVertex, which doesn't serve the user profile endpoints",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "vertex-sdk-v0.22.0|api-sdk-ts-releases"
     }
   ]
 }
