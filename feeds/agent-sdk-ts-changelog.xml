@@ -6,7 +6,16 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 18:45:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:51:30 GMT</lastBuildDate>
+    <item>
+      <title>0.3.339</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.339</guid>
+      <pubDate>Tue, 08 Dec 2026 17:50:39 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Added the askWhenAutoModeCannotCheck option: where auto mode&apos;s safety check isn&apos;t available, actions go to canUseTool instead of being refused. Set it only if a person answers
+- Fixed a reply&apos;s partly streamed text being lost when the connection broke off and no retry finished it; the text is now </description>
+    </item>
     <item>
       <title>0.3.337</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -461,14 +470,6 @@
       <category>agent-sdk-ts-changelog</category>
       <description>- Added a usagereport sibling (SDKUsageReport: session totals, the plan&apos;s usage rows as the server sends them, extra usage) on the assistant message that delivers a headless /usage result
 - Added reason: &quot;workerrestart&quot; to tasknotification messages when a background task was stopped by a worker proc</description>
-    </item>
-    <item>
-      <title>0.3.272</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.272</guid>
-      <pubDate>Tue, 15 Sep 2026 11:19:51 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Updated to parity with Claude Code v2.1.272</description>
     </item>
   </channel>
 </rss>
