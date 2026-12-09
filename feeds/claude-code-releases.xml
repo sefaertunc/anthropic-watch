@@ -6,7 +6,18 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 17:51:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:11:41 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.340</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.340</link>
+      <guid isPermaLink="false">v2.1.340</guid>
+      <pubDate>Tue, 08 Dec 2026 22:05:51 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization
+- Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic&apos;s Enterprise Admin Console; it&apos;s used instead of your own gcloud credentials
+- A</description>
+    </item>
     <item>
       <title>v2.1.339</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.339</link>
@@ -512,16 +523,6 @@
       <description>What&apos;s changed
 - Added a maxProseWidth setting that caps the width of Claude&apos;s prose in wide terminals while tables and code blocks keep the full width
 - Added a startup notice, and /status and claude doctor entries, listing telemetry variables in a project&apos;s settings files that were ignored or that</description>
-    </item>
-    <item>
-      <title>v2.1.281</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.281</link>
-      <guid isPermaLink="false">v2.1.281</guid>
-      <pubDate>Wed, 23 Sep 2026 19:19:15 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added Claude apps gateway support for newer Claude Desktop keys in desktop policy blocks, including blockReadsOutsideWorkingDirectories and disableBypassPermissionsMode
-- Added assumerole on Claude apps gateway Bedrock upstreams: the gateway calls Bedrock as an IAM role it assumes t</description>
     </item>
   </channel>
 </rss>

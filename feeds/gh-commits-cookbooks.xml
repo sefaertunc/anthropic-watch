@@ -6,7 +6,15 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 17:51:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:11:41 GMT</lastBuildDate>
+    <item>
+      <title>feat: add PR review cookbooks for the Agent SDK and Managed Agents (#1011)</title>
+      <link>https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4</link>
+      <guid isPermaLink="false">5484c26</guid>
+      <pubDate>Wed, 09 Dec 2026 16:30:25 GMT</pubDate>
+      <category>gh-commits-cookbooks</category>
+      <description>Co-authored-by: Omeed Mariani &lt;274383615+omeedmariani@users.noreply.github.com&gt;</description>
+    </item>
     <item>
       <title>ci: use claude-code-action v1 (#979)</title>
       <link>https://github.com/anthropics/claude-cookbooks/commit/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3</link>
@@ -398,14 +406,6 @@
       <pubDate>Fri, 10 Jul 2026 16:08:34 GMT</pubDate>
       <category>gh-commits-cookbooks</category>
       <description>Follow-up to the prefill removal, applying findings from a multi-reviewer pass over the notebook and a live re-execution.  Tutorial text and outputs: - The intro steps now cover installing the SDK, where the generated   prompt appears, and the VARIABLE_VALUES step for custom tasks. - New prose expla</description>
-    </item>
-    <item>
-      <title>CI: fail the notebook-tests job when a changed notebook fails to execute (#772)</title>
-      <link>https://github.com/anthropics/claude-cookbooks/commit/5772b37e8c6aaade3747d9028d3afc74a3a8c61a</link>
-      <guid isPermaLink="false">5772b37</guid>
-      <pubDate>Fri, 10 Jul 2026 15:32:47 GMT</pubDate>
-      <category>gh-commits-cookbooks</category>
-      <description>The maintainer-gated execution step in notebook-tests.yml runs each CHANGED notebook against the live API and counts failures, but nothing ever read that count: the step never exits non-zero (each per-notebook failure is absorbed by its if/else), it carries continue-on-error, and the &quot;Final status c</description>
     </item>
   </channel>
 </rss>

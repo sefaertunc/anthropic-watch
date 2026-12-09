@@ -5,9 +5,20 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-08T17:51:30.396Z",
+  "generated": "2026-12-09T20:11:41.171Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "5484c26",
+      "title": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#1011)",
+      "date": "2026-12-09T16:30:25Z",
+      "url": "https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4",
+      "snippet": "Co-authored-by: Omeed Mariani <274383615+omeedmariani@users.noreply.github.com>",
+      "source": "gh-commits-cookbooks",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-cookbooks (main commits)",
+      "uniqueKey": "5484c26|gh-commits-cookbooks"
+    },
     {
       "id": "8ad5de6",
       "title": "ci: use claude-code-action v1 (#979)",
@@ -546,17 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-cookbooks (main commits)",
       "uniqueKey": "218ccc7|gh-commits-cookbooks"
-    },
-    {
-      "id": "5772b37",
-      "title": "CI: fail the notebook-tests job when a changed notebook fails to execute (#772)",
-      "date": "2026-07-10T15:32:47Z",
-      "url": "https://github.com/anthropics/claude-cookbooks/commit/5772b37e8c6aaade3747d9028d3afc74a3a8c61a",
-      "snippet": "The maintainer-gated execution step in notebook-tests.yml runs each CHANGED notebook against the live API and counts failures, but nothing ever read that count: the step never exits non-zero (each per-notebook failure is absorbed by its if/else), it carries continue-on-error, and the \"Final status c",
-      "source": "gh-commits-cookbooks",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-cookbooks (main commits)",
-      "uniqueKey": "5772b37|gh-commits-cookbooks"
     }
   ]
 }
