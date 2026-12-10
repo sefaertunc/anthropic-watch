@@ -6,7 +6,27 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 20:11:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:08:37 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.345</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.345</link>
+      <guid isPermaLink="false">v2.1.345</guid>
+      <pubDate>Thu, 10 Dec 2026 22:04:55 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don&apos;t run again
+- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clic</description>
+    </item>
+    <item>
+      <title>v2.1.341</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.341</link>
+      <guid isPermaLink="false">v2.1.341</guid>
+      <pubDate>Wed, 09 Dec 2026 20:25:55 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token
+- Fixed sessions starting in auto mode when &quot;defaultMode&quot;: &quot;default&quot; is at the top level of your managed or user settings; they now start in manual</description>
+    </item>
     <item>
       <title>v2.1.340</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.340</link>
@@ -503,26 +523,6 @@
       <description>What&apos;s changed
 - Added Claude Sonnet 5.5 (claude-sonnet-5-5), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads
 - Added a &quot;Yes, but ask again next time&quot; answer to auto mode&apos;s prompt before a read outside the working directories, so you can al</description>
-    </item>
-    <item>
-      <title>v2.1.283</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.283</link>
-      <guid isPermaLink="false">v2.1.283</guid>
-      <pubDate>Fri, 25 Sep 2026 21:50:12 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added x-claude-code-prompt-id to the gateway hint headers so LLM gateways can group the requests that serve one user prompt; opt in with CLAUDECODEGATEWAYHINTHEADERS=1
-- Added availableModelsMatch managed setting: with &quot;exact&quot;, an availableModels entry allows only the model version </description>
-    </item>
-    <item>
-      <title>v2.1.282</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.282</link>
-      <guid isPermaLink="false">v2.1.282</guid>
-      <pubDate>Thu, 24 Sep 2026 18:38:05 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added a maxProseWidth setting that caps the width of Claude&apos;s prose in wide terminals while tables and code blocks keep the full width
-- Added a startup notice, and /status and claude doctor entries, listing telemetry variables in a project&apos;s settings files that were ignored or that</description>
     </item>
   </channel>
 </rss>

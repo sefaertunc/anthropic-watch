@@ -5,9 +5,119 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-09T20:11:41.175Z",
+  "generated": "2026-12-10T22:08:37.480Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "098c6f4",
+      "title": "security-guidance: cite the public announcement in the crypto warnings (#7348)",
+      "date": "2026-12-10T22:02:22Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/098c6f4793a367cb7b41f77de6f4fb5113488352",
+      "snippet": "Squash merge of 1 commit",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "098c6f4|gh-commits-plugins-official"
+    },
+    {
+      "id": "aaa21dd",
+      "title": "security-guidance: post-quantum warnings, fewer wrong crypto warnings (#7344)",
+      "date": "2026-12-10T20:37:37Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/aaa21dd8e09817a8baf92d7cc6cb93d15a16040f",
+      "snippet": "Corrects the instant warnings on weaker cryptography added in #7342 and adds two that follow NSA's CNSA guidance: one on new X25519, Ed25519 and P-256 keys, one on the smaller post-quantum key sizes.  Code that only decrypts, WebCrypto HMAC and Go's TLS 1.2 cipher lists get no warning. Diffie-Hellma",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "aaa21dd|gh-commits-plugins-official"
+    },
+    {
+      "id": "2ae02e5",
+      "title": "security-guidance: install the Agent SDK in the plugin's data folder (#7322)",
+      "date": "2026-12-10T20:37:20Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2ae02e543aee2bc526663eba5568e50f0fd2a70a",
+      "snippet": "Squash merge of 8 commits",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2ae02e5|gh-commits-plugins-official"
+    },
+    {
+      "id": "e61d0e2",
+      "title": "security-guidance: ask for stronger keys, ciphers, TLS and signature hashes (#7342)",
+      "date": "2026-12-10T19:18:01Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/e61d0e293a9f520392c033fe892b1cc964815ab4",
+      "snippet": "Squash merge of 1 commit",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "e61d0e2|gh-commits-plugins-official"
+    },
+    {
+      "id": "6500559",
+      "title": "Merge pull request #7341 from anthropics/mhegazy/sg-record-same-file",
+      "date": "2026-12-10T17:23:32Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/6500559ac0c6b14675505d038eb7a42e96efadb8",
+      "snippet": "security-guidance: shorten the record of reviewed commits only in the file that was read",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "6500559|gh-commits-plugins-official"
+    },
+    {
+      "id": "022e6fe",
+      "title": "Merge pull request #7327 from anthropics/mhegazy/sg-revert-7213",
+      "date": "2026-12-10T16:43:57Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/022e6feed97b449e8ef6a1861b45626edd607927",
+      "snippet": "security-guidance: revert \"review a printed commit in the folder where it was made\"",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "022e6fe|gh-commits-plugins-official"
+    },
+    {
+      "id": "ec807f1",
+      "title": "security-guidance: shorten the record of reviewed commits only in the file that was read",
+      "date": "2026-12-10T16:43:20Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/ec807f1ab0aca6f57c7cc5fcdbc0a331e38f0d43",
+      "snippet": "The record is read through one open file and shortened through a second one, opened by its name. When the name means another file by then, that file is now left as it is. The next review shortens the record.  Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "ec807f1|gh-commits-plugins-official"
+    },
+    {
+      "id": "0cac16e",
+      "title": "security-guidance: say which commits are not searched for keys",
+      "date": "2026-12-09T23:30:00Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/0cac16e4f513c65b12a7beed93edc73ebf31fb95",
+      "snippet": "Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "0cac16e|gh-commits-plugins-official"
+    },
+    {
+      "id": "5378bf0",
+      "title": "Merge main into the revert",
+      "date": "2026-12-09T23:23:05Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/5378bf0135f1f6d411c759c0311921e9451c3bfe",
+      "snippet": "Co-authored-by: mhegazy <mhegazy@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "5378bf0|gh-commits-plugins-official"
+    },
+    {
+      "id": "4e594c2",
+      "title": "Merge pull request #7301 from anthropics/mhegazy/sg-key-scan",
+      "date": "2026-12-09T23:23:02Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/4e594c24ccc40b701c7e2966896132f353cb8503",
+      "snippet": "security-guidance: look for live keys in commits",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "4e594c2|gh-commits-plugins-official"
+    },
     {
       "id": "4f1a475",
       "title": "Merge pull request #7323 from anthropics/mhegazy/sg-no-auto-maintenance",
@@ -447,116 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "5cec671|gh-commits-plugins-official"
-    },
-    {
-      "id": "c19319b",
-      "title": "Merge pull request #7211 from anthropics/mhegazy/sg-unusable-python-message",
-      "date": "2026-11-23T23:53:15Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/c19319bb92fa3c7840b4e1fc837d9fb52baa26db",
-      "snippet": "security-guidance: say which Python failed when none works",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "c19319b|gh-commits-plugins-official"
-    },
-    {
-      "id": "7069355",
-      "title": "Plugin workflows: hardening (#7206)",
-      "date": "2026-11-23T23:32:18Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/7069355e22838d3166195bba63049037ec04cbda",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "7069355|gh-commits-plugins-official"
-    },
-    {
-      "id": "10b5aa1",
-      "title": "security-guidance: say which Python failed when none works",
-      "date": "2026-11-23T21:11:46Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/10b5aa1b457a22481f377db18b131b16e228abb4",
-      "snippet": "When every interpreter the launcher tried failed, its message was the same as with no Python at all, so a version manager's shim with no version set read as Python not being installed.  The first line now names python3, python and py -3 with what they did, because Claude Code's terminal shows only t",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "10b5aa1|gh-commits-plugins-official"
-    },
-    {
-      "id": "7b7a29e",
-      "title": "Merge pull request #7209 from anthropics/bump/vercel",
-      "date": "2026-11-23T19:16:26Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/7b7a29e0458e3fd9417b0f46e403843b52958a83",
-      "snippet": "bump(vercel): 882e66c2 → 50af4780",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "7b7a29e|gh-commits-plugins-official"
-    },
-    {
-      "id": "fce198c",
-      "title": "security-guidance: state what the hooks report as usage data",
-      "date": "2026-11-23T18:15:33Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/fce198c3a13fb19b3326b783cb8ab14ccf55533c",
-      "snippet": "The README says what the values in the hooks' metrics field are, that Claude Code can add them to its usage metrics, and how to turn that off.  The deserialization warning describes the .pyc serializer instead of naming its module. A header test builds its made-up keys at run time.  Co-authored-by: ",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "fce198c|gh-commits-plugins-official"
-    },
-    {
-      "id": "65adb96",
-      "title": "bump(wix): 8fc544d3 → e2bc48eb (#7190)",
-      "date": "2026-11-23T14:44:47Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/65adb96f26deb662f6a993f74347d0ccd1a61a52",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "65adb96|gh-commits-plugins-official"
-    },
-    {
-      "id": "73c8cf3",
-      "title": "feat(theme-examples): add sound to Koi Pond and Falling Sand (#7191)",
-      "date": "2026-11-21T01:17:51Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/73c8cf3ea7e296057b467990f2f5d61b4c922260",
-      "snippet": "Squash merge of 1 commit",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "73c8cf3|gh-commits-plugins-official"
-    },
-    {
-      "id": "d586c3f",
-      "title": "Merge pull request #7143 from anthropics/mhegazy/sg-bump-2021",
-      "date": "2026-11-20T20:33:48Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/d586c3f10a8c2366179bf46b097b4f652622ffc6",
-      "snippet": "security-guidance: bump version to 2.0.21",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "d586c3f|gh-commits-plugins-official"
-    },
-    {
-      "id": "6dc81aa",
-      "title": "Merge pull request #7176 from anthropics/mhegazy/sg-pyenv-win-probe",
-      "date": "2026-11-20T20:33:30Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/6dc81aaaa133b1d776fb2fed02de18ac157558f8",
-      "snippet": "security-guidance: keep the interpreter check working through a .bat shim",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "6dc81aa|gh-commits-plugins-official"
-    },
-    {
-      "id": "ed60e06",
-      "title": "Merge pull request #7177 from anthropics/mhegazy/sg-other-repo-settings",
-      "date": "2026-11-20T20:33:14Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/ed60e06e2489b50db8d4d4c9144f7fbd577f153d",
-      "snippet": "security-guidance: skip other repositories whose settings change what git runs",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "ed60e06|gh-commits-plugins-official"
     }
   ]
 }

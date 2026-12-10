@@ -6,7 +6,87 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 20:11:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:08:37 GMT</lastBuildDate>
+    <item>
+      <title>security-guidance: cite the public announcement in the crypto warnings (#7348)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/098c6f4793a367cb7b41f77de6f4fb5113488352</link>
+      <guid isPermaLink="false">098c6f4</guid>
+      <pubDate>Thu, 10 Dec 2026 22:02:22 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Squash merge of 1 commit</description>
+    </item>
+    <item>
+      <title>security-guidance: post-quantum warnings, fewer wrong crypto warnings (#7344)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/aaa21dd8e09817a8baf92d7cc6cb93d15a16040f</link>
+      <guid isPermaLink="false">aaa21dd</guid>
+      <pubDate>Thu, 10 Dec 2026 20:37:37 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Corrects the instant warnings on weaker cryptography added in #7342 and adds two that follow NSA&apos;s CNSA guidance: one on new X25519, Ed25519 and P-256 keys, one on the smaller post-quantum key sizes.  Code that only decrypts, WebCrypto HMAC and Go&apos;s TLS 1.2 cipher lists get no warning. Diffie-Hellma</description>
+    </item>
+    <item>
+      <title>security-guidance: install the Agent SDK in the plugin&apos;s data folder (#7322)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/2ae02e543aee2bc526663eba5568e50f0fd2a70a</link>
+      <guid isPermaLink="false">2ae02e5</guid>
+      <pubDate>Thu, 10 Dec 2026 20:37:20 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Squash merge of 8 commits</description>
+    </item>
+    <item>
+      <title>security-guidance: ask for stronger keys, ciphers, TLS and signature hashes (#7342)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/e61d0e293a9f520392c033fe892b1cc964815ab4</link>
+      <guid isPermaLink="false">e61d0e2</guid>
+      <pubDate>Thu, 10 Dec 2026 19:18:01 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Squash merge of 1 commit</description>
+    </item>
+    <item>
+      <title>Merge pull request #7341 from anthropics/mhegazy/sg-record-same-file</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/6500559ac0c6b14675505d038eb7a42e96efadb8</link>
+      <guid isPermaLink="false">6500559</guid>
+      <pubDate>Thu, 10 Dec 2026 17:23:32 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: shorten the record of reviewed commits only in the file that was read</description>
+    </item>
+    <item>
+      <title>Merge pull request #7327 from anthropics/mhegazy/sg-revert-7213</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/022e6feed97b449e8ef6a1861b45626edd607927</link>
+      <guid isPermaLink="false">022e6fe</guid>
+      <pubDate>Thu, 10 Dec 2026 16:43:57 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: revert &quot;review a printed commit in the folder where it was made&quot;</description>
+    </item>
+    <item>
+      <title>security-guidance: shorten the record of reviewed commits only in the file that was read</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/ec807f1ab0aca6f57c7cc5fcdbc0a331e38f0d43</link>
+      <guid isPermaLink="false">ec807f1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:43:20 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>The record is read through one open file and shortened through a second one, opened by its name. When the name means another file by then, that file is now left as it is. The next review shortens the record.  Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: say which commits are not searched for keys</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/0cac16e4f513c65b12a7beed93edc73ebf31fb95</link>
+      <guid isPermaLink="false">0cac16e</guid>
+      <pubDate>Wed, 09 Dec 2026 23:30:00 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>Merge main into the revert</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/5378bf0135f1f6d411c759c0311921e9451c3bfe</link>
+      <guid isPermaLink="false">5378bf0</guid>
+      <pubDate>Wed, 09 Dec 2026 23:23:05 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Co-authored-by: mhegazy &lt;mhegazy@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>Merge pull request #7301 from anthropics/mhegazy/sg-key-scan</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/4e594c24ccc40b701c7e2966896132f353cb8503</link>
+      <guid isPermaLink="false">4e594c2</guid>
+      <pubDate>Wed, 09 Dec 2026 23:23:02 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>security-guidance: look for live keys in commits</description>
+    </item>
     <item>
       <title>Merge pull request #7323 from anthropics/mhegazy/sg-no-auto-maintenance</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/4f1a475e47fb7cc0cf237586d973cc3d14b2a9c2</link>
@@ -326,86 +406,6 @@
       <pubDate>Mon, 23 Nov 2026 23:53:40 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>security-guidance: state what the hooks report as usage data</description>
-    </item>
-    <item>
-      <title>Merge pull request #7211 from anthropics/mhegazy/sg-unusable-python-message</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/c19319bb92fa3c7840b4e1fc837d9fb52baa26db</link>
-      <guid isPermaLink="false">c19319b</guid>
-      <pubDate>Mon, 23 Nov 2026 23:53:15 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: say which Python failed when none works</description>
-    </item>
-    <item>
-      <title>Plugin workflows: hardening (#7206)</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/7069355e22838d3166195bba63049037ec04cbda</link>
-      <guid isPermaLink="false">7069355</guid>
-      <pubDate>Mon, 23 Nov 2026 23:32:18 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description/>
-    </item>
-    <item>
-      <title>security-guidance: say which Python failed when none works</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/10b5aa1b457a22481f377db18b131b16e228abb4</link>
-      <guid isPermaLink="false">10b5aa1</guid>
-      <pubDate>Mon, 23 Nov 2026 21:11:46 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>When every interpreter the launcher tried failed, its message was the same as with no Python at all, so a version manager&apos;s shim with no version set read as Python not being installed.  The first line now names python3, python and py -3 with what they did, because Claude Code&apos;s terminal shows only t</description>
-    </item>
-    <item>
-      <title>Merge pull request #7209 from anthropics/bump/vercel</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/7b7a29e0458e3fd9417b0f46e403843b52958a83</link>
-      <guid isPermaLink="false">7b7a29e</guid>
-      <pubDate>Mon, 23 Nov 2026 19:16:26 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>bump(vercel): 882e66c2 → 50af4780</description>
-    </item>
-    <item>
-      <title>security-guidance: state what the hooks report as usage data</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/fce198c3a13fb19b3326b783cb8ab14ccf55533c</link>
-      <guid isPermaLink="false">fce198c</guid>
-      <pubDate>Mon, 23 Nov 2026 18:15:33 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>The README says what the values in the hooks&apos; metrics field are, that Claude Code can add them to its usage metrics, and how to turn that off.  The deserialization warning describes the .pyc serializer instead of naming its module. A header test builds its made-up keys at run time.  Co-authored-by: </description>
-    </item>
-    <item>
-      <title>bump(wix): 8fc544d3 → e2bc48eb (#7190)</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/65adb96f26deb662f6a993f74347d0ccd1a61a52</link>
-      <guid isPermaLink="false">65adb96</guid>
-      <pubDate>Mon, 23 Nov 2026 14:44:47 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description/>
-    </item>
-    <item>
-      <title>feat(theme-examples): add sound to Koi Pond and Falling Sand (#7191)</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/73c8cf3ea7e296057b467990f2f5d61b4c922260</link>
-      <guid isPermaLink="false">73c8cf3</guid>
-      <pubDate>Sat, 21 Nov 2026 01:17:51 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Squash merge of 1 commit</description>
-    </item>
-    <item>
-      <title>Merge pull request #7143 from anthropics/mhegazy/sg-bump-2021</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/d586c3f10a8c2366179bf46b097b4f652622ffc6</link>
-      <guid isPermaLink="false">d586c3f</guid>
-      <pubDate>Fri, 20 Nov 2026 20:33:48 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: bump version to 2.0.21</description>
-    </item>
-    <item>
-      <title>Merge pull request #7176 from anthropics/mhegazy/sg-pyenv-win-probe</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/6dc81aaaa133b1d776fb2fed02de18ac157558f8</link>
-      <guid isPermaLink="false">6dc81aa</guid>
-      <pubDate>Fri, 20 Nov 2026 20:33:30 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: keep the interpreter check working through a .bat shim</description>
-    </item>
-    <item>
-      <title>Merge pull request #7177 from anthropics/mhegazy/sg-other-repo-settings</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/ed60e06e2489b50db8d4d4c9144f7fbd577f153d</link>
-      <guid isPermaLink="false">ed60e06</guid>
-      <pubDate>Fri, 20 Nov 2026 20:33:14 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: skip other repositories whose settings change what git runs</description>
     </item>
   </channel>
 </rss>
