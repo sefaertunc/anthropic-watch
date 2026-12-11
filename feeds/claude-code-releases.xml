@@ -6,7 +6,18 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 22:08:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:00:30 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.346</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.346</link>
+      <guid isPermaLink="false">v2.1.346</guid>
+      <pubDate>Fri, 11 Dec 2026 19:54:56 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
+- Added a warning to claude plugin uninstall and /plugin when a plugin&apos;s saved options or secrets may not have been deleted, with what to do next
+- A</description>
+    </item>
     <item>
       <title>v2.1.345</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.345</link>
@@ -513,16 +524,6 @@
 - Added CLAUDECODEDISABLEWEBFETCH environment variable to turn off the WebFetch tool
 - Added claude --desktop to open the Claude desktop app on the current directory, or on a session with --continue / --resume &lt;id&gt;
 - Added claude plugin configure &lt;plugin&gt; to show a plugin&apos;s options an</description>
-    </item>
-    <item>
-      <title>v2.1.284</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.284</link>
-      <guid isPermaLink="false">v2.1.284</guid>
-      <pubDate>Mon, 28 Sep 2026 18:02:03 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added Claude Sonnet 5.5 (claude-sonnet-5-5), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads
-- Added a &quot;Yes, but ask again next time&quot; answer to auto mode&apos;s prompt before a read outside the working directories, so you can al</description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,119 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-10T22:08:37.480Z",
+  "generated": "2026-12-11T23:00:30.671Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "c976f69",
+      "title": "security-guidance: bump to 2.0.25 (#7356)",
+      "date": "2026-12-11T16:27:58Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/c976f697a0dd0ea98e9836908c6954f490674239",
+      "snippet": "Co-authored-by: Claude <noreply@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "c976f69|gh-commits-plugins-official"
+    },
+    {
+      "id": "d510031",
+      "title": "security-guidance: keep a working Agent SDK install when its check is stopped (#7355)",
+      "date": "2026-12-11T16:22:03Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/d510031e8c061891a81861044bc86e2f7111a2ef",
+      "snippet": "When a session ends while the import check runs, the check is ended with exit code 1 on Windows and by a signal elsewhere. Both counted as a broken install, and the rebuild starts by deleting it.  See #7343  Co-authored-by: Claude <noreply@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "d510031|gh-commits-plugins-official"
+    },
+    {
+      "id": "e78d1bb",
+      "title": "security-guidance: cheaper second pass of the commit review (#7353)",
+      "date": "2026-12-11T16:21:58Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/e78d1bbb5cf2fa1ec4abf0075c7263fdbcbb3ffe",
+      "snippet": "* security-guidance: let the repeat of the commit review's first look use the prompt cache  The second pass sent the whole prompt again as one new block, so the diff was written to the cache a second time. Sent as two blocks, the first is the same as the first pass's and can be read from the cache. ",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "e78d1bb|gh-commits-plugins-official"
+    },
+    {
+      "id": "ea51aa0",
+      "title": "security-guidance: crypto warnings for Java, Kotlin, C#, Ruby and PHP (#7349)",
+      "date": "2026-12-11T16:21:53Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/ea51aa02c5256e06b00b0ceec33f90928678a3fb",
+      "snippet": "* security-guidance: crypto warnings for Java, Kotlin, C#, Ruby and PHP  The instant warnings on cryptography mistakes only looked at Go, JavaScript, TypeScript, Python and Rust. The same warnings now also cover Java, Kotlin, C#, Ruby and PHP, with advice that names each language's own functions. Te",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "ea51aa0|gh-commits-plugins-official"
+    },
+    {
+      "id": "2312c5d",
+      "title": "security-guidance: crypto warnings for scripts and config files (#7345)",
+      "date": "2026-12-11T16:21:48Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2312c5d8a39eb9337ed45a5a4c2f56006a7eaa6f",
+      "snippet": "* security-guidance: crypto warnings for scripts and config files  Warn on certificate and SSH host key checks that are turned off, TLS 1.1 or older, broken ciphers, short keys and guessable secrets in shell scripts, Dockerfiles, YAML, Terraform and web server configuration.  * security-guidance: ke",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2312c5d|gh-commits-plugins-official"
+    },
+    {
+      "id": "a0e20ee",
+      "title": "security-guidance: warn on more SSH host keys and unsigned Rust JWTs (#7347)",
+      "date": "2026-12-11T16:21:37Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/a0e20ee7fc49a708675ab605bfcbf9348662d1e2",
+      "snippet": "The edit warning for an unchecked SSH host key knew only Go's InsecureIgnoreHostKey and paramiko's AutoAddPolicy and WarningPolicy. It now also knows ssh2 (JavaScript), russh, openssh and async-ssh2-tokio (Rust), asyncssh, pysftp and paramiko policies that accept any key (Python), Go callbacks that ",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "a0e20ee|gh-commits-plugins-official"
+    },
+    {
+      "id": "f8c3f7d",
+      "title": "security-guidance: keep a commit's findings count when its record is shortened (#7354)",
+      "date": "2026-12-11T16:00:20Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/f8c3f7d73a85fa47912ae10314b09d582ab06b1e",
+      "snippet": "Squash merge of 1 commit",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "f8c3f7d|gh-commits-plugins-official"
+    },
+    {
+      "id": "990bd4a",
+      "title": "security-guidance: correct the review cost estimate (#7352)",
+      "date": "2026-12-11T15:54:36Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/990bd4af99f186b4ebec2e9c5c0c1558d0ce47b4",
+      "snippet": "Squash merge of 1 commit",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "990bd4a|gh-commits-plugins-official"
+    },
+    {
+      "id": "60e6c44",
+      "title": "Merge pull request #7118 from anthropics/champion-kit-0.5.1",
+      "date": "2026-12-11T06:07:34Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/60e6c443233dcc096fe1b0f571d009689815ad92",
+      "snippet": "champion-kit 0.5.1: bound scout output and commit framing, mode note",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "60e6c44|gh-commits-plugins-official"
+    },
+    {
+      "id": "2e5ce8a",
+      "title": "champion-kit: let the question digest list ids from more trackers",
+      "date": "2026-12-11T00:05:09Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2e5ce8a2bc361c252c8dc7c7d869d1944a8eab61",
+      "snippet": "The weekly question digest printed \"other\" for issues whose ids are not a plain number or an ABC-123 key. That covered trackers such as Asana, Notion, Trello and ClickUp.  The key pattern now allows letters, digits and dashes, up to 36 characters, and must start with a letter or digit. A key must co",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2e5ce8a|gh-commits-plugins-official"
+    },
     {
       "id": "098c6f4",
       "title": "security-guidance: cite the public announcement in the crypto warnings (#7348)",
@@ -447,116 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "6f41066|gh-commits-plugins-official"
-    },
-    {
-      "id": "d9e78ca",
-      "title": "Remove convex plugin (#7238)",
-      "date": "2026-12-01T01:16:56Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938",
-      "snippet": "Removes the convex entry from the marketplace. Maps the name to null in renames, because convex-backend still points to it.  Co-authored-by: abibbs-ant <222481445+abibbs-ant@users.noreply.github.com>",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "d9e78ca|gh-commits-plugins-official"
-    },
-    {
-      "id": "0fbfda5",
-      "title": "Merge pull request #7224 from anthropics/claude-security-v0.13.1",
-      "date": "2026-11-25T22:51:26Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/0fbfda5a91f4adc311daca25acc99132f40f0b6e",
-      "snippet": "Claude Security Plugin - v0.13.1",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "0fbfda5|gh-commits-plugins-official"
-    },
-    {
-      "id": "795e7de",
-      "title": "Keep the claude-security samples as they are on main",
-      "date": "2026-11-25T21:44:41Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/795e7de78ce245afe553d299be32b3eac3e741f0",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "795e7de|gh-commits-plugins-official"
-    },
-    {
-      "id": "bd81c1a",
-      "title": "Claude Security Plugin - v0.13.1",
-      "date": "2026-11-25T21:43:16Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/bd81c1af22a21a4466a3bb516b6156064a78551d",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "bd81c1a|gh-commits-plugins-official"
-    },
-    {
-      "id": "6985b2d",
-      "title": "Merge pull request #7218 from anthropics/csec-plugin-gha-no-release-commit",
-      "date": "2026-11-24T21:14:45Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/6985b2d88dc08b4a0d202f5f0301f02e360b9cb1",
-      "snippet": "Remove specific commit reference for claude-security",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "6985b2d|gh-commits-plugins-official"
-    },
-    {
-      "id": "1da4bcb",
-      "title": "Remove specific commit reference for claude-security",
-      "date": "2026-11-24T21:13:53Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/1da4bcbd7648e82771db21c9a2841e1c42c22643",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "1da4bcb|gh-commits-plugins-official"
-    },
-    {
-      "id": "d0d5142",
-      "title": "Merge pull request #7217 from anthropics/claude-security-v0.13.0",
-      "date": "2026-11-24T20:54:09Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/d0d514288960e7a78e1a76e4a3ec694416458726",
-      "snippet": "Claude Security Plugin - v0.13.0",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "d0d5142|gh-commits-plugins-official"
-    },
-    {
-      "id": "05790c0",
-      "title": "Update the claude-security description",
-      "date": "2026-11-24T20:30:45Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/05790c0871eea870c8c1103bb4a72542472f1ec0",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "05790c0|gh-commits-plugins-official"
-    },
-    {
-      "id": "beb1e2b",
-      "title": "Claude Security Plugin - v0.13.0",
-      "date": "2026-11-24T20:20:21Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/beb1e2b0f1088800e7a15f30885e028522b6444c",
-      "snippet": null,
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "beb1e2b|gh-commits-plugins-official"
-    },
-    {
-      "id": "5cec671",
-      "title": "Merge pull request #7207 from anthropics/mhegazy/sg-usage-data-readme",
-      "date": "2026-11-23T23:53:40Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/5cec6716767283f4675a05f5f8855b5b49c81783",
-      "snippet": "security-guidance: state what the hooks report as usage data",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "5cec671|gh-commits-plugins-official"
     }
   ]
 }
