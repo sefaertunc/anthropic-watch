@@ -5,9 +5,20 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-13T21:02:25.839Z",
+  "generated": "2026-12-15T00:55:00.097Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "0.2.194",
+      "title": "0.2.194",
+      "date": "2026-12-15T00:54:10.883Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/main/CHANGELOG.md",
+      "snippet": "New Features\n- waitforbackgroundagents option: When enabled, receiveresponse() keeps reading after a ResultMessage while background sub-agents are still running, yielding their results as they finish. Without it, background work started by Claude could be silently lost on disconnect(). The SDK now a",
+      "source": "agent-sdk-py-changelog",
+      "sourceCategory": "core",
+      "sourceName": "Agent SDK Python Changelog",
+      "uniqueKey": "0.2.194|agent-sdk-py-changelog"
+    },
     {
       "id": "0.2.178",
       "title": "0.2.178",
@@ -546,17 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Agent SDK Python Changelog",
       "uniqueKey": "0.2.121|agent-sdk-py-changelog"
-    },
-    {
-      "id": "0.2.120",
-      "title": "0.2.120",
-      "date": "2026-07-16T08:17:07.380Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/blob/main/CHANGELOG.md",
-      "snippet": "Internal/Other Changes\n- Updated bundled Claude CLI to version 2.1.211",
-      "source": "agent-sdk-py-changelog",
-      "sourceCategory": "core",
-      "sourceName": "Agent SDK Python Changelog",
-      "uniqueKey": "0.2.120|agent-sdk-py-changelog"
     }
   ]
 }

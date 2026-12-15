@@ -6,7 +6,63 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Sun, 13 Dec 2026 21:02:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:55:00 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #7364 from anthropics/fix/manufacturing-lockout</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/b0128d0087f8ba1c019f5eb68be4484c415c0e0f</link>
+      <guid isPermaLink="false">b0128d0</guid>
+      <pubDate>Mon, 14 Dec 2026 22:10:31 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>claude-for-manufacturing 1.0.1: always show lockout advice for seized machines</description>
+    </item>
+    <item>
+      <title>security-guidance: bump to 2.0.26 (#7373)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/088e6818e6fe62c5985270a28a25b00cbcd555ed</link>
+      <guid isPermaLink="false">088e681</guid>
+      <pubDate>Mon, 14 Dec 2026 21:48:15 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Co-authored-by: Claude &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: keep commit review findings in scripts and examples (#7357)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/948ab2cc57a1bd532be8fc5e9fe03c09c816f371</link>
+      <guid isPermaLink="false">948ab2c</guid>
+      <pubDate>Mon, 14 Dec 2026 21:47:16 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>The second look dropped a real finding when every changed file was under scripts/, dev/, tools/ or examples/, or behind a __main__ guard. Only test data under testdata/ or fixtures/ is left out now.  A comment that says a check happens elsewhere no longer counts as that check.  Co-authored-by: Claud</description>
+    </item>
+    <item>
+      <title>security-guidance: take file names and the diff literally in reviews (#7372)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/6d6c0e4b1c02fec08dd205ec47e1c93ae3f07bee</link>
+      <guid isPermaLink="false">6d6c0e4</guid>
+      <pubDate>Mon, 14 Dec 2026 21:46:49 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>The end-of-turn review gave git its list of changed files as patterns. Each path is now one file name, and a name that begins with two dots counts as inside the repository.  Commit and push reviews, and the one-turn review through the Agent SDK, send the diff in a block of its own, followed by a fix</description>
+    </item>
+    <item>
+      <title>security-guidance: no innerHTML warning for a constant or sanitized value (#7362)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/5d3e5a8b03bcf2b1bcac9e814d85779788f2871a</link>
+      <guid isPermaLink="false">5d3e5a8</guid>
+      <pubDate>Mon, 14 Dec 2026 19:13:26 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Squash merge of 3 commits</description>
+    </item>
+    <item>
+      <title>claude-for-manufacturing: fewer false lockout lines, fix output on Windows</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/471365b11845a524741b94a2c01c94f4fe5fcf15</link>
+      <guid isPermaLink="false">471365b</guid>
+      <pubDate>Mon, 14 Dec 2026 18:40:59 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description/>
+    </item>
+    <item>
+      <title>claude-for-manufacturing 1.0.1: always show lockout advice for seized machines</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/af6970ac532c0b161c36f58f38a2aefff324fc8a</link>
+      <guid isPermaLink="false">af6970a</guid>
+      <pubDate>Sun, 13 Dec 2026 01:54:02 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description/>
+    </item>
     <item>
       <title>security-guidance: bump to 2.0.25 (#7356)</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/c976f697a0dd0ea98e9836908c6954f490674239</link>
@@ -350,62 +406,6 @@
       <pubDate>Fri, 04 Dec 2026 23:44:41 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>security-guidance: wait longer after each failed Agent SDK install</description>
-    </item>
-    <item>
-      <title>Merge pull request #7296 from anthropics/mhegazy/sg-no-lazy-fetch</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/5f5bf4b5c20d104d0a40d34b25ea656b19dd25fd</link>
-      <guid isPermaLink="false">5f5bf4b</guid>
-      <pubDate>Fri, 04 Dec 2026 23:43:57 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: never download objects to look up a rename</description>
-    </item>
-    <item>
-      <title>Merge pull request #7297 from anthropics/mhegazy/sg-prompt-no-wait</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/4e871a4525d38ab7470232e5915e6cc4b5d0b5c0</link>
-      <guid isPermaLink="false">4e871a4</guid>
-      <pubDate>Fri, 04 Dec 2026 23:43:49 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: send prompts without waiting for the plugin</description>
-    </item>
-    <item>
-      <title>Merge pull request #7250 from anthropics/code-modernization-1.2.0</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/9555ab2ea7f859f614e6302923fc9a4b559c3f99</link>
-      <guid isPermaLink="false">9555ab2</guid>
-      <pubDate>Wed, 02 Dec 2026 03:39:02 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>code-modernization: choose rule-extraction depth, and smaller shards</description>
-    </item>
-    <item>
-      <title>Merge pull request #7259 from anthropics/bump/aws-startup-advisor</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499</link>
-      <guid isPermaLink="false">5b63c10</guid>
-      <pubDate>Tue, 01 Dec 2026 22:38:40 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>bump(aws-startup-advisor): b310d1c4 → ac9c3f9e</description>
-    </item>
-    <item>
-      <title>Merge pull request #7258 from anthropics/scan-plugins-review-in-parts</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/ced2fd37d768999db82a2f95fe90ea8c0e8cc34b</link>
-      <guid isPermaLink="false">ced2fd3</guid>
-      <pubDate>Tue, 01 Dec 2026 22:05:27 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>scan-plugins: review large plugins in parts</description>
-    </item>
-    <item>
-      <title>scan-plugins: pin the version that reviews large plugins in parts</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/903c81b780fce8e1fb3bd7bddf8f3011983161fa</link>
-      <guid isPermaLink="false">903c81b</guid>
-      <pubDate>Tue, 01 Dec 2026 21:58:13 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Co-authored-by: jordanecker &lt;jordanecker@anthropic.com&gt;</description>
-    </item>
-    <item>
-      <title>code-modernization: choose rule-extraction depth and approve a number of agents</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/6f410661a18fefb6768fe37f5f6ffc599204eb10</link>
-      <guid isPermaLink="false">6f41066</guid>
-      <pubDate>Tue, 01 Dec 2026 09:19:25 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>Add --depth standard|thorough. Standard, the default, keeps the previous extraction wording; Thorough writes one rule per decision and costs more. Every run shows the estimate for both and never starts more agents than were approved.  Spread batches over the system and size them by the densest shard</description>
     </item>
   </channel>
 </rss>

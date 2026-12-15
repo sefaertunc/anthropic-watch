@@ -5,9 +5,86 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-13T21:02:25.862Z",
+  "generated": "2026-12-15T00:55:00.125Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "b0128d0",
+      "title": "Merge pull request #7364 from anthropics/fix/manufacturing-lockout",
+      "date": "2026-12-14T22:10:31Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/b0128d0087f8ba1c019f5eb68be4484c415c0e0f",
+      "snippet": "claude-for-manufacturing 1.0.1: always show lockout advice for seized machines",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "b0128d0|gh-commits-plugins-official"
+    },
+    {
+      "id": "088e681",
+      "title": "security-guidance: bump to 2.0.26 (#7373)",
+      "date": "2026-12-14T21:48:15Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/088e6818e6fe62c5985270a28a25b00cbcd555ed",
+      "snippet": "Co-authored-by: Claude <noreply@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "088e681|gh-commits-plugins-official"
+    },
+    {
+      "id": "948ab2c",
+      "title": "security-guidance: keep commit review findings in scripts and examples (#7357)",
+      "date": "2026-12-14T21:47:16Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/948ab2cc57a1bd532be8fc5e9fe03c09c816f371",
+      "snippet": "The second look dropped a real finding when every changed file was under scripts/, dev/, tools/ or examples/, or behind a __main__ guard. Only test data under testdata/ or fixtures/ is left out now.  A comment that says a check happens elsewhere no longer counts as that check.  Co-authored-by: Claud",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "948ab2c|gh-commits-plugins-official"
+    },
+    {
+      "id": "6d6c0e4",
+      "title": "security-guidance: take file names and the diff literally in reviews (#7372)",
+      "date": "2026-12-14T21:46:49Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/6d6c0e4b1c02fec08dd205ec47e1c93ae3f07bee",
+      "snippet": "The end-of-turn review gave git its list of changed files as patterns. Each path is now one file name, and a name that begins with two dots counts as inside the repository.  Commit and push reviews, and the one-turn review through the Agent SDK, send the diff in a block of its own, followed by a fix",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "6d6c0e4|gh-commits-plugins-official"
+    },
+    {
+      "id": "5d3e5a8",
+      "title": "security-guidance: no innerHTML warning for a constant or sanitized value (#7362)",
+      "date": "2026-12-14T19:13:26Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/5d3e5a8b03bcf2b1bcac9e814d85779788f2871a",
+      "snippet": "Squash merge of 3 commits",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "5d3e5a8|gh-commits-plugins-official"
+    },
+    {
+      "id": "471365b",
+      "title": "claude-for-manufacturing: fewer false lockout lines, fix output on Windows",
+      "date": "2026-12-14T18:40:59Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/471365b11845a524741b94a2c01c94f4fe5fcf15",
+      "snippet": null,
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "471365b|gh-commits-plugins-official"
+    },
+    {
+      "id": "af6970a",
+      "title": "claude-for-manufacturing 1.0.1: always show lockout advice for seized machines",
+      "date": "2026-12-13T01:54:02Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/af6970ac532c0b161c36f58f38a2aefff324fc8a",
+      "snippet": null,
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "af6970a|gh-commits-plugins-official"
+    },
     {
       "id": "c976f69",
       "title": "security-guidance: bump to 2.0.25 (#7356)",
@@ -480,83 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "37b16a9|gh-commits-plugins-official"
-    },
-    {
-      "id": "5f5bf4b",
-      "title": "Merge pull request #7296 from anthropics/mhegazy/sg-no-lazy-fetch",
-      "date": "2026-12-04T23:43:57Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/5f5bf4b5c20d104d0a40d34b25ea656b19dd25fd",
-      "snippet": "security-guidance: never download objects to look up a rename",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "5f5bf4b|gh-commits-plugins-official"
-    },
-    {
-      "id": "4e871a4",
-      "title": "Merge pull request #7297 from anthropics/mhegazy/sg-prompt-no-wait",
-      "date": "2026-12-04T23:43:49Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/4e871a4525d38ab7470232e5915e6cc4b5d0b5c0",
-      "snippet": "security-guidance: send prompts without waiting for the plugin",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "4e871a4|gh-commits-plugins-official"
-    },
-    {
-      "id": "9555ab2",
-      "title": "Merge pull request #7250 from anthropics/code-modernization-1.2.0",
-      "date": "2026-12-02T03:39:02Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/9555ab2ea7f859f614e6302923fc9a4b559c3f99",
-      "snippet": "code-modernization: choose rule-extraction depth, and smaller shards",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "9555ab2|gh-commits-plugins-official"
-    },
-    {
-      "id": "5b63c10",
-      "title": "Merge pull request #7259 from anthropics/bump/aws-startup-advisor",
-      "date": "2026-12-01T22:38:40Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499",
-      "snippet": "bump(aws-startup-advisor): b310d1c4 → ac9c3f9e",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "5b63c10|gh-commits-plugins-official"
-    },
-    {
-      "id": "ced2fd3",
-      "title": "Merge pull request #7258 from anthropics/scan-plugins-review-in-parts",
-      "date": "2026-12-01T22:05:27Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/ced2fd37d768999db82a2f95fe90ea8c0e8cc34b",
-      "snippet": "scan-plugins: review large plugins in parts",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "ced2fd3|gh-commits-plugins-official"
-    },
-    {
-      "id": "903c81b",
-      "title": "scan-plugins: pin the version that reviews large plugins in parts",
-      "date": "2026-12-01T21:58:13Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/903c81b780fce8e1fb3bd7bddf8f3011983161fa",
-      "snippet": "Co-authored-by: jordanecker <jordanecker@anthropic.com>",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "903c81b|gh-commits-plugins-official"
-    },
-    {
-      "id": "6f41066",
-      "title": "code-modernization: choose rule-extraction depth and approve a number of agents",
-      "date": "2026-12-01T09:19:25Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/6f410661a18fefb6768fe37f5f6ffc599204eb10",
-      "snippet": "Add --depth standard|thorough. Standard, the default, keeps the previous extraction wording; Thorough writes one rule per decision and costs more. Every run shows the estimate for both and never starts more agents than were approved.  Spread batches over the system and size them by the densest shard",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "6f41066|gh-commits-plugins-official"
     }
   ]
 }
