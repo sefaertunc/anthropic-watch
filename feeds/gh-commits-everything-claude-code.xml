@@ -6,7 +6,87 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:00:39 GMT</lastBuildDate>
+    <item>
+      <title>fix(commands): resolve ECC scripts from the install root (#4128)</title>
+      <link>https://github.com/affaan-m/ECC/commit/bf100d562a6643406a67a0ec3c63a6b68058112f</link>
+      <guid isPermaLink="false">bf100d5</guid>
+      <pubDate>Tue, 15 Dec 2026 20:34:03 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(commands): resolve ECC scripts from the install root  * fix(commands): fall back to valid ECC install roots  Check each candidate for the requested script and include OpenCode configuration and Claude project installs.  * test: isolate ECC startup probe and document audit dependencies  * docs:</description>
+    </item>
+    <item>
+      <title>Merge pull request #4307 from haelyra/repair/gateguard-batch-and-retry</title>
+      <link>https://github.com/affaan-m/ECC/commit/98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5</link>
+      <guid isPermaLink="false">98f77d1</guid>
+      <pubDate>Tue, 15 Dec 2026 13:35:16 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix(gateguard): preserve batch denials and clarify retry instructions</description>
+    </item>
+    <item>
+      <title>test(gateguard): enforce pass boundaries and document batch limits</title>
+      <link>https://github.com/affaan-m/ECC/commit/2eac1f44bee8a21dcc858ceb86ac52863f41693e</link>
+      <guid isPermaLink="false">2eac1f4</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:29 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>Merge main into repair/gateguard-batch-and-retry</title>
+      <link>https://github.com/affaan-m/ECC/commit/33d14f4fac68581caf53d6abd04d3b4c030e7b56</link>
+      <guid isPermaLink="false">33d14f4</guid>
+      <pubDate>Tue, 15 Dec 2026 12:59:38 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>feat(commands): support GitLab merge requests in /review-pr (#4060)</title>
+      <link>https://github.com/affaan-m/ECC/commit/9ed38b51d1ae8c7c256e5db53020ac5944277b85</link>
+      <guid isPermaLink="false">9ed38b5</guid>
+      <pubDate>Tue, 15 Dec 2026 12:48:03 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* feat(commands): support GitLab merge requests in /review-pr  Step 1 only fetched the change with `gh pr view`, so the command stopped on GitLab repositories. Keep GitHub as the default and use `glab mr view` and `glab mr diff` when the target is a GitLab merge request.  Co-Authored-By: Claude Opus</description>
+    </item>
+    <item>
+      <title>Merge main into repair/gateguard-batch-and-retry</title>
+      <link>https://github.com/affaan-m/ECC/commit/ec9896aab3127bd5df23611c694e0963bda7d335</link>
+      <guid isPermaLink="false">ec9896a</guid>
+      <pubDate>Tue, 15 Dec 2026 12:46:07 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(gateguard): retain exact batch evidence and preserve failed snapshots</title>
+      <link>https://github.com/affaan-m/ECC/commit/6327455c8b83c4ce5dc6007aa65803a7913e0ce1</link>
+      <guid isPermaLink="false">6327455</guid>
+      <pubDate>Tue, 15 Dec 2026 11:46:49 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Keep a validated exact message id separately from inferred membership, including when the current turn is absent or the denied call leaves the transcript tail. Preserve learned identity across stale state merges and skip settlement for gates without a denied call.  Leave the previous snapshot intact</description>
+    </item>
+    <item>
+      <title>docs(ko-KR): translate Swift skill guides (#4057)</title>
+      <link>https://github.com/affaan-m/ECC/commit/49ae5e42129ef79f41eab659eb65068dbd7df0b2</link>
+      <guid isPermaLink="false">49ae5e4</guid>
+      <pubDate>Tue, 15 Dec 2026 11:27:22 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* docs(ko-KR): translate Swift skill guides  * docs(ko-KR): translate SwiftUI example comments  * docs(ko-KR): translate Swift actor persistence example comments  * docs(ko-KR): translate Swift protocol DI testing example comments</description>
+    </item>
+    <item>
+      <title>Merge current main into GateGuard batch and retry integration</title>
+      <link>https://github.com/affaan-m/ECC/commit/9d3e058e24bae18882cf47cecf5b315f50c7c43d</link>
+      <guid isPermaLink="false">9d3e058</guid>
+      <pubDate>Tue, 15 Dec 2026 11:15:03 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(gateguard): preserve exact batch checks and durable inference exits</title>
+      <link>https://github.com/affaan-m/ECC/commit/b3da8c54e44468fd881e3a221ef509093addce9e</link>
+      <guid isPermaLink="false">b3da8c5</guid>
+      <pubDate>Tue, 15 Dec 2026 11:14:42 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Remember positive newer-message evidence, preserve exact-message denials when the scanned turn is clipped, and retry settlement writes once. Report persistent write failures without skipping later MultiEdit paths. Align both inference bounds in the skill and design notes and refresh the derived regi</description>
+    </item>
     <item>
       <title>Merge pull request #4052 from affaan-m/repair/combined-postmerge-20261119</title>
       <link>https://github.com/affaan-m/ECC/commit/4adeee6732a12d1540f49a4d50a38ce8c97f9a53</link>
@@ -326,86 +406,6 @@
       <pubDate>Sun, 25 Oct 2026 23:30:50 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description/>
-    </item>
-    <item>
-      <title>Merge pull request #3583 from Tivonsico/fix/skill-run-timestamp-type-20261014</title>
-      <link>https://github.com/affaan-m/ECC/commit/f3904009440af24f00617343910ee89714df8be3</link>
-      <guid isPermaLink="false">f390400</guid>
-      <pubDate>Sun, 25 Oct 2026 23:16:34 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix(skill-tracker): reject non-string execution timestamps</description>
-    </item>
-    <item>
-      <title>Merge pull request #3732 from affaan-m/stewardship/opencode-jsonc-3590-20261025</title>
-      <link>https://github.com/affaan-m/ECC/commit/e2be9b5ac447810b34e27065934ebbb643a9e702</link>
-      <guid isPermaLink="false">e2be9b5</guid>
-      <pubDate>Sun, 25 Oct 2026 22:48:10 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix(install): integrate reviewed OpenCode JSONC fix with malformed-comma guard</description>
-    </item>
-    <item>
-      <title>docs: correct MODULE_NOT_FOUND plugin cache path (#3586)</title>
-      <link>https://github.com/affaan-m/ECC/commit/90606c8315ee09cafc303515c5f33024db6b9882</link>
-      <guid isPermaLink="false">90606c8</guid>
-      <pubDate>Tue, 20 Oct 2026 21:28:23 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>* docs: correct MODULE_NOT_FOUND plugin cache path  Point the install command at cache/ecc/ecc/&lt;version&gt;. The cache/ecc directory itself has no package.json.  * docs: explain the MODULE_NOT_FOUND version placeholder  Tell readers to replace &lt;version&gt; with the version from claude plugin list before r</description>
-    </item>
-    <item>
-      <title>fix(install): treat .pi as a foreign platform path (#3560)</title>
-      <link>https://github.com/affaan-m/ECC/commit/30b68924ae9729159f44326aa3134b1d9d67c0e2</link>
-      <guid isPermaLink="false">30b6892</guid>
-      <pubDate>Tue, 20 Oct 2026 19:37:53 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>The platform-configs module lists `.pi`, but PLATFORM_SOURCE_PATH_OWNERS had no entry for it, so isForeignPlatformPath() returned false and every install-apply target (e.g. `--target opencode`) copied the Pi harness adapter (.pi/README.md, .pi/extensions/*) into its config root and recorded it as EC</description>
-    </item>
-    <item>
-      <title>ci: replace the 33-way test matrix with full and package-manager lanes</title>
-      <link>https://github.com/affaan-m/ECC/commit/07971588f8ac7a60080ba8c1b7920c9e8e733e7d</link>
-      <guid isPermaLink="false">0797158</guid>
-      <pubDate>Mon, 19 Oct 2026 02:45:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>The test job ran the entire suite on 3 OSes x 3 Node lines x 4 package managers, 33 full runs per push. Windows lanes took 28 to 39 minutes and macOS 14 to 19, so one push queued about 1.5 hours of wall clock behind runner concurrency, and timing-sensitive tests got 33 chances to flake. The package-</description>
-    </item>
-    <item>
-      <title>test(runner): add a worker pool and an ECC_TEST_ONLY filter to run-all</title>
-      <link>https://github.com/affaan-m/ECC/commit/9471ef4724ddcdf8f3de302f08c1ee38c8ef7721</link>
-      <guid isPermaLink="false">9471ef4</guid>
-      <pubDate>Mon, 19 Oct 2026 01:20:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>The runner executed 422 files one process at a time, which is most of the 12 to 40 minutes a CI lane spends in &quot;Run tests&quot;. ECC_TEST_JOBS above 1 now runs files through a pool of that many processes; output is still buffered and printed per file, so logs read the same. The default stays 1 and that p</description>
-    </item>
-    <item>
-      <title>refactor(lib): split nasiko install, uninstall and tar extraction</title>
-      <link>https://github.com/affaan-m/ECC/commit/6f1881aeafa3c48f7b603cc4be4b2e4e70daad59</link>
-      <guid isPermaLink="false">6f1881a</guid>
-      <pubDate>Sun, 18 Oct 2026 03:02:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>extractQualifiedTarGzip walked the archive, validated the terminator, read each header and classified the entry in one loop; installNasiko and uninstallNasiko each resolved the release and paths, then ran the whole download or staging sequence inside one try with rollback flags. The extractor now us</description>
-    </item>
-    <item>
-      <title>refactor(lib): split search evidence by tool and credit path</title>
-      <link>https://github.com/affaan-m/ECC/commit/5c507e0704d4444cd2503f3e583da47b0c1394c5</link>
-      <guid isPermaLink="false">5c507e0</guid>
-      <pubDate>Sun, 18 Oct 2026 02:16:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>searchEvidence built the Glob, Grep and LS evidence inline before falling through to the shell path, and findCreditingSearch and findClosestMiss each nested the per-search and per-item loops with the stem and directory checks in one body. The tool builders are now globEvidence, grepEvidence and lsEv</description>
-    </item>
-    <item>
-      <title>refactor(lib): split the gateguard code lexer by token class</title>
-      <link>https://github.com/affaan-m/ECC/commit/87aaef56cbfe70d310f76f12aa1c3ff38940a8aa</link>
-      <guid isPermaLink="false">87aaef5</guid>
-      <pubDate>Sun, 18 Oct 2026 01:29:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>lexCodeLines ran every state (code, line comment, block comment, string) through one loop body with three closures over its locals, and shCodeLines and psCodeLines each inlined their escape, quote and comment readers. The C-family lexer now keeps its partial line on a small lx record and dispatches </description>
-    </item>
-    <item>
-      <title>refactor(hooks): split shell-scan into per-token helpers</title>
-      <link>https://github.com/affaan-m/ECC/commit/26d2010a16878fe3bf91f90178a0402ac87c6576</link>
-      <guid isPermaLink="false">26d2010</guid>
-      <pubDate>Sun, 18 Oct 2026 00:41:00 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>heredocDelimiter, executionRegion and scanShell each carried one long character loop with every quote, escape, heredoc, case and scope rule inline, which is where the three complexity warnings came from. The delimiter reader now has skipDelimiterBlanks, delimiterEscape and readDelimiterWord; the $(.</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:00:39 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.348</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.348</link>
+      <guid isPermaLink="false">v2.1.348</guid>
+      <pubDate>Tue, 15 Dec 2026 20:07:02 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image
+- Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the l</description>
+    </item>
     <item>
       <title>v2.1.347</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.347</link>
@@ -512,17 +522,6 @@
       <description>What&apos;s changed
 - Added Claude Mods: plugins may now modify deeper behavior
 - Added You should know, a built-in mod where a side agent watches your back and flags things you or Claude might miss. Turn it on with /plugin enable cc-plugin-you-should-know@builtin (for first-party sessions with telemetry</description>
-    </item>
-    <item>
-      <title>v2.1.286</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.286</link>
-      <guid isPermaLink="false">v2.1.286</guid>
-      <pubDate>Wed, 30 Sep 2026 19:10:13 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added a count such as &quot;2 of 5&quot; to the permission prompt when several permission requests stack up
-- Added mouse support for the &quot;N more&quot; rows of lists in fullscreen mode: click one to jump to that end of the list, with hover and pressed states
-- Fixed several Claude Code processes a</description>
     </item>
   </channel>
 </rss>

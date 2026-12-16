@@ -5,9 +5,53 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-15T00:55:00.125Z",
+  "generated": "2026-12-16T02:00:39.954Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "2495147",
+      "title": "security-guidance: bump to 2.0.27 (#7376)",
+      "date": "2026-12-15T19:58:48Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+      "snippet": "Co-authored-by: Claude <noreply@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "2495147|gh-commits-plugins-official"
+    },
+    {
+      "id": "ae4ff9a",
+      "title": "security-guidance: leave more renamed and encrypted files out of reviews (#7374)",
+      "date": "2026-12-15T19:58:33Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/ae4ff9a1dcc0254fe2b7b494ce641f5fd99a33ea",
+      "snippet": "A key or settings file that gets a code name (prod.env, server.key, api_keys.txt) stays out of reviews, and so does a template of a secret file that becomes code. A template that becomes another page is still reviewed.  The end-of-turn review also leaves out a file that the last commit holds encrypt",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "ae4ff9a|gh-commits-plugins-official"
+    },
+    {
+      "id": "823cd82",
+      "title": "security-guidance: install the Agent SDK only where a review can run (#7375)",
+      "date": "2026-12-15T19:58:29Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/823cd82ff92aa0223cff8599b61971d136fe3ecc",
+      "snippet": "With no credential, cloud provider or gateway sign-in, no review can run and nothing is installed. The install starts as soon as the session has one, also when the sign-in comes later.  Co-authored-by: Claude <noreply@anthropic.com>",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "823cd82|gh-commits-plugins-official"
+    },
+    {
+      "id": "bc40d6c",
+      "title": "security-guidance: workflow warning only for risky edits (#7369)",
+      "date": "2026-12-15T19:58:24Z",
+      "url": "https://github.com/anthropics/claude-plugins-official/commit/bc40d6c17bf879d255bcda60ce11684ea1bdcbb5",
+      "snippet": "* security-guidance: workflow warning only for risky edits  The GitHub Actions warning came on every edit of a workflow file. Now it comes when the workflow puts text or code that an outsider controls to use: an issue title or branch name pasted into a script, or a pull request's code checked out by",
+      "source": "gh-commits-plugins-official",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-plugins-official (main commits)",
+      "uniqueKey": "bc40d6c|gh-commits-plugins-official"
+    },
     {
       "id": "b0128d0",
       "title": "Merge pull request #7364 from anthropics/fix/manufacturing-lockout",
@@ -513,50 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "a5ec399|gh-commits-plugins-official"
-    },
-    {
-      "id": "3e50b90",
-      "title": "Merge pull request #7291 from anthropics/mhegazy/sg-edit-warnings",
-      "date": "2026-12-04T23:45:10Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/3e50b90d60c8dc4e4c05f604edf54bfad991447a",
-      "snippet": "security-guidance: fix three edit warnings",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "3e50b90|gh-commits-plugins-official"
-    },
-    {
-      "id": "0bdcefd",
-      "title": "Merge pull request #7292 from anthropics/mhegazy/sg-regex-start",
-      "date": "2026-12-04T23:44:57Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/0bdcefd455404aafba512a04844a7486566f2e6c",
-      "snippet": "security-guidance: do not drop custom regex rules when Python starts slowly",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "0bdcefd|gh-commits-plugins-official"
-    },
-    {
-      "id": "60a19e8",
-      "title": "Merge pull request #7293 from anthropics/mhegazy/sg-second-look-diff",
-      "date": "2026-12-04T23:44:53Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/60a19e8cebe6fabb797bb3dc9d94b363a17992ed",
-      "snippet": "security-guidance: show the second look the whole diff",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "60a19e8|gh-commits-plugins-official"
-    },
-    {
-      "id": "37b16a9",
-      "title": "Merge pull request #7294 from anthropics/mhegazy/sg-sdk-build-backoff",
-      "date": "2026-12-04T23:44:41Z",
-      "url": "https://github.com/anthropics/claude-plugins-official/commit/37b16a9e26bdd8c67e2e8cbb973a88f6c373cce6",
-      "snippet": "security-guidance: wait longer after each failed Agent SDK install",
-      "source": "gh-commits-plugins-official",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-plugins-official (main commits)",
-      "uniqueKey": "37b16a9|gh-commits-plugins-official"
     }
   ]
 }

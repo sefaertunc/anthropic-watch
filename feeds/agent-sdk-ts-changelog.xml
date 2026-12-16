@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:00:39 GMT</lastBuildDate>
+    <item>
+      <title>0.3.348</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.348</guid>
+      <pubDate>Wed, 16 Dec 2026 01:59:50 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Added attachments to UserPromptSubmitHookInput: the images and documents sent with the prompt, with a file path for each image
+- Added a usagelimit field (ratelimittype, resetsat) to SDKAPIRetryMessage, sent while unattended retry mode (CLAUDECODERETRYWATCHDOG) waits for a usage limit to reset
+- F</description>
+    </item>
     <item>
       <title>0.3.347</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -465,15 +475,6 @@
       <category>agent-sdk-ts-changelog</category>
       <description>- Added optional trigger, usermessageuuid and timestamp fields to the conversationreset message so clients can tell what reset the conversation, match a /clear to its message, and show when the reset happened
 - Fixed permission and dialog callbacks still being invoked for requests that arrived after</description>
-    </item>
-    <item>
-      <title>0.3.280</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.280</guid>
-      <pubDate>Wed, 23 Sep 2026 11:00:21 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Added optional fireReason to the task-notification SDKMessageOrigin; a local host&apos;s declared scheduled-task fire is honored only in a process it started with CLAUDECODEHOSTSCHEDULEDRUN=1
-- Added verbatimPrompts option: prompts are delivered as written — no @path expansion, no slash-command dispatc</description>
     </item>
   </channel>
 </rss>

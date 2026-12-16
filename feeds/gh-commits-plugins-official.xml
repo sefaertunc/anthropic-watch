@@ -6,7 +6,39 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 00:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:00:39 GMT</lastBuildDate>
+    <item>
+      <title>security-guidance: bump to 2.0.27 (#7376)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5</link>
+      <guid isPermaLink="false">2495147</guid>
+      <pubDate>Tue, 15 Dec 2026 19:58:48 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>Co-authored-by: Claude &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: leave more renamed and encrypted files out of reviews (#7374)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/ae4ff9a1dcc0254fe2b7b494ce641f5fd99a33ea</link>
+      <guid isPermaLink="false">ae4ff9a</guid>
+      <pubDate>Tue, 15 Dec 2026 19:58:33 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>A key or settings file that gets a code name (prod.env, server.key, api_keys.txt) stays out of reviews, and so does a template of a secret file that becomes code. A template that becomes another page is still reviewed.  The end-of-turn review also leaves out a file that the last commit holds encrypt</description>
+    </item>
+    <item>
+      <title>security-guidance: install the Agent SDK only where a review can run (#7375)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/823cd82ff92aa0223cff8599b61971d136fe3ecc</link>
+      <guid isPermaLink="false">823cd82</guid>
+      <pubDate>Tue, 15 Dec 2026 19:58:29 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>With no credential, cloud provider or gateway sign-in, no review can run and nothing is installed. The install starts as soon as the session has one, also when the sign-in comes later.  Co-authored-by: Claude &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>security-guidance: workflow warning only for risky edits (#7369)</title>
+      <link>https://github.com/anthropics/claude-plugins-official/commit/bc40d6c17bf879d255bcda60ce11684ea1bdcbb5</link>
+      <guid isPermaLink="false">bc40d6c</guid>
+      <pubDate>Tue, 15 Dec 2026 19:58:24 GMT</pubDate>
+      <category>gh-commits-plugins-official</category>
+      <description>* security-guidance: workflow warning only for risky edits  The GitHub Actions warning came on every edit of a workflow file. Now it comes when the workflow puts text or code that an outsider controls to use: an issue title or branch name pasted into a script, or a pull request&apos;s code checked out by</description>
+    </item>
     <item>
       <title>Merge pull request #7364 from anthropics/fix/manufacturing-lockout</title>
       <link>https://github.com/anthropics/claude-plugins-official/commit/b0128d0087f8ba1c019f5eb68be4484c415c0e0f</link>
@@ -374,38 +406,6 @@
       <pubDate>Fri, 04 Dec 2026 23:45:26 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>security-guidance: warn about more cryptography mistakes</description>
-    </item>
-    <item>
-      <title>Merge pull request #7291 from anthropics/mhegazy/sg-edit-warnings</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/3e50b90d60c8dc4e4c05f604edf54bfad991447a</link>
-      <guid isPermaLink="false">3e50b90</guid>
-      <pubDate>Fri, 04 Dec 2026 23:45:10 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: fix three edit warnings</description>
-    </item>
-    <item>
-      <title>Merge pull request #7292 from anthropics/mhegazy/sg-regex-start</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/0bdcefd455404aafba512a04844a7486566f2e6c</link>
-      <guid isPermaLink="false">0bdcefd</guid>
-      <pubDate>Fri, 04 Dec 2026 23:44:57 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: do not drop custom regex rules when Python starts slowly</description>
-    </item>
-    <item>
-      <title>Merge pull request #7293 from anthropics/mhegazy/sg-second-look-diff</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/60a19e8cebe6fabb797bb3dc9d94b363a17992ed</link>
-      <guid isPermaLink="false">60a19e8</guid>
-      <pubDate>Fri, 04 Dec 2026 23:44:53 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: show the second look the whole diff</description>
-    </item>
-    <item>
-      <title>Merge pull request #7294 from anthropics/mhegazy/sg-sdk-build-backoff</title>
-      <link>https://github.com/anthropics/claude-plugins-official/commit/37b16a9e26bdd8c67e2e8cbb973a88f6c373cce6</link>
-      <guid isPermaLink="false">37b16a9</guid>
-      <pubDate>Fri, 04 Dec 2026 23:44:41 GMT</pubDate>
-      <category>gh-commits-plugins-official</category>
-      <description>security-guidance: wait longer after each failed Agent SDK install</description>
     </item>
   </channel>
 </rss>

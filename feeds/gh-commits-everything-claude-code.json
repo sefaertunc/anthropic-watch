@@ -5,9 +5,119 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-15T00:55:00.128Z",
+  "generated": "2026-12-16T02:00:39.958Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "bf100d5",
+      "title": "fix(commands): resolve ECC scripts from the install root (#4128)",
+      "date": "2026-12-15T20:34:03Z",
+      "url": "https://github.com/affaan-m/ECC/commit/bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "snippet": "* fix(commands): resolve ECC scripts from the install root  * fix(commands): fall back to valid ECC install roots  Check each candidate for the requested script and include OpenCode configuration and Claude project installs.  * test: isolate ECC startup probe and document audit dependencies  * docs:",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "bf100d5|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "98f77d1",
+      "title": "Merge pull request #4307 from haelyra/repair/gateguard-batch-and-retry",
+      "date": "2026-12-15T13:35:16Z",
+      "url": "https://github.com/affaan-m/ECC/commit/98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5",
+      "snippet": "fix(gateguard): preserve batch denials and clarify retry instructions",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "98f77d1|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "2eac1f4",
+      "title": "test(gateguard): enforce pass boundaries and document batch limits",
+      "date": "2026-12-15T13:08:29Z",
+      "url": "https://github.com/affaan-m/ECC/commit/2eac1f44bee8a21dcc858ceb86ac52863f41693e",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "2eac1f4|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "33d14f4",
+      "title": "Merge main into repair/gateguard-batch-and-retry",
+      "date": "2026-12-15T12:59:38Z",
+      "url": "https://github.com/affaan-m/ECC/commit/33d14f4fac68581caf53d6abd04d3b4c030e7b56",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "33d14f4|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "9ed38b5",
+      "title": "feat(commands): support GitLab merge requests in /review-pr (#4060)",
+      "date": "2026-12-15T12:48:03Z",
+      "url": "https://github.com/affaan-m/ECC/commit/9ed38b51d1ae8c7c256e5db53020ac5944277b85",
+      "snippet": "* feat(commands): support GitLab merge requests in /review-pr  Step 1 only fetched the change with `gh pr view`, so the command stopped on GitLab repositories. Keep GitHub as the default and use `glab mr view` and `glab mr diff` when the target is a GitLab merge request.  Co-Authored-By: Claude Opus",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "9ed38b5|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "ec9896a",
+      "title": "Merge main into repair/gateguard-batch-and-retry",
+      "date": "2026-12-15T12:46:07Z",
+      "url": "https://github.com/affaan-m/ECC/commit/ec9896aab3127bd5df23611c694e0963bda7d335",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "ec9896a|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "6327455",
+      "title": "fix(gateguard): retain exact batch evidence and preserve failed snapshots",
+      "date": "2026-12-15T11:46:49Z",
+      "url": "https://github.com/affaan-m/ECC/commit/6327455c8b83c4ce5dc6007aa65803a7913e0ce1",
+      "snippet": "Keep a validated exact message id separately from inferred membership, including when the current turn is absent or the denied call leaves the transcript tail. Preserve learned identity across stale state merges and skip settlement for gates without a denied call.  Leave the previous snapshot intact",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "6327455|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "49ae5e4",
+      "title": "docs(ko-KR): translate Swift skill guides (#4057)",
+      "date": "2026-12-15T11:27:22Z",
+      "url": "https://github.com/affaan-m/ECC/commit/49ae5e42129ef79f41eab659eb65068dbd7df0b2",
+      "snippet": "* docs(ko-KR): translate Swift skill guides  * docs(ko-KR): translate SwiftUI example comments  * docs(ko-KR): translate Swift actor persistence example comments  * docs(ko-KR): translate Swift protocol DI testing example comments",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "49ae5e4|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "9d3e058",
+      "title": "Merge current main into GateGuard batch and retry integration",
+      "date": "2026-12-15T11:15:03Z",
+      "url": "https://github.com/affaan-m/ECC/commit/9d3e058e24bae18882cf47cecf5b315f50c7c43d",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "9d3e058|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "b3da8c5",
+      "title": "fix(gateguard): preserve exact batch checks and durable inference exits",
+      "date": "2026-12-15T11:14:42Z",
+      "url": "https://github.com/affaan-m/ECC/commit/b3da8c54e44468fd881e3a221ef509093addce9e",
+      "snippet": "Remember positive newer-message evidence, preserve exact-message denials when the scanned turn is clipped, and retry settlement writes once. Report persistent write failures without skipping later MultiEdit paths. Align both inference bounds in the skill and design notes and refresh the derived regi",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "b3da8c5|gh-commits-everything-claude-code"
+    },
     {
       "id": "4adeee6",
       "title": "Merge pull request #4052 from affaan-m/repair/combined-postmerge-20261119",
@@ -447,116 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "6ddc4ea|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "f390400",
-      "title": "Merge pull request #3583 from Tivonsico/fix/skill-run-timestamp-type-20261014",
-      "date": "2026-10-25T23:16:34Z",
-      "url": "https://github.com/affaan-m/ECC/commit/f3904009440af24f00617343910ee89714df8be3",
-      "snippet": "fix(skill-tracker): reject non-string execution timestamps",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "f390400|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "e2be9b5",
-      "title": "Merge pull request #3732 from affaan-m/stewardship/opencode-jsonc-3590-20261025",
-      "date": "2026-10-25T22:48:10Z",
-      "url": "https://github.com/affaan-m/ECC/commit/e2be9b5ac447810b34e27065934ebbb643a9e702",
-      "snippet": "fix(install): integrate reviewed OpenCode JSONC fix with malformed-comma guard",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "e2be9b5|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "90606c8",
-      "title": "docs: correct MODULE_NOT_FOUND plugin cache path (#3586)",
-      "date": "2026-10-20T21:28:23Z",
-      "url": "https://github.com/affaan-m/ECC/commit/90606c8315ee09cafc303515c5f33024db6b9882",
-      "snippet": "* docs: correct MODULE_NOT_FOUND plugin cache path  Point the install command at cache/ecc/ecc/<version>. The cache/ecc directory itself has no package.json.  * docs: explain the MODULE_NOT_FOUND version placeholder  Tell readers to replace <version> with the version from claude plugin list before r",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "90606c8|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "30b6892",
-      "title": "fix(install): treat .pi as a foreign platform path (#3560)",
-      "date": "2026-10-20T19:37:53Z",
-      "url": "https://github.com/affaan-m/ECC/commit/30b68924ae9729159f44326aa3134b1d9d67c0e2",
-      "snippet": "The platform-configs module lists `.pi`, but PLATFORM_SOURCE_PATH_OWNERS had no entry for it, so isForeignPlatformPath() returned false and every install-apply target (e.g. `--target opencode`) copied the Pi harness adapter (.pi/README.md, .pi/extensions/*) into its config root and recorded it as EC",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "30b6892|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "0797158",
-      "title": "ci: replace the 33-way test matrix with full and package-manager lanes",
-      "date": "2026-10-19T02:45:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/07971588f8ac7a60080ba8c1b7920c9e8e733e7d",
-      "snippet": "The test job ran the entire suite on 3 OSes x 3 Node lines x 4 package managers, 33 full runs per push. Windows lanes took 28 to 39 minutes and macOS 14 to 19, so one push queued about 1.5 hours of wall clock behind runner concurrency, and timing-sensitive tests got 33 chances to flake. The package-",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "0797158|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "9471ef4",
-      "title": "test(runner): add a worker pool and an ECC_TEST_ONLY filter to run-all",
-      "date": "2026-10-19T01:20:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/9471ef4724ddcdf8f3de302f08c1ee38c8ef7721",
-      "snippet": "The runner executed 422 files one process at a time, which is most of the 12 to 40 minutes a CI lane spends in \"Run tests\". ECC_TEST_JOBS above 1 now runs files through a pool of that many processes; output is still buffered and printed per file, so logs read the same. The default stays 1 and that p",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "9471ef4|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "6f1881a",
-      "title": "refactor(lib): split nasiko install, uninstall and tar extraction",
-      "date": "2026-10-18T03:02:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/6f1881aeafa3c48f7b603cc4be4b2e4e70daad59",
-      "snippet": "extractQualifiedTarGzip walked the archive, validated the terminator, read each header and classified the entry in one loop; installNasiko and uninstallNasiko each resolved the release and paths, then ran the whole download or staging sequence inside one try with rollback flags. The extractor now us",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "6f1881a|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "5c507e0",
-      "title": "refactor(lib): split search evidence by tool and credit path",
-      "date": "2026-10-18T02:16:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/5c507e0704d4444cd2503f3e583da47b0c1394c5",
-      "snippet": "searchEvidence built the Glob, Grep and LS evidence inline before falling through to the shell path, and findCreditingSearch and findClosestMiss each nested the per-search and per-item loops with the stem and directory checks in one body. The tool builders are now globEvidence, grepEvidence and lsEv",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "5c507e0|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "87aaef5",
-      "title": "refactor(lib): split the gateguard code lexer by token class",
-      "date": "2026-10-18T01:29:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/87aaef56cbfe70d310f76f12aa1c3ff38940a8aa",
-      "snippet": "lexCodeLines ran every state (code, line comment, block comment, string) through one loop body with three closures over its locals, and shCodeLines and psCodeLines each inlined their escape, quote and comment readers. The C-family lexer now keeps its partial line on a small lx record and dispatches ",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "87aaef5|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "26d2010",
-      "title": "refactor(hooks): split shell-scan into per-token helpers",
-      "date": "2026-10-18T00:41:00Z",
-      "url": "https://github.com/affaan-m/ECC/commit/26d2010a16878fe3bf91f90178a0402ac87c6576",
-      "snippet": "heredocDelimiter, executionRegion and scanShell each carried one long character loop with every quote, escape, heredoc, case and scope rule inline, which is where the three complexity warnings came from. The delimiter reader now has skipDelimiterBlanks, delimiterEscape and readDelimiterWord; the $(.",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "26d2010|gh-commits-everything-claude-code"
     }
   ]
 }
