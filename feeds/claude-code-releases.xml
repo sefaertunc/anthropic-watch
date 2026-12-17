@@ -6,7 +6,35 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 16:50:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:36:21 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.351</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.351</link>
+      <guid isPermaLink="false">v2.1.351</guid>
+      <pubDate>Wed, 16 Dec 2026 23:15:14 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Bug fixes and reliability improvements</description>
+    </item>
+    <item>
+      <title>v2.1.350</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.350</link>
+      <guid isPermaLink="false">v2.1.350</guid>
+      <pubDate>Wed, 16 Dec 2026 19:45:09 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Bug fixes and reliability improvements</description>
+    </item>
+    <item>
+      <title>v2.1.349</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.349</link>
+      <guid isPermaLink="false">v2.1.349</guid>
+      <pubDate>Wed, 16 Dec 2026 18:15:07 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues
+- Added Claude Platform, a built-in plugin that searches the Claude API docs as you build</description>
+    </item>
     <item>
       <title>v2.1.348</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.348</link>
@@ -491,37 +519,6 @@
       <description>What&apos;s changed
 - Added --marketplace &lt;source&gt; to claude plugin install: adds the marketplace if needed, under the same policy checks as claude plugin marketplace add, then installs the plugin from it
 - Added an effort parameter to the Agent tool, so Claude runs a sub-agent at the effort level you as</description>
-    </item>
-    <item>
-      <title>v2.1.289</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.289</link>
-      <guid isPermaLink="false">v2.1.289</guid>
-      <pubDate>Sat, 03 Oct 2026 23:07:17 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Fixed a deny or ask rule on a nested part of a compound shell command not holding over a user-installed mod&apos;s approval on managed machines
-- Fixed the terminal freezing on short code blocks with many unclosed &lt;script&gt; tags or deeply nested ${ substitutions
-- Fixed Read deny rules no</description>
-    </item>
-    <item>
-      <title>v2.1.288</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.288</link>
-      <guid isPermaLink="false">v2.1.288</guid>
-      <pubDate>Fri, 02 Oct 2026 20:19:57 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added $.ui.selection() for mods: returns the text you last selected in fullscreen mode and, when the selection lies within one transcript row, that row
-- Added a built-in gh api to cloud sessions whose image has no GitHub CLI, and fixed the built-in sending control characters from f</description>
-    </item>
-    <item>
-      <title>v2.1.287</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.287</link>
-      <guid isPermaLink="false">v2.1.287</guid>
-      <pubDate>Thu, 01 Oct 2026 18:00:22 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added Claude Mods: plugins may now modify deeper behavior
-- Added You should know, a built-in mod where a side agent watches your back and flags things you or Claude might miss. Turn it on with /plugin enable cc-plugin-you-should-know@builtin (for first-party sessions with telemetry</description>
     </item>
   </channel>
 </rss>
