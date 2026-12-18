@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 12:36:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:11:38 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.352</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.352</link>
+      <guid isPermaLink="false">v2.1.352</guid>
+      <pubDate>Thu, 17 Dec 2026 18:35:15 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch&apos;s pull request
+- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as </description>
+    </item>
     <item>
       <title>v2.1.351</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.351</link>
@@ -509,16 +519,6 @@
 - Added Claude Haiku 5.5 (claude-haiku-5-5), now the default Haiku model on the Anthropic API — 1M context, $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100K)
 - Added agentType to the subagentStatusLine payload, so scripts can tell custom subagent types apart
 - Added isDeferred </description>
-    </item>
-    <item>
-      <title>v2.1.292</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.292</link>
-      <guid isPermaLink="false">v2.1.292</guid>
-      <pubDate>Tue, 06 Oct 2026 18:59:30 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added --marketplace &lt;source&gt; to claude plugin install: adds the marketplace if needed, under the same policy checks as claude plugin marketplace add, then installs the plugin from it
-- Added an effort parameter to the Agent tool, so Claude runs a sub-agent at the effort level you as</description>
     </item>
   </channel>
 </rss>

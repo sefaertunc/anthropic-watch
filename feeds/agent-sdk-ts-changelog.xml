@@ -6,7 +6,17 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 12:36:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:11:38 GMT</lastBuildDate>
+    <item>
+      <title>0.3.352</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.352</guid>
+      <pubDate>Fri, 18 Dec 2026 12:10:48 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Added code: &apos;SESSIONNOTFOUND&apos; to the errors that renameSession(), tagSession() and deleteSession() throw for a session that was not found
+- Added id to each category in /context&apos;s structured usage, so a host can find a row without matching its display name
+- Added fast mode on Claude Models on Goo</description>
+    </item>
     <item>
       <title>0.3.351</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -465,15 +475,6 @@
       <description>- Added pluginerrors to the SDKSystemMessage type (system/init), including path for a --plugin-dir entry that did not load
 - Fixed getSessionMessages() returning, and forkSession() copying, a rewound-away branch when the newest branch ends at a meta row or a local command&apos;s rows
 - Changed stream-jso</description>
-    </item>
-    <item>
-      <title>0.3.282</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.282</guid>
-      <pubDate>Fri, 25 Sep 2026 11:24:26 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Added support for strictKnownMarketplaces and blockedMarketplaces in host-supplied managedSettings: the allowlist applies only where admin policy sets none; the blocklist adds to the admin&apos;s
-- Added @anthropic-ai/claude-agent-sdk/core, a smaller entry point for apps that bundle the SDK (query, MCP</description>
     </item>
   </channel>
 </rss>
