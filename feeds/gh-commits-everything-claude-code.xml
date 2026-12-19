@@ -6,7 +6,87 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Fri, 18 Dec 2026 12:11:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:39:21 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #4369 from affaan-m/fix/session-security-scan-repairs</title>
+      <link>https://github.com/affaan-m/ECC/commit/794513ac4b188d2bca645a9e44e258c89c8ba92e</link>
+      <guid isPermaLink="false">794513a</guid>
+      <pubDate>Sat, 19 Dec 2026 10:14:38 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix: integrate session, formatter, and security-scan repairs</description>
+    </item>
+    <item>
+      <title>fix(hooks): validate Windows interpreter path</title>
+      <link>https://github.com/affaan-m/ECC/commit/d7018b070e1a761f207276c904f40b3e173b12a0</link>
+      <guid isPermaLink="false">d7018b0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:41 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>Merge remote-tracking branch &apos;origin/main&apos; into fix/session-security-scan-repairs</title>
+      <link>https://github.com/affaan-m/ECC/commit/ad2561170c44a03556c43dbe4465aeb2628cd04c</link>
+      <guid isPermaLink="false">ad25611</guid>
+      <pubDate>Sat, 19 Dec 2026 09:42:28 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): reuse shared linter execution wrapper</title>
+      <link>https://github.com/affaan-m/ECC/commit/b3f1fcd120bf78978a35024eeecf73b9865637bb</link>
+      <guid isPermaLink="false">b3f1fcd</guid>
+      <pubDate>Sat, 19 Dec 2026 09:37:14 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): preserve existing interpreter resolution</title>
+      <link>https://github.com/affaan-m/ECC/commit/823bfb0ba529d6b453a039367861fd428efb7485</link>
+      <guid isPermaLink="false">823bfb0</guid>
+      <pubDate>Sat, 19 Dec 2026 09:29:10 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>feat(verification-loop): distinguish cached test results between edits (#4364)</title>
+      <link>https://github.com/affaan-m/ECC/commit/d0146aed24541332f6acd8c448cc9bc731b509cc</link>
+      <guid isPermaLink="false">d0146ae</guid>
+      <pubDate>Sat, 19 Dec 2026 09:16:17 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* feat(verification-loop): distinguish cached test results between edits  * fix(verification-loop): isolate mise from checkout configuration  * docs(verification-loop): clarify local cache evidence boundaries  Keep optional cached checks local and let a fresh passing affected suite supersede stale c</description>
+    </item>
+    <item>
+      <title>fix(hooks): bound Windows system-root validation</title>
+      <link>https://github.com/affaan-m/ECC/commit/0c710cd4170167c4debe07eb67508200b5b7472e</link>
+      <guid isPermaLink="false">0c710cd</guid>
+      <pubDate>Sat, 19 Dec 2026 09:07:54 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): resolve Windows system interpreter</title>
+      <link>https://github.com/affaan-m/ECC/commit/4c6408fce9e4ee0c06c30fe513f9145e08eb9984</link>
+      <guid isPermaLink="false">4c6408f</guid>
+      <pubDate>Sat, 19 Dec 2026 08:59:23 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): pin Windows system interpreter</title>
+      <link>https://github.com/affaan-m/ECC/commit/562bd360ef0135b8254cce436636f516dbcdba55</link>
+      <guid isPermaLink="false">562bd36</guid>
+      <pubDate>Sat, 19 Dec 2026 08:41:23 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): use fixed Windows command interpreter</title>
+      <link>https://github.com/affaan-m/ECC/commit/fe844e593502ae98cc3be8a1c84a53bed4907c6e</link>
+      <guid isPermaLink="false">fe844e5</guid>
+      <pubDate>Sat, 19 Dec 2026 08:30:11 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
     <item>
       <title>Merge pull request #4355 from affaan-m/integrate/config-health-localization-and-session-fixes</title>
       <link>https://github.com/affaan-m/ECC/commit/b0e25d51328206f43155691d772f06473fc3c18d</link>
@@ -326,86 +406,6 @@
       <pubDate>Tue, 17 Nov 2026 06:18:22 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description>Land #3106: opt-in context-gate hook</description>
-    </item>
-    <item>
-      <title>Merge main and sync hook validator dependency locks</title>
-      <link>https://github.com/affaan-m/ECC/commit/8fba4889ae1306ce6b7b366b34692659729d677a</link>
-      <guid isPermaLink="false">8fba488</guid>
-      <pubDate>Tue, 17 Nov 2026 05:47:44 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>test(hooks): keep context-gate cwd fixtures inside private sandboxes</title>
-      <link>https://github.com/affaan-m/ECC/commit/ce5b17fb45505dbc9a832497982ff6f989dfeb79</link>
-      <guid isPermaLink="false">ce5b17f</guid>
-      <pubDate>Tue, 17 Nov 2026 05:46:54 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Replace the literal /tmp/... cwd values in the context-gate suites with paths under each test&apos;s realpath&apos;d mkdtemp sandbox. CodeQL treats /tmp string literals as shared temp sources and traced them through the hook input into readFileTail. The hook only hashes cwd, so assertions are unchanged.</description>
-    </item>
-    <item>
-      <title>fix(ci): check matcher IDs in unwrapped hook maps</title>
-      <link>https://github.com/affaan-m/ECC/commit/aa4b0c1700dc819c23a07fa447a43c881e8b6574</link>
-      <guid isPermaLink="false">aa4b0c1</guid>
-      <pubDate>Tue, 17 Nov 2026 05:45:52 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge reviewed PR #3106: opt-in context-gate hook</title>
-      <link>https://github.com/affaan-m/ECC/commit/562b541581cf86857bbaab4d40e8c5a37ce48bda</link>
-      <guid isPermaLink="false">562b541</guid>
-      <pubDate>Tue, 17 Nov 2026 05:45:08 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #3959 from affaan-m/stewardship/integration-20261116-b</title>
-      <link>https://github.com/affaan-m/ECC/commit/3def2b612f82dc2ce6eabdda8a755a7a861e8853</link>
-      <guid isPermaLink="false">3def2b6</guid>
-      <pubDate>Tue, 17 Nov 2026 05:43:07 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>chore: integrate reviewed contributor PRs (2026-11-16 batch B)</description>
-    </item>
-    <item>
-      <title>fix(ci): reject duplicate root keys in hook documents</title>
-      <link>https://github.com/affaan-m/ECC/commit/0268e2ef40744148d9e8a2f3a99476033d6ec625</link>
-      <guid isPermaLink="false">0268e2e</guid>
-      <pubDate>Tue, 17 Nov 2026 05:29:40 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>test(hooks): resolve context-gate fixture roots with realpath</title>
-      <link>https://github.com/affaan-m/ECC/commit/8a5cbb7e146bc07b03eb06166792922378ad775a</link>
-      <guid isPermaLink="false">8a5cbb7</guid>
-      <pubDate>Tue, 17 Nov 2026 04:25:05 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Wrap #3106&apos;s mkdtemp fixture roots in realpathSync, matching the existing atomic-write tests, so CodeQL no longer traces shared-temp paths from these fixtures into read handles. Assertions are unchanged.</description>
-    </item>
-    <item>
-      <title>test(session): locate the mode fixture inside its private directory</title>
-      <link>https://github.com/affaan-m/ECC/commit/94638582873593bcc359ac8dc4004b22c7077343</link>
-      <guid isPermaLink="false">9463858</guid>
-      <pubDate>Tue, 17 Nov 2026 04:20:43 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Find the published recording by walking the test&apos;s mkdtemp directory instead of reusing the library path helper, whose shared-temp default CodeQL traces into the read handle. The basename is still asserted against getFallbackSessionRecordingPath.  (cherry picked from commit 856f9e81ffb89aea02bd276d8</description>
-    </item>
-    <item>
-      <title>Merge pull request #3650 from haelyra/fix/pr-open-cap-grandfather</title>
-      <link>https://github.com/affaan-m/ECC/commit/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b</link>
-      <guid isPermaLink="false">d2ef268</guid>
-      <pubDate>Fri, 06 Nov 2026 21:21:50 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix(ci): enforce open PR cap for all authors without closing existing PRs</description>
-    </item>
-    <item>
-      <title>chore(ci): sync main before PR cap integration</title>
-      <link>https://github.com/affaan-m/ECC/commit/6cf1eb55b149296719c98850a4bdfb85a4a15d16</link>
-      <guid isPermaLink="false">6cf1eb5</guid>
-      <pubDate>Fri, 06 Nov 2026 21:21:06 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
     </item>
   </channel>
 </rss>

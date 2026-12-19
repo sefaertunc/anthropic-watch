@@ -5,9 +5,20 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-18T12:11:38.546Z",
+  "generated": "2026-12-19T11:39:21.077Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "0.3.353",
+      "title": "0.3.353",
+      "date": "2026-12-19T11:38:34.905Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
+      "snippet": "- Added an optional openBlockers field to the TaskUpdate tool's tooluseresult: with agent teams on, the IDs of unfinished tasks that block the task it assigned or started\n- Added tooluseresult to the result of a subagent that another subagent started\n- Fixed result being empty when a reply switched ",
+      "source": "agent-sdk-ts-changelog",
+      "sourceCategory": "core",
+      "sourceName": "Agent SDK TypeScript Changelog",
+      "uniqueKey": "0.3.353|agent-sdk-ts-changelog"
+    },
     {
       "id": "0.3.352",
       "title": "0.3.352",
@@ -546,17 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Agent SDK TypeScript Changelog",
       "uniqueKey": "0.3.284|agent-sdk-ts-changelog"
-    },
-    {
-      "id": "0.3.283",
-      "title": "0.3.283",
-      "date": "2026-09-26T11:00:12.903Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
-      "snippet": "- Added pluginerrors to the SDKSystemMessage type (system/init), including path for a --plugin-dir entry that did not load\n- Fixed getSessionMessages() returning, and forkSession() copying, a rewound-away branch when the newest branch ends at a meta row or a local command's rows\n- Changed stream-jso",
-      "source": "agent-sdk-ts-changelog",
-      "sourceCategory": "core",
-      "sourceName": "Agent SDK TypeScript Changelog",
-      "uniqueKey": "0.3.283|agent-sdk-ts-changelog"
     }
   ]
 }

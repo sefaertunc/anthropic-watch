@@ -6,7 +6,19 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Fri, 18 Dec 2026 12:11:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:39:21 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.353</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.353</link>
+      <guid isPermaLink="false">v2.1.353</guid>
+      <pubDate>Fri, 18 Dec 2026 20:34:55 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Skills from MCP servers are now generally available
+- Added earlierresults to claude -p --output-format json: the answers of earlier turns, when background work starts another turn
+- Added ctrl+x d to deny a blocked site or command and go on to the next prompt
+- Added image thumbnai</description>
+    </item>
     <item>
       <title>v2.1.352</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.352</link>
@@ -508,17 +520,6 @@
       <description>What&apos;s changed
 - Fixed prompt and agent hooks written as instructions (such as &quot;Block commands that...&quot;) allowing what they should block
 - Improved how prompt hooks on Stop and SubagentStop written as instructions (such as &quot;Carry on if the build is broken&quot;) are judged, so Claude is less likely to st</description>
-    </item>
-    <item>
-      <title>v2.1.293</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.293</link>
-      <guid isPermaLink="false">v2.1.293</guid>
-      <pubDate>Wed, 07 Oct 2026 18:10:20 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added Claude Haiku 5.5 (claude-haiku-5-5), now the default Haiku model on the Anthropic API — 1M context, $0.10/$0.50 per Mtok ($0.50/$2.50 for prompts over 100K)
-- Added agentType to the subagentStatusLine payload, so scripts can tell custom subagent types apart
-- Added isDeferred </description>
     </item>
   </channel>
 </rss>
