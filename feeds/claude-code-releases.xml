@@ -6,7 +6,27 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 14:33:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:40:41 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.355</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.355</link>
+      <guid isPermaLink="false">v2.1.355</guid>
+      <pubDate>Tue, 22 Dec 2026 05:55:45 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Bug fixes and reliability improvements</description>
+    </item>
+    <item>
+      <title>v2.1.354</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.354</link>
+      <guid isPermaLink="false">v2.1.354</guid>
+      <pubDate>Mon, 21 Dec 2026 19:35:06 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok
+- Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok
+- Changed Opus 5.5 and </description>
+    </item>
     <item>
       <title>v2.1.353</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.353</link>
@@ -500,26 +520,6 @@
       <description>What&apos;s changed
 - Added a code key to the Claude apps gateway&apos;s managed.policies[]: the same settings as cli, also applied in Claude Desktop&apos;s Code tab; beside desktop, it turns on Claude Desktop&apos;s gateway mode
 - Added autoCompactWindow to subagent frontmatter and --agents definitions, so a subagent </description>
-    </item>
-    <item>
-      <title>v2.1.295</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.295</link>
-      <guid isPermaLink="false">v2.1.295</guid>
-      <pubDate>Thu, 08 Oct 2026 19:48:38 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added onFailure: &quot;block&quot; for command and HTTP hooks: a hook that can&apos;t start, times out, or exits with an unexpected code blocks the action instead of letting it through
-- Added Program Status Protocol (OSC 7501) support: terminals that implement it can show whether Claude Code is w</description>
-    </item>
-    <item>
-      <title>v2.1.294</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.294</link>
-      <guid isPermaLink="false">v2.1.294</guid>
-      <pubDate>Thu, 08 Oct 2026 05:03:54 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Fixed prompt and agent hooks written as instructions (such as &quot;Block commands that...&quot;) allowing what they should block
-- Improved how prompt hooks on Stop and SubagentStop written as instructions (such as &quot;Carry on if the build is broken&quot;) are judged, so Claude is less likely to st</description>
     </item>
   </channel>
 </rss>

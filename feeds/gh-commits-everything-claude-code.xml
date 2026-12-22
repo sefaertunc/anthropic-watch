@@ -6,7 +6,87 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 14:33:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:40:41 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #4457 from affaan-m/maintainer/python-origin-console</title>
+      <link>https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e</link>
+      <guid isPermaLink="false">40de59a</guid>
+      <pubDate>Tue, 22 Dec 2026 11:17:20 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix: integrate Python, origin, and console repairs</description>
+    </item>
+    <item>
+      <title>fix(install): reject a separate .git path component</title>
+      <link>https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6</link>
+      <guid isPermaLink="false">8db6bbb</guid>
+      <pubDate>Tue, 22 Dec 2026 10:36:41 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
+    </item>
+    <item>
+      <title>feat(hooks): add opt-in hard block for destructive shell commands (#4276)</title>
+      <link>https://github.com/affaan-m/ECC/commit/c127cca04ce8719e19990557f6f38093742dd030</link>
+      <guid isPermaLink="false">c127cca</guid>
+      <pubDate>Tue, 22 Dec 2026 09:57:29 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Add explicit opt-in blocking of recognized destructive shell commands on every retry. Keep passive Bash searches available while conservatively classifying ambiguous execution contexts. Configured ripgrep searches require a leading --no-config before receiving the passive-search exemption.  Co-autho</description>
+    </item>
+    <item>
+      <title>fix(install): normalize trailing slashes after Git suffixes</title>
+      <link>https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8</link>
+      <guid isPermaLink="false">e0b639f</guid>
+      <pubDate>Tue, 22 Dec 2026 09:34:03 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(qwen): preserve frontmatter comments and body line endings (#4067)</title>
+      <link>https://github.com/affaan-m/ECC/commit/8dd27cbe459b97b28f354ecbf0fc20be0d67b29c</link>
+      <guid isPermaLink="false">8dd27cb</guid>
+      <pubDate>Tue, 22 Dec 2026 09:22:15 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Preserve Qwen frontmatter metadata, comments and body line endings during agent conversion. Return immutable scanner states and respect YAML separation whitespace.</description>
+    </item>
+    <item>
+      <title>fix(hooks): preserve session notes when the first summary is written (#4427)</title>
+      <link>https://github.com/affaan-m/ECC/commit/292c2a2396ab88bf441be853fc5fbcd9a6ac6714</link>
+      <guid isPermaLink="false">292c2a2</guid>
+      <pubDate>Tue, 22 Dec 2026 08:18:33 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Preserve edited session templates and legacy handoff sections when writing the first summary. Keep completed summaries loadable when notes quote the placeholder.</description>
+    </item>
+    <item>
+      <title>fix(install): recognize explicit default ports on GitHub marketplace origins</title>
+      <link>https://github.com/affaan-m/ECC/commit/5cd2eb0292a7990a8672a62775486a533558922a</link>
+      <guid isPermaLink="false">5cd2eb0</guid>
+      <pubDate>Tue, 22 Dec 2026 05:58:58 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): warn about console.log in directories like javascripts/</title>
+      <link>https://github.com/affaan-m/ECC/commit/d1bca598cfb1fe27f7825ccc400d872c5ae18215</link>
+      <guid isPermaLink="false">d1bca59</guid>
+      <pubDate>Tue, 22 Dec 2026 04:12:15 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(project-detect): recognize escaped TOML project and dependency keys</title>
+      <link>https://github.com/affaan-m/ECC/commit/8d1889103deb9987101dd7c1082786d4f82c0e10</link>
+      <guid isPermaLink="false">8d18891</guid>
+      <pubDate>Mon, 21 Dec 2026 23:58:58 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(project-detect): ignore tool dependencies when detecting Python frameworks</title>
+      <link>https://github.com/affaan-m/ECC/commit/1c74a38b3be78cbd254385b2f5b9a0ce55a5e1ed</link>
+      <guid isPermaLink="false">1c74a38</guid>
+      <pubDate>Mon, 21 Dec 2026 23:50:43 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
     <item>
       <title>Merge pull request #4422 from affaan-m/stewardship/privacy-redaction-updates-20261221</title>
       <link>https://github.com/affaan-m/ECC/commit/367971adeeed3bc4bc05ff11fb852099123b4098</link>
@@ -326,86 +406,6 @@
       <pubDate>Thu, 17 Dec 2026 09:53:14 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description>fix: integrate session, hook, provider, and OpenCode reliability</description>
-    </item>
-    <item>
-      <title>test(eval): avoid journal stat-read race</title>
-      <link>https://github.com/affaan-m/ECC/commit/4bd107d48214a9f21d0f61ab786c106d7a9800e0</link>
-      <guid isPermaLink="false">4bd107d</guid>
-      <pubDate>Thu, 17 Dec 2026 09:15:30 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge PR #4287</title>
-      <link>https://github.com/affaan-m/ECC/commit/3a84460dc1793723c461f1ea70d03cdac47bd7e5</link>
-      <guid isPermaLink="false">3a84460</guid>
-      <pubDate>Thu, 17 Dec 2026 08:46:25 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description># Conflicts: #	manifests/context-packs/skill-triggers@1.json</description>
-    </item>
-    <item>
-      <title>Merge PR #4159</title>
-      <link>https://github.com/affaan-m/ECC/commit/4c09659d74bb67751fc6a5473a8178fc9fbfc98f</link>
-      <guid isPermaLink="false">4c09659</guid>
-      <pubDate>Thu, 17 Dec 2026 08:45:22 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge PR #4167</title>
-      <link>https://github.com/affaan-m/ECC/commit/73c6b915905b62358022fde753a0156194540382</link>
-      <guid isPermaLink="false">73c6b91</guid>
-      <pubDate>Thu, 17 Dec 2026 08:45:22 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description># Conflicts: #	manifests/context-packs/skill-triggers@1.json</description>
-    </item>
-    <item>
-      <title>Merge PR #4192</title>
-      <link>https://github.com/affaan-m/ECC/commit/64ac24b3ec9410624594bb01d9e06f2e3797b4e7</link>
-      <guid isPermaLink="false">64ac24b</guid>
-      <pubDate>Thu, 17 Dec 2026 08:43:26 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge PR #4155</title>
-      <link>https://github.com/affaan-m/ECC/commit/8e475d1b29d382d2b9eef010866a613d1af81c66</link>
-      <guid isPermaLink="false">8e475d1</guid>
-      <pubDate>Thu, 17 Dec 2026 08:43:26 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge PR #4107</title>
-      <link>https://github.com/affaan-m/ECC/commit/139bf0f12a400342dc112e39ea57c81dc13e73aa</link>
-      <guid isPermaLink="false">139bf0f</guid>
-      <pubDate>Thu, 17 Dec 2026 08:43:26 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge PR #4092</title>
-      <link>https://github.com/affaan-m/ECC/commit/9f5ef7e2f31957ea7eea8b459690b4b9a6a744ea</link>
-      <guid isPermaLink="false">9f5ef7e</guid>
-      <pubDate>Thu, 17 Dec 2026 08:43:26 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(commands): resolve ECC scripts from the install root (#4128)</title>
-      <link>https://github.com/affaan-m/ECC/commit/bf100d562a6643406a67a0ec3c63a6b68058112f</link>
-      <guid isPermaLink="false">bf100d5</guid>
-      <pubDate>Tue, 15 Dec 2026 20:34:03 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>* fix(commands): resolve ECC scripts from the install root  * fix(commands): fall back to valid ECC install roots  Check each candidate for the requested script and include OpenCode configuration and Claude project installs.  * test: isolate ECC startup probe and document audit dependencies  * docs:</description>
-    </item>
-    <item>
-      <title>Merge pull request #4307 from haelyra/repair/gateguard-batch-and-retry</title>
-      <link>https://github.com/affaan-m/ECC/commit/98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5</link>
-      <guid isPermaLink="false">98f77d1</guid>
-      <pubDate>Tue, 15 Dec 2026 13:35:16 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix(gateguard): preserve batch denials and clarify retry instructions</description>
     </item>
   </channel>
 </rss>
