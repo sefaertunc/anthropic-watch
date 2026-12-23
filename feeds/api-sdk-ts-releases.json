@@ -5,9 +5,53 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-22T13:40:41.281Z",
+  "generated": "2026-12-23T13:18:59.068Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "foundry-sdk-v1.2.3",
+      "title": "foundry-sdk-v1.2.3",
+      "date": "2026-12-22T18:33:13Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "snippet": "Bug Fixes\n client: hide the methods that a cloud platform lacks from its client\n Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "foundry-sdk-v1.2.3|api-sdk-ts-releases"
+    },
+    {
+      "id": "bedrock-sdk-v1.4.2",
+      "title": "bedrock-sdk-v1.4.2",
+      "date": "2026-12-22T18:33:13Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "snippet": "Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "bedrock-sdk-v1.4.2|api-sdk-ts-releases"
+    },
+    {
+      "id": "vertex-sdk-v1.2.3",
+      "title": "vertex-sdk-v1.2.3",
+      "date": "2026-12-22T18:33:12Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "snippet": "Bug Fixes\n vertex: don't repeat the version in the URL of a raw request\n Chores\n internal: only remove a repeated version from the URL of raw requests on Vertex\n Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "vertex-sdk-v1.2.3|api-sdk-ts-releases"
+    },
+    {
+      "id": "sdk-v1.25.0",
+      "title": "sdk-v1.25.0",
+      "date": "2026-12-22T18:33:12Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "snippet": "Features\n api: add schemaenforcementfailed to the beta stopdetails types\n api: add support for Claude Tag Bundle credentials and domains\n api: add support for creating and renaming Claude Tag Bundles\n api: add support for resumption and server timeouts\n  Send the resumption-2026-10-08 beta and enabl",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "sdk-v1.25.0|api-sdk-ts-releases"
+    },
     {
       "id": "aws-sdk-v1.2.3",
       "title": "aws-sdk-v1.2.3",
@@ -513,50 +557,6 @@
       "sourceCategory": "core",
       "sourceName": "Anthropic SDK TypeScript Releases",
       "uniqueKey": "sdk-v1.6.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "google-cloud-sdk-v1.1.3",
-      "title": "google-cloud-sdk-v1.1.3",
-      "date": "2026-11-04T20:25:17Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.3",
-      "snippet": "Bug Fixes\n google-cloud: percent-encode the project, location and workspace ID in the derived base URL, and throw an AnthropicError for a value of . or ..",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "google-cloud-sdk-v1.1.3|api-sdk-ts-releases"
-    },
-    {
-      "id": "vertex-sdk-v1.1.2",
-      "title": "vertex-sdk-v1.1.2",
-      "date": "2026-11-04T20:25:14Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.2",
-      "snippet": "Bug Fixes\n vertex: percent-encode the project ID, region and model in the request path, so a / in the model can't move the request outside /publishers/anthropic/models/, and throw an AnthropicError for an empty model or a project ID or region of . or ..",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "vertex-sdk-v1.1.2|api-sdk-ts-releases"
-    },
-    {
-      "id": "sdk-v1.5.0",
-      "title": "sdk-v1.5.0",
-      "date": "2026-11-04T20:25:11Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.5.0",
-      "snippet": "Features\n api: add error details types and new error type values\n api: add ids filter to list workspaces\n client: add error classes for HTTP statuses and API error codes, and apiMessage, errorCode and details on APIError\n Bug Fixes\n api: capitalize CMEK in error details type names\n api: move some er",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "sdk-v1.5.0|api-sdk-ts-releases"
-    },
-    {
-      "id": "google-cloud-sdk-v1.1.2",
-      "title": "google-cloud-sdk-v1.1.2",
-      "date": "2026-11-02T19:17:27Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.2",
-      "snippet": "Chores\n internal: type-check the published declarations of every subpackage\n Documentation\n examples: use current model IDs",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "google-cloud-sdk-v1.1.2|api-sdk-ts-releases"
     }
   ]
 }

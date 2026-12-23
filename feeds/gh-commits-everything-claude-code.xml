@@ -6,7 +6,63 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 13:40:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:18:59 GMT</lastBuildDate>
+    <item>
+      <title>fix(project-detect): count Symfony as a backend for fullstack projects (#4474)</title>
+      <link>https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31</link>
+      <guid isPermaLink="false">88e768f</guid>
+      <pubDate>Wed, 23 Dec 2026 12:51:01 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(taste): read and write config, graph and concat files as UTF-8 (#4455)</title>
+      <link>https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401</link>
+      <guid isPermaLink="false">25f0442</guid>
+      <pubDate>Wed, 23 Dec 2026 12:20:49 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Path.read_text() and write_text() without an encoding use the locale code page, cp1252 on Windows.  workflow_graphs.py read a UTF-8 --config as cp1252: non-ASCII text was garbled in the compiled prompt, or the CLI exited 2 on a byte cp1252 leaves undefined. The graph templates are read as UTF-8 too </description>
+    </item>
+    <item>
+      <title>fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)</title>
+      <link>https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2</link>
+      <guid isPermaLink="false">c2b761e</guid>
+      <pubDate>Wed, 23 Dec 2026 11:57:01 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix: accept UTF-8 BOM in Claude and OpenCode config readers  Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;  * fix: remap BOM settings in dry runs and redact credential headers  Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;  * fix: limit header redaction to header arguments  Co-</description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): keep step numbers after a blank line or code block (#4472)</title>
+      <link>https://github.com/affaan-m/ECC/commit/2e8a48d7ab4bd1335c076761c5ee8751ea46efc9</link>
+      <guid isPermaLink="false">2e8a48d</guid>
+      <pubDate>Wed, 23 Dec 2026 11:27:05 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Plan Canvas starts a new &lt;ol&gt; after anything that is not a list item, and never wrote a start number, so separated steps all showed as &quot;1.&quot;. Take the start number from the first item of each list, as CommonMark does.  Co-authored-by: Claude Opus 5.6 &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(security-review): sync Supabase RLS column grants to mirrors and translations (#4463)</title>
+      <link>https://github.com/affaan-m/ECC/commit/457965dffa574fa6df5fd087dd51e48bd0d4fa30</link>
+      <guid isPermaLink="false">457965d</guid>
+      <pubDate>Wed, 23 Dec 2026 10:59:25 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(opencode): preserve nested dir paths and ..-prefixed filenames in changed-files-store (#4465)</title>
+      <link>https://github.com/affaan-m/ECC/commit/fb71ac273ddd59baddd127d96d90dc4b8381f7be</link>
+      <guid isPermaLink="false">fb71ac2</guid>
+      <pubDate>Wed, 23 Dec 2026 10:30:58 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Fixes #4452</description>
+    </item>
+    <item>
+      <title>fix(hooks): price 1h cache writes and current Claude models correctly in cost-tracker (#4464)</title>
+      <link>https://github.com/affaan-m/ECC/commit/e742e243f7cd73ce93a1132b435853f3d35e076c</link>
+      <guid isPermaLink="false">e742e24</guid>
+      <pubDate>Wed, 23 Dec 2026 08:20:43 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(hooks): price Claude 5.6 and Fable 5.1/5.2 at current rates in cost-tracker  * fix(hooks): price one-hour cache writes at 2x input in cost-tracker</description>
+    </item>
     <item>
       <title>Merge pull request #4457 from affaan-m/maintainer/python-origin-console</title>
       <link>https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e</link>
@@ -350,62 +406,6 @@
       <pubDate>Fri, 18 Dec 2026 10:31:38 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description/>
-    </item>
-    <item>
-      <title>fix: address parser and localized setup review findings</title>
-      <link>https://github.com/affaan-m/ECC/commit/36e590f1644aee16ce314cd927479ed8eecdf515</link>
-      <guid isPermaLink="false">36e590f</guid>
-      <pubDate>Fri, 18 Dec 2026 10:20:02 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge main into integrate/config-health-localization-and-session-fixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/f28d2277dc310170a57661db0c0f7af825751757</link>
-      <guid isPermaLink="false">f28d227</guid>
-      <pubDate>Fri, 18 Dec 2026 10:17:52 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(project-detect): recognize Cargo dependency subtables (#4267)</title>
-      <link>https://github.com/affaan-m/ECC/commit/be819f3a421196149bc92f464e2d2b9d6e47e5ef</link>
-      <guid isPermaLink="false">be819f3</guid>
-      <pubDate>Fri, 18 Dec 2026 09:13:48 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Co-authored-by: haelyra &lt;49814733+haelyra@users.noreply.github.com&gt;</description>
-    </item>
-    <item>
-      <title>docs(fr): keep translation notices in one blockquote</title>
-      <link>https://github.com/affaan-m/ECC/commit/5baa9898f4b37c2e12111e5666ba6a3948906e1d</link>
-      <guid isPermaLink="false">5baa989</guid>
-      <pubDate>Fri, 18 Dec 2026 09:12:35 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4350 from affaan-m/fix/statusline-session-locale</title>
-      <link>https://github.com/affaan-m/ECC/commit/06194b9a7a2693d0c984c4ebc9efae3a5c84a5bb</link>
-      <guid isPermaLink="false">06194b9</guid>
-      <pubDate>Fri, 18 Dec 2026 08:42:39 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix(statusline): preserve session identity and effective locale</description>
-    </item>
-    <item>
-      <title>chore(context): refresh registry digest for Jira guidance</title>
-      <link>https://github.com/affaan-m/ECC/commit/5e398faa354534b841aea4d4d05da1a13cb32524</link>
-      <guid isPermaLink="false">5e398fa</guid>
-      <pubDate>Fri, 18 Dec 2026 08:42:38 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4341 from affaan-m/fix/verified-hooks-providers-and-session-reliability</title>
-      <link>https://github.com/affaan-m/ECC/commit/212717e508c9a0f30032cda16d192cc5c3fa976b</link>
-      <guid isPermaLink="false">212717e</guid>
-      <pubDate>Thu, 17 Dec 2026 09:53:14 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix: integrate session, hook, provider, and OpenCode reliability</description>
     </item>
   </channel>
 </rss>

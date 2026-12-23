@@ -5,9 +5,86 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-22T13:40:41.304Z",
+  "generated": "2026-12-23T13:18:59.098Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "88e768f",
+      "title": "fix(project-detect): count Symfony as a backend for fullstack projects (#4474)",
+      "date": "2026-12-23T12:51:01Z",
+      "url": "https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "88e768f|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "25f0442",
+      "title": "fix(taste): read and write config, graph and concat files as UTF-8 (#4455)",
+      "date": "2026-12-23T12:20:49Z",
+      "url": "https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401",
+      "snippet": "Path.read_text() and write_text() without an encoding use the locale code page, cp1252 on Windows.  workflow_graphs.py read a UTF-8 --config as cp1252: non-ASCII text was garbled in the compiled prompt, or the CLI exited 2 on a byte cp1252 leaves undefined. The graph templates are read as UTF-8 too ",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "25f0442|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "c2b761e",
+      "title": "fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)",
+      "date": "2026-12-23T11:57:01Z",
+      "url": "https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2",
+      "snippet": "* fix: accept UTF-8 BOM in Claude and OpenCode config readers  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>  * fix: remap BOM settings in dry runs and redact credential headers  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>  * fix: limit header redaction to header arguments  Co-",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "c2b761e|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "2e8a48d",
+      "title": "fix(plan-canvas): keep step numbers after a blank line or code block (#4472)",
+      "date": "2026-12-23T11:27:05Z",
+      "url": "https://github.com/affaan-m/ECC/commit/2e8a48d7ab4bd1335c076761c5ee8751ea46efc9",
+      "snippet": "Plan Canvas starts a new <ol> after anything that is not a list item, and never wrote a start number, so separated steps all showed as \"1.\". Take the start number from the first item of each list, as CommonMark does.  Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "2e8a48d|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "457965d",
+      "title": "fix(security-review): sync Supabase RLS column grants to mirrors and translations (#4463)",
+      "date": "2026-12-23T10:59:25Z",
+      "url": "https://github.com/affaan-m/ECC/commit/457965dffa574fa6df5fd087dd51e48bd0d4fa30",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "457965d|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "fb71ac2",
+      "title": "fix(opencode): preserve nested dir paths and ..-prefixed filenames in changed-files-store (#4465)",
+      "date": "2026-12-23T10:30:58Z",
+      "url": "https://github.com/affaan-m/ECC/commit/fb71ac273ddd59baddd127d96d90dc4b8381f7be",
+      "snippet": "Fixes #4452",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "fb71ac2|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "e742e24",
+      "title": "fix(hooks): price 1h cache writes and current Claude models correctly in cost-tracker (#4464)",
+      "date": "2026-12-23T08:20:43Z",
+      "url": "https://github.com/affaan-m/ECC/commit/e742e243f7cd73ce93a1132b435853f3d35e076c",
+      "snippet": "* fix(hooks): price Claude 5.6 and Fable 5.1/5.2 at current rates in cost-tracker  * fix(hooks): price one-hour cache writes at 2x input in cost-tracker",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "e742e24|gh-commits-everything-claude-code"
+    },
     {
       "id": "40de59a",
       "title": "Merge pull request #4457 from affaan-m/maintainer/python-origin-console",
@@ -480,83 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "08082d0|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "36e590f",
-      "title": "fix: address parser and localized setup review findings",
-      "date": "2026-12-18T10:20:02Z",
-      "url": "https://github.com/affaan-m/ECC/commit/36e590f1644aee16ce314cd927479ed8eecdf515",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "36e590f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "f28d227",
-      "title": "Merge main into integrate/config-health-localization-and-session-fixes",
-      "date": "2026-12-18T10:17:52Z",
-      "url": "https://github.com/affaan-m/ECC/commit/f28d2277dc310170a57661db0c0f7af825751757",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "f28d227|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "be819f3",
-      "title": "fix(project-detect): recognize Cargo dependency subtables (#4267)",
-      "date": "2026-12-18T09:13:48Z",
-      "url": "https://github.com/affaan-m/ECC/commit/be819f3a421196149bc92f464e2d2b9d6e47e5ef",
-      "snippet": "Co-authored-by: haelyra <49814733+haelyra@users.noreply.github.com>",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "be819f3|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "5baa989",
-      "title": "docs(fr): keep translation notices in one blockquote",
-      "date": "2026-12-18T09:12:35Z",
-      "url": "https://github.com/affaan-m/ECC/commit/5baa9898f4b37c2e12111e5666ba6a3948906e1d",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "5baa989|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "06194b9",
-      "title": "Merge pull request #4350 from affaan-m/fix/statusline-session-locale",
-      "date": "2026-12-18T08:42:39Z",
-      "url": "https://github.com/affaan-m/ECC/commit/06194b9a7a2693d0c984c4ebc9efae3a5c84a5bb",
-      "snippet": "fix(statusline): preserve session identity and effective locale",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "06194b9|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "5e398fa",
-      "title": "chore(context): refresh registry digest for Jira guidance",
-      "date": "2026-12-18T08:42:38Z",
-      "url": "https://github.com/affaan-m/ECC/commit/5e398faa354534b841aea4d4d05da1a13cb32524",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "5e398fa|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "212717e",
-      "title": "Merge pull request #4341 from affaan-m/fix/verified-hooks-providers-and-session-reliability",
-      "date": "2026-12-17T09:53:14Z",
-      "url": "https://github.com/affaan-m/ECC/commit/212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "snippet": "fix: integrate session, hook, provider, and OpenCode reliability",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "212717e|gh-commits-everything-claude-code"
     }
   ]
 }

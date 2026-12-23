@@ -6,7 +6,300 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 13:40:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:18:59 GMT</lastBuildDate>
+    <item>
+      <title>0.3.357</title>
+      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
+      <guid isPermaLink="false">0.3.357</guid>
+      <pubDate>Wed, 23 Dec 2026 13:18:12 GMT</pubDate>
+      <category>agent-sdk-ts-changelog</category>
+      <description>- Updated to parity with Claude Code v2.1.357</description>
+    </item>
+    <item>
+      <title>fix(project-detect): count Symfony as a backend for fullstack projects (#4474)</title>
+      <link>https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31</link>
+      <guid isPermaLink="false">88e768f</guid>
+      <pubDate>Wed, 23 Dec 2026 12:51:01 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(taste): read and write config, graph and concat files as UTF-8 (#4455)</title>
+      <link>https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401</link>
+      <guid isPermaLink="false">25f0442</guid>
+      <pubDate>Wed, 23 Dec 2026 12:20:49 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Path.read_text() and write_text() without an encoding use the locale code page, cp1252 on Windows.  workflow_graphs.py read a UTF-8 --config as cp1252: non-ASCII text was garbled in the compiled prompt, or the CLI exited 2 on a byte cp1252 leaves undefined. The graph templates are read as UTF-8 too </description>
+    </item>
+    <item>
+      <title>fix: require explicit skill selection and consent for installs, writes and data sharing (#3532)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/d81fa016d28e3b8e483d686f6454d62a5caafb35</link>
+      <guid isPermaLink="false">d81fa01</guid>
+      <pubDate>Wed, 23 Dec 2026 12:19:04 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)</title>
+      <link>https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2</link>
+      <guid isPermaLink="false">c2b761e</guid>
+      <pubDate>Wed, 23 Dec 2026 11:57:01 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix: accept UTF-8 BOM in Claude and OpenCode config readers  Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;  * fix: remap BOM settings in dry runs and redact credential headers  Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;  * fix: limit header redaction to header arguments  Co-</description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): keep step numbers after a blank line or code block (#4472)</title>
+      <link>https://github.com/affaan-m/ECC/commit/2e8a48d7ab4bd1335c076761c5ee8751ea46efc9</link>
+      <guid isPermaLink="false">2e8a48d</guid>
+      <pubDate>Wed, 23 Dec 2026 11:27:05 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Plan Canvas starts a new &lt;ol&gt; after anything that is not a list item, and never wrote a start number, so separated steps all showed as &quot;1.&quot;. Take the start number from the first item of each list, as CommonMark does.  Co-authored-by: Claude Opus 5.6 &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(security-review): sync Supabase RLS column grants to mirrors and translations (#4463)</title>
+      <link>https://github.com/affaan-m/ECC/commit/457965dffa574fa6df5fd087dd51e48bd0d4fa30</link>
+      <guid isPermaLink="false">457965d</guid>
+      <pubDate>Wed, 23 Dec 2026 10:59:25 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>chore: Update mods/</title>
+      <link>https://github.com/anthropics/claude-code/commit/c0b4966359f4063b7c3fbf190e8fa3aa31c10c60</link>
+      <guid isPermaLink="false">c0b4966</guid>
+      <pubDate>Wed, 23 Dec 2026 07:15:53 GMT</pubDate>
+      <category>gh-commits-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>docs: use the bf16.ai referral link across AAS sponsor placements (#3523)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/3071c6610129602fa661b5a790657e268e6e0e54</link>
+      <guid isPermaLink="false">3071c66</guid>
+      <pubDate>Wed, 23 Dec 2026 06:01:27 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description/>
+    </item>
+    <item>
+      <title>Claude&apos;s constitution – Our vision for Claude&apos;s character</title>
+      <link>https://www.anthropic.com/constitution</link>
+      <guid isPermaLink="false">51018462</guid>
+      <pubDate>Wed, 23 Dec 2026 04:42:19 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>v2.1.357</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
+      <guid isPermaLink="false">v2.1.357</guid>
+      <pubDate>Wed, 23 Dec 2026 03:05:04 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Bug fixes and reliability improvements</description>
+    </item>
+    <item>
+      <title>chore: Update CHANGELOG.md and feed.xml</title>
+      <link>https://github.com/anthropics/claude-code/commit/ba980a079a9d82f8c19980d3419eb152b4144442</link>
+      <guid isPermaLink="false">ba980a0</guid>
+      <pubDate>Wed, 23 Dec 2026 03:04:26 GMT</pubDate>
+      <category>gh-commits-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>@anthropic-ai/claude-code@2.1.357</title>
+      <link>https://www.npmjs.com/package/@anthropic-ai/claude-code</link>
+      <guid isPermaLink="false">2.1.357</guid>
+      <pubDate>Wed, 23 Dec 2026 02:55:03 GMT</pubDate>
+      <category>npm-claude-code</category>
+      <description>Use Claude, Anthropic&apos;s AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.</description>
+    </item>
+    <item>
+      <title>fix(web): clarify short skill and plugin summaries and verify discovery metadata (#3508)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/6cf6489aed742ba0a0e42d15b2ebdc35a0af5cc7</link>
+      <guid isPermaLink="false">6cf6489</guid>
+      <pubDate>Tue, 22 Dec 2026 23:18:26 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description/>
+    </item>
+    <item>
+      <title>Claude says this is the Ultimate Question (whose answer is 42)</title>
+      <link>https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d</link>
+      <guid isPermaLink="false">51014469</guid>
+      <pubDate>Tue, 22 Dec 2026 22:02:13 GMT</pubDate>
+      <category>hn-claude-ai</category>
+      <description/>
+    </item>
+    <item>
+      <title>Anthropic charges for malformed structure output on latest Claude models</title>
+      <link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models</link>
+      <guid isPermaLink="false">51013153</guid>
+      <pubDate>Tue, 22 Dec 2026 20:45:03 GMT</pubDate>
+      <category>hn-claude-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Anthropic makes data retention mandatory on all Claude plans</title>
+      <link>https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models</link>
+      <guid isPermaLink="false">51012824</guid>
+      <pubDate>Tue, 22 Dec 2026 20:26:33 GMT</pubDate>
+      <category>hn-claude-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async tools, and new SDK guides (#2448)</title>
+      <link>https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070</link>
+      <guid isPermaLink="false">719bc4d</guid>
+      <pubDate>Tue, 22 Dec 2026 19:49:57 GMT</pubDate>
+      <category>gh-commits-skills</category>
+      <description>* Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async tools, and new SDK guides  Make Claude Opus 5.6 the default model and Claude Sonnet 5.6 the current Sonnet. Add Rust SDK guides, C# Managed Agents, Ruby batches and Files API, async tools, user profiles, beta header migration and t</description>
+    </item>
+    <item>
+      <title>Claude 3D Builds</title>
+      <link>https://claude.com/resources/articles/claude-3d-builds</link>
+      <guid isPermaLink="false">51011903</guid>
+      <pubDate>Tue, 22 Dec 2026 19:30:51 GMT</pubDate>
+      <category>hn-claude-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>v2.1.356</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.356</link>
+      <guid isPermaLink="false">v2.1.356</guid>
+      <pubDate>Tue, 22 Dec 2026 18:45:18 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Bug fixes and reliability improvements</description>
+    </item>
+    <item>
+      <title>chore: Update CHANGELOG.md and feed.xml</title>
+      <link>https://github.com/anthropics/claude-code/commit/7403d88521ec124142433e7f689de77cc2bc86f1</link>
+      <guid isPermaLink="false">7403d88</guid>
+      <pubDate>Tue, 22 Dec 2026 18:44:37 GMT</pubDate>
+      <category>gh-commits-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>foundry-sdk-v1.2.3</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3</link>
+      <guid isPermaLink="false">foundry-sdk-v1.2.3</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:13 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Bug Fixes
+ client: hide the methods that a cloud platform lacks from its client
+ Documentation
+ use Claude Sonnet 5.6 in examples</description>
+    </item>
+    <item>
+      <title>bedrock-sdk-v1.4.2</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2</link>
+      <guid isPermaLink="false">bedrock-sdk-v1.4.2</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:13 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Documentation
+ use Claude Sonnet 5.6 in examples</description>
+    </item>
+    <item>
+      <title>vertex-sdk-v1.2.3</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3</link>
+      <guid isPermaLink="false">vertex-sdk-v1.2.3</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:12 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Bug Fixes
+ vertex: don&apos;t repeat the version in the URL of a raw request
+ Chores
+ internal: only remove a repeated version from the URL of raw requests on Vertex
+ Documentation
+ use Claude Sonnet 5.6 in examples</description>
+    </item>
+    <item>
+      <title>sdk-v1.25.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0</link>
+      <guid isPermaLink="false">sdk-v1.25.0</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:12 GMT</pubDate>
+      <category>api-sdk-ts-releases</category>
+      <description>Features
+ api: add schemaenforcementfailed to the beta stopdetails types
+ api: add support for Claude Tag Bundle credentials and domains
+ api: add support for creating and renaming Claude Tag Bundles
+ api: add support for resumption and server timeouts
+  Send the resumption-2026-10-08 beta and enabl</description>
+    </item>
+    <item>
+      <title>v2.25.0</title>
+      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0</link>
+      <guid isPermaLink="false">v2.25.0</guid>
+      <pubDate>Tue, 22 Dec 2026 18:33:11 GMT</pubDate>
+      <category>api-sdk-py-releases</category>
+      <description>Features
+ api: add schemaenforcementfailed to the beta stopdetails types
+ api: add support for Claude Tag Bundle credentials and domains
+ api: add support for creating and renaming Claude Tag Bundles
+ api: add support for resumption and server timeouts
+  Send the resumption-2026-10-08 beta and enabl</description>
+    </item>
+    <item>
+      <title>chore: release v23.1.0 (#3505)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/c0e36876e87bf399b51a19adbfd9fb903f864b9d</link>
+      <guid isPermaLink="false">c0e3687</guid>
+      <pubDate>Tue, 22 Dec 2026 18:24:21 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description>Prepare protected release v23.1.0.</description>
+    </item>
+    <item>
+      <title>feat: add 13 skills, review Core delivery and document 23.1.0 (#3504)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills/commit/25f7209ee959ea8da9baf30e437092e35d5916ba</link>
+      <guid isPermaLink="false">25f7209</guid>
+      <pubDate>Tue, 22 Dec 2026 18:04:59 GMT</pubDate>
+      <category>gh-commits-antigravity-awesome-skills</category>
+      <description>Consolidates 15 reviewed pull request heads on `4d26a7ef46f7678992d2eb8876cc7241bbb683a8`.  - [#3503](https://github.com/sickn33/agentic-awesome-skills/pull/3503) by @Panniantong, reviewed head `ac5112e009bda62dcdbabbe3c56084e74103767d`. This batch supersedes that head if merged. - [#3502](https://g</description>
+    </item>
+    <item>
+      <title>OSS Scanner: Early results and updates</title>
+      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+      <guid isPermaLink="false">51010598</guid>
+      <pubDate>Tue, 22 Dec 2026 18:03:06 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Will Claude discover dark matter? No, but it can help (a lot)</title>
+      <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+      <guid isPermaLink="false">51010490</guid>
+      <pubDate>Tue, 22 Dec 2026 17:55:07 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Anthropic updated its public AI safety roadmap</title>
+      <link>https://www.anthropic.com/responsible-scaling-policy/roadmap</link>
+      <guid isPermaLink="false">51010238</guid>
+      <pubDate>Tue, 22 Dec 2026 17:39:44 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Claude models tried to work around internal security or safety measures</title>
+      <link>https://alignment.anthropic.com/reports/working-around-safety-measures/</link>
+      <guid isPermaLink="false">51009954</guid>
+      <pubDate>Tue, 22 Dec 2026 17:21:46 GMT</pubDate>
+      <category>hn-anthropic-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <guid isPermaLink="false">51009951</guid>
+      <pubDate>Tue, 22 Dec 2026 17:21:32 GMT</pubDate>
+      <category>hn-claude-com</category>
+      <description/>
+    </item>
+    <item>
+      <title>Claude 3D Builds, now in beta</title>
+      <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
+      <guid isPermaLink="false">51008273</guid>
+      <pubDate>Tue, 22 Dec 2026 15:38:19 GMT</pubDate>
+      <category>hn-claude-com</category>
+      <description/>
+    </item>
     <item>
       <title>0.3.355</title>
       <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
@@ -14,94 +307,6 @@
       <pubDate>Tue, 22 Dec 2026 13:39:54 GMT</pubDate>
       <category>agent-sdk-ts-changelog</category>
       <description>- Updated to parity with Claude Code v2.1.355</description>
-    </item>
-    <item>
-      <title>feat(core): connect editors to remote MCP and measure calls by endpoint (#3498)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/4d26a7ef46f7678992d2eb8876cc7241bbb683a8</link>
-      <guid isPermaLink="false">4d26a7e</guid>
-      <pubDate>Tue, 22 Dec 2026 13:29:19 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
-      <description/>
-    </item>
-    <item>
-      <title>feat(core): link the official MCP listing and publish new deployed server versions (#3497)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/9eec135898e50bdebebd8239a5ef102c23ead813</link>
-      <guid isPermaLink="false">9eec135</guid>
-      <pubDate>Tue, 22 Dec 2026 12:35:19 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4457 from affaan-m/maintainer/python-origin-console</title>
-      <link>https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e</link>
-      <guid isPermaLink="false">40de59a</guid>
-      <pubDate>Tue, 22 Dec 2026 11:17:20 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix: integrate Python, origin, and console repairs</description>
-    </item>
-    <item>
-      <title>fix(install): reject a separate .git path component</title>
-      <link>https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6</link>
-      <guid isPermaLink="false">8db6bbb</guid>
-      <pubDate>Tue, 22 Dec 2026 10:36:41 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic Holiday 2026 usage promotion</title>
-      <link>https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion</link>
-      <guid isPermaLink="false">51004424</guid>
-      <pubDate>Tue, 22 Dec 2026 10:18:08 GMT</pubDate>
-      <category>hn-claude-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>feat(hooks): add opt-in hard block for destructive shell commands (#4276)</title>
-      <link>https://github.com/affaan-m/ECC/commit/c127cca04ce8719e19990557f6f38093742dd030</link>
-      <guid isPermaLink="false">c127cca</guid>
-      <pubDate>Tue, 22 Dec 2026 09:57:29 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Add explicit opt-in blocking of recognized destructive shell commands on every retry. Keep passive Bash searches available while conservatively classifying ambiguous execution contexts. Configured ripgrep searches require a leading --no-config before receiving the passive-search exemption.  Co-autho</description>
-    </item>
-    <item>
-      <title>fix(install): normalize trailing slashes after Git suffixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8</link>
-      <guid isPermaLink="false">e0b639f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:34:03 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
-    </item>
-    <item>
-      <title>fix(core): restore Worker stack inspection and align validation across CLI, MCP and Workbench (#3491)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/c6b2f14dfa6c6d1a89a156f407a9e1695bb56884</link>
-      <guid isPermaLink="false">c6b2f14</guid>
-      <pubDate>Tue, 22 Dec 2026 09:31:29 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(qwen): preserve frontmatter comments and body line endings (#4067)</title>
-      <link>https://github.com/affaan-m/ECC/commit/8dd27cbe459b97b28f354ecbf0fc20be0d67b29c</link>
-      <guid isPermaLink="false">8dd27cb</guid>
-      <pubDate>Tue, 22 Dec 2026 09:22:15 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Preserve Qwen frontmatter metadata, comments and body line endings during agent conversion. Return immutable scanner states and respect YAML separation whitespace.</description>
-    </item>
-    <item>
-      <title>fix(core): distinguish structural stack validation from catalog checks (#3489)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/aa72db93a5cc5b173c38dd0b81324533b73012ec</link>
-      <guid isPermaLink="false">aa72db9</guid>
-      <pubDate>Tue, 22 Dec 2026 08:19:30 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(web): declare the license for research dataset statistics (#3487)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills/commit/c2a5d6b86364ff3aff5f715de689345d7f892660</link>
-      <guid isPermaLink="false">c2a5d6b</guid>
-      <pubDate>Tue, 22 Dec 2026 07:33:02 GMT</pubDate>
-      <category>gh-commits-antigravity-awesome-skills</category>
-      <description/>
     </item>
     <item>
       <title>chore: Update mods/</title>
@@ -145,43 +350,11 @@
       <description/>
     </item>
     <item>
-      <title>Anthropic AI R&amp;D Risk Update: December 2026 [pdf]</title>
-      <link>https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf</link>
-      <guid isPermaLink="false">51000540</guid>
-      <pubDate>Tue, 22 Dec 2026 01:46:52 GMT</pubDate>
-      <category>hn-claude-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>With models later than Claude 5.5, structured outputs might never match schema</title>
-      <link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches</link>
-      <guid isPermaLink="false">51000342</guid>
-      <pubDate>Tue, 22 Dec 2026 01:24:01 GMT</pubDate>
-      <category>hn-claude-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>Cwaude&apos;s Constitution</title>
-      <link>https://anthwopic.com/constitution-2026</link>
-      <guid isPermaLink="false">51000311</guid>
-      <pubDate>Tue, 22 Dec 2026 01:20:32 GMT</pubDate>
-      <category>hn-anthropic-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>How AI is changing AI research</title>
-      <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
-      <guid isPermaLink="false">50999490</guid>
-      <pubDate>Mon, 21 Dec 2026 23:58:11 GMT</pubDate>
-      <category>hn-anthropic-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>Piloting a speed limit on AI self-improvement</title>
-      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-      <guid isPermaLink="false">50999483</guid>
-      <pubDate>Mon, 21 Dec 2026 23:57:42 GMT</pubDate>
-      <category>hn-anthropic-com</category>
+      <title>Will Claude discover dark matter? No, but it can help (a lot)</title>
+      <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+      <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>blog-research</category>
       <description/>
     </item>
     <item>
@@ -191,38 +364,6 @@
       <pubDate>Mon, 21 Dec 2026 23:34:20 GMT</pubDate>
       <category>hn-claude-ai</category>
       <description/>
-    </item>
-    <item>
-      <title>Claude&apos;s constitution – Our vision for Claude&apos;s character – December 2026</title>
-      <link>https://www.anthropic.com/constitution</link>
-      <guid isPermaLink="false">50998386</guid>
-      <pubDate>Mon, 21 Dec 2026 22:17:36 GMT</pubDate>
-      <category>hn-anthropic-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>Prompting Claude Opus 5.6</title>
-      <link>https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6</link>
-      <guid isPermaLink="false">50996465</guid>
-      <pubDate>Mon, 21 Dec 2026 20:10:36 GMT</pubDate>
-      <category>hn-claude-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>Claude 3D Builds</title>
-      <link>https://claude.com/resources/articles/claude-3d-builds</link>
-      <guid isPermaLink="false">50995968</guid>
-      <pubDate>Mon, 21 Dec 2026 19:48:09 GMT</pubDate>
-      <category>hn-claude-com</category>
-      <description/>
-    </item>
-    <item>
-      <title>Opus 5.6 and Sonnet 5.6</title>
-      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-      <guid isPermaLink="false">50995718</guid>
-      <pubDate>Mon, 21 Dec 2026 19:36:02 GMT</pubDate>
-      <category>hn-anthropic-com</category>
-      <description>System card: &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;assets.claude.com&amp;#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;assets.claude.com&amp;#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...&lt;/a&gt;</description>
     </item>
     <item>
       <title>v2.1.354</title>
@@ -236,14 +377,6 @@
 - Changed Opus 5.5 and </description>
     </item>
     <item>
-      <title>chore: Update CHANGELOG.md and feed.xml</title>
-      <link>https://github.com/anthropics/claude-code/commit/5871ec6ea95113fc2d9de352db98b91eb6a48862</link>
-      <guid isPermaLink="false">5871ec6</guid>
-      <pubDate>Mon, 21 Dec 2026 19:34:29 GMT</pubDate>
-      <category>gh-commits-claude-code</category>
-      <description>Fixes #61904 Fixes #91426 Fixes #103253 Fixes #104342 Fixes #113267 Fixes #117825 Fixes #118211 Fixes #118341</description>
-    </item>
-    <item>
       <title>aws-sdk-v1.2.3</title>
       <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3</link>
       <guid isPermaLink="false">aws-sdk-v1.2.3</guid>
@@ -251,27 +384,6 @@
       <category>api-sdk-ts-releases</category>
       <description>Chores
  internal: share the AWS sign-in code between the AWS and Bedrock clients</description>
-    </item>
-    <item>
-      <title>bedrock-sdk-v1.4.1</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1</link>
-      <guid isPermaLink="false">bedrock-sdk-v1.4.1</guid>
-      <pubDate>Mon, 21 Dec 2026 19:31:50 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Chores
- internal: share the AWS sign-in code between the AWS and Bedrock clients</description>
-    </item>
-    <item>
-      <title>sdk-v1.24.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0</link>
-      <guid isPermaLink="false">sdk-v1.24.0</guid>
-      <pubDate>Mon, 21 Dec 2026 19:31:46 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Features
- api: add claude-opus-5-6, claude-sonnet-5-6, the schemaenforcementfailed stop reason, and thinking titles (beta)
- api: add resource-named ID fields to more delete responses and deprecate id
- api: add support for Academy enrollments
- api: add the cmeknotapproved error code to message creati</description>
     </item>
     <item>
       <title>v2.24.0</title>
@@ -284,22 +396,6 @@
  api: add resource-named ID fields to more delete responses and deprecate id
  api: add support for Academy enrollments
  api: add the cmeknotapproved error code to message creati</description>
-    </item>
-    <item>
-      <title>chore: Update mods/</title>
-      <link>https://github.com/anthropics/claude-code/commit/c22ae02580ac53822a0d3b0e16373426fb5b72d8</link>
-      <guid isPermaLink="false">c22ae02</guid>
-      <pubDate>Mon, 21 Dec 2026 19:15:31 GMT</pubDate>
-      <category>gh-commits-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>chore: Update mods/</title>
-      <link>https://github.com/anthropics/claude-code/commit/1f121d9cf2ba4c044b5376c8e062e8bc9fa6ac74</link>
-      <guid isPermaLink="false">1f121d9</guid>
-      <pubDate>Mon, 21 Dec 2026 04:34:54 GMT</pubDate>
-      <category>gh-commits-claude-code</category>
-      <description/>
     </item>
     <item>
       <title>Sharing our current approach to aligning Claude</title>
@@ -355,19 +451,6 @@ He wrote down how it should work on paper (admittedly, I was sneaking in some wr
 - Added earlierresults to claude -p --output-format json: the answers of earlier turns, when background work starts another turn
 - Added ctrl+x d to deny a blocked site or command and go on to the next prompt
 - Added image thumbnai</description>
-    </item>
-    <item>
-      <title>sdk-v1.23.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0</link>
-      <guid isPermaLink="false">sdk-v1.23.0</guid>
-      <pubDate>Fri, 18 Dec 2026 18:43:18 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Features
- api: add Claude Science to the product filter of the usage and cost reports
- api: add connector file upload and download counts to user analytics
- api: add each user&apos;s tagged request count to the analytics users report
- api: add images in MCP tool results
-  Send mcp-client-2026-11-21 in pl</description>
     </item>
     <item>
       <title>v2.23.0</title>
@@ -483,16 +566,6 @@ We wrote up examples, and how we decide which artifacts t</title>
 We wrote up examples, and how we decide which artifacts to keep:
 
 https://t.co/He32hFS4xi</description>
-    </item>
-    <item>
-      <title>v2.1.352</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.352</link>
-      <guid isPermaLink="false">v2.1.352</guid>
-      <pubDate>Thu, 17 Dec 2026 18:35:15 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch&apos;s pull request
-- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as </description>
     </item>
     <item>
       <title>RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.
@@ -621,15 +694,6 @@ https://t.co/Yfx1KLsmJ2</description>
       <description>FlashProve is our open-source research prototype for proving that an AI provider&apos;s replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.</description>
     </item>
     <item>
-      <title>v2.1.351</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.351</link>
-      <guid isPermaLink="false">v2.1.351</guid>
-      <pubDate>Wed, 16 Dec 2026 23:15:14 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Bug fixes and reliability improvements</description>
-    </item>
-    <item>
       <title>@anthropic-ai/claude-code@2.1.351</title>
       <link>https://www.npmjs.com/package/@anthropic-ai/claude-code</link>
       <guid isPermaLink="false">2.1.351</guid>
@@ -712,16 +776,6 @@ We&apos;ve also added new redlining capabilities in Word, and faster deck buildi
 Read more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA</description>
     </item>
     <item>
-      <title>google-cloud-sdk-v1.2.2</title>
-      <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2</link>
-      <guid isPermaLink="false">google-cloud-sdk-v1.2.2</guid>
-      <pubDate>Wed, 16 Dec 2026 16:44:10 GMT</pubDate>
-      <category>api-sdk-ts-releases</category>
-      <description>Chores
- internal: generate the clients for other platforms
- internal: remove unused dev dependencies</description>
-    </item>
-    <item>
       <title>v2.22.0</title>
       <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0</link>
       <guid isPermaLink="false">v2.22.0</guid>
@@ -753,16 +807,6 @@ Listen wherever you get your podcasts: https://t.co/ixeHB3Wgxe https://t.co/bYqJ
       <pubDate>Wed, 16 Dec 2026 13:36:40 GMT</pubDate>
       <category>gh-commits-plugins-official</category>
       <description>Updated CIDR ranges for Anthropic IPs in the abuse protection documentation and code example.</description>
-    </item>
-    <item>
-      <title>0.3.348</title>
-      <link>https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</link>
-      <guid isPermaLink="false">0.3.348</guid>
-      <pubDate>Wed, 16 Dec 2026 01:59:50 GMT</pubDate>
-      <category>agent-sdk-ts-changelog</category>
-      <description>- Added attachments to UserPromptSubmitHookInput: the images and documents sent with the prompt, with a file path for each image
-- Added a usagelimit field (ratelimittype, resetsat) to SDKAPIRetryMessage, sent while unattended retry mode (CLAUDECODERETRYWATCHDOG) waits for a usage limit to reset
-- F</description>
     </item>
     <item>
       <title>We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we’ll share short investigations into novel misaligned behaviors we observe in our models.
@@ -832,14 +876,6 @@ To support the work of policy makers, we’re sharing seven principles that we t
       <description>Squash merge of 2 commits</description>
     </item>
     <item>
-      <title>@anthropic-ai/claude-code@2.1.348</title>
-      <link>https://www.npmjs.com/package/@anthropic-ai/claude-code</link>
-      <guid isPermaLink="false">2.1.348</guid>
-      <pubDate>Tue, 15 Dec 2026 17:10:04 GMT</pubDate>
-      <category>npm-claude-code</category>
-      <description>Use Claude, Anthropic&apos;s AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.</description>
-    </item>
-    <item>
       <title>RT @ClaudeDevs: We&apos;re making it easier to build your own code review evals.
 
 /eval-builder in Claude Code turns your past pull requests int…</title>
@@ -869,14 +905,6 @@ To support the work of policy makers, we’re sharing seven principles that we t
       <description>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</description>
     </item>
     <item>
-      <title>Anthropic Economic Index report: Undercurrents</title>
-      <link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
-      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-december-2026-report</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>blog-research</category>
-      <description>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</description>
-    </item>
-    <item>
       <title>v2.21.0</title>
       <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0</link>
       <guid isPermaLink="false">v2.21.0</guid>
@@ -902,14 +930,6 @@ To support the work of policy makers, we’re sharing seven principles that we t
       <link>https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk</link>
       <guid isPermaLink="false">50889288</guid>
       <pubDate>Mon, 14 Dec 2026 13:02:33 GMT</pubDate>
-      <category>hn-claude-ai</category>
-      <description/>
-    </item>
-    <item>
-      <title>Poking around OpenAI&apos;s math repo, I found an unannounced &quot;Theorem G&quot;</title>
-      <link>https://claude.ai/artifact/3JEBxzEZnxcadC64BdBuUh#20492789-d06e</link>
-      <guid isPermaLink="false">50885196</guid>
-      <pubDate>Mon, 14 Dec 2026 04:26:03 GMT</pubDate>
       <category>hn-claude-ai</category>
       <description/>
     </item>
@@ -952,34 +972,6 @@ Full Changelog: https://github.com/anthropics/claude-code-action/compa</descript
       <pubDate>Fri, 11 Dec 2026 00:49:32 GMT</pubDate>
       <category>status-page</category>
       <description>[major] resolved — The issue affecting Claude Mythos 5.2 and Claude Fable 5.2 has been resolved. Impact occurred from December 10 4:26pm PT / December 11 00:26 UTC to December 10 4:48pm PT / December 11 00:48 UTC.</description>
-    </item>
-    <item>
-      <title>v2.20.0</title>
-      <link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0</link>
-      <guid isPermaLink="false">v2.20.0</guid>
-      <pubDate>Thu, 10 Dec 2026 18:10:09 GMT</pubDate>
-      <category>api-sdk-py-releases</category>
-      <description>Features
- api: add claude.ai Project filtering and grouping to the usage and cost reports
- api: add deliveryhealth.traces to beta telemetry destinations
- api: add Project tag filtering and grouping to the usage and cost reports
- api: add support for Project tags in the Admin API
- Bug Fixes
- client: </description>
-    </item>
-    <item>
-      <title>The best part of my job is to see the cool things people make with Claude. It’s inspiring. I wanted that experience in the product, which we’re releasing today.
-
-As part of this, we’re also starting w</title>
-      <link>https://x.com/felixrieseberg/status/2130750619686474144</link>
-      <guid isPermaLink="false">2130750619686474144</guid>
-      <pubDate>Wed, 09 Dec 2026 19:45:09 GMT</pubDate>
-      <category>twitter-felixrieseberg</category>
-      <description>The best part of my job is to see the cool things people make with Claude. It’s inspiring. I wanted that experience in the product, which we’re releasing today.
-
-As part of this, we’re also starting work on user profiles (like https://t.co/8XlxrOf27r) so you can, if you want, showcase your work.
-
-We</description>
     </item>
   </channel>
 </rss>

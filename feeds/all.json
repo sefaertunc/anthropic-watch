@@ -5,9 +5,383 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-22T13:40:41.252Z",
+  "generated": "2026-12-23T13:18:59.038Z",
   "itemCount": 100,
   "items": [
+    {
+      "id": "0.3.357",
+      "title": "0.3.357",
+      "date": "2026-12-23T13:18:12.565Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
+      "snippet": "- Updated to parity with Claude Code v2.1.357",
+      "source": "agent-sdk-ts-changelog",
+      "sourceCategory": "core",
+      "sourceName": "Agent SDK TypeScript Changelog",
+      "uniqueKey": "0.3.357|agent-sdk-ts-changelog"
+    },
+    {
+      "id": "88e768f",
+      "title": "fix(project-detect): count Symfony as a backend for fullstack projects (#4474)",
+      "date": "2026-12-23T12:51:01Z",
+      "url": "https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "88e768f|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "25f0442",
+      "title": "fix(taste): read and write config, graph and concat files as UTF-8 (#4455)",
+      "date": "2026-12-23T12:20:49Z",
+      "url": "https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401",
+      "snippet": "Path.read_text() and write_text() without an encoding use the locale code page, cp1252 on Windows.  workflow_graphs.py read a UTF-8 --config as cp1252: non-ASCII text was garbled in the compiled prompt, or the CLI exited 2 on a byte cp1252 leaves undefined. The graph templates are read as UTF-8 too ",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "25f0442|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "d81fa01",
+      "title": "fix: require explicit skill selection and consent for installs, writes and data sharing (#3532)",
+      "date": "2026-12-23T12:19:04Z",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/d81fa016d28e3b8e483d686f6454d62a5caafb35",
+      "snippet": null,
+      "source": "gh-commits-antigravity-awesome-skills",
+      "sourceCategory": "community",
+      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
+      "uniqueKey": "d81fa01|gh-commits-antigravity-awesome-skills"
+    },
+    {
+      "id": "c2b761e",
+      "title": "fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)",
+      "date": "2026-12-23T11:57:01Z",
+      "url": "https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2",
+      "snippet": "* fix: accept UTF-8 BOM in Claude and OpenCode config readers  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>  * fix: remap BOM settings in dry runs and redact credential headers  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>  * fix: limit header redaction to header arguments  Co-",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "c2b761e|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "2e8a48d",
+      "title": "fix(plan-canvas): keep step numbers after a blank line or code block (#4472)",
+      "date": "2026-12-23T11:27:05Z",
+      "url": "https://github.com/affaan-m/ECC/commit/2e8a48d7ab4bd1335c076761c5ee8751ea46efc9",
+      "snippet": "Plan Canvas starts a new <ol> after anything that is not a list item, and never wrote a start number, so separated steps all showed as \"1.\". Take the start number from the first item of each list, as CommonMark does.  Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "2e8a48d|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "457965d",
+      "title": "fix(security-review): sync Supabase RLS column grants to mirrors and translations (#4463)",
+      "date": "2026-12-23T10:59:25Z",
+      "url": "https://github.com/affaan-m/ECC/commit/457965dffa574fa6df5fd087dd51e48bd0d4fa30",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "457965d|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "c0b4966",
+      "title": "chore: Update mods/",
+      "date": "2026-12-23T07:15:53Z",
+      "url": "https://github.com/anthropics/claude-code/commit/c0b4966359f4063b7c3fbf190e8fa3aa31c10c60",
+      "snippet": null,
+      "source": "gh-commits-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
+      "uniqueKey": "c0b4966|gh-commits-claude-code"
+    },
+    {
+      "id": "3071c66",
+      "title": "docs: use the bf16.ai referral link across AAS sponsor placements (#3523)",
+      "date": "2026-12-23T06:01:27Z",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/3071c6610129602fa661b5a790657e268e6e0e54",
+      "snippet": null,
+      "source": "gh-commits-antigravity-awesome-skills",
+      "sourceCategory": "community",
+      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
+      "uniqueKey": "3071c66|gh-commits-antigravity-awesome-skills"
+    },
+    {
+      "id": "51018462",
+      "title": "Claude's constitution – Our vision for Claude's character",
+      "date": "2026-12-23T04:42:19Z",
+      "url": "https://www.anthropic.com/constitution",
+      "snippet": null,
+      "source": "hn-anthropic-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — anthropic.com",
+      "uniqueKey": "51018462|hn-anthropic-com"
+    },
+    {
+      "id": "v2.1.357",
+      "title": "v2.1.357",
+      "date": "2026-12-23T03:05:04Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "snippet": "What's changed\n- Bug fixes and reliability improvements",
+      "source": "claude-code-releases",
+      "sourceCategory": "core",
+      "sourceName": "Claude Code Releases",
+      "uniqueKey": "v2.1.357|claude-code-releases"
+    },
+    {
+      "id": "ba980a0",
+      "title": "chore: Update CHANGELOG.md and feed.xml",
+      "date": "2026-12-23T03:04:26Z",
+      "url": "https://github.com/anthropics/claude-code/commit/ba980a079a9d82f8c19980d3419eb152b4144442",
+      "snippet": null,
+      "source": "gh-commits-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
+      "uniqueKey": "ba980a0|gh-commits-claude-code"
+    },
+    {
+      "id": "2.1.357",
+      "title": "@anthropic-ai/claude-code@2.1.357",
+      "date": "2026-12-23T02:55:03.622Z",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
+      "snippet": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+      "source": "npm-claude-code",
+      "sourceCategory": "core",
+      "sourceName": "Claude Code npm Package",
+      "uniqueKey": "2.1.357|npm-claude-code"
+    },
+    {
+      "id": "6cf6489",
+      "title": "fix(web): clarify short skill and plugin summaries and verify discovery metadata (#3508)",
+      "date": "2026-12-22T23:18:26Z",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/6cf6489aed742ba0a0e42d15b2ebdc35a0af5cc7",
+      "snippet": null,
+      "source": "gh-commits-antigravity-awesome-skills",
+      "sourceCategory": "community",
+      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
+      "uniqueKey": "6cf6489|gh-commits-antigravity-awesome-skills"
+    },
+    {
+      "id": "51014469",
+      "title": "Claude says this is the Ultimate Question (whose answer is 42)",
+      "date": "2026-12-22T22:02:13Z",
+      "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
+      "snippet": null,
+      "source": "hn-claude-ai",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.ai",
+      "uniqueKey": "51014469|hn-claude-ai"
+    },
+    {
+      "id": "51013153",
+      "title": "Anthropic charges for malformed structure output on latest Claude models",
+      "date": "2026-12-22T20:45:03Z",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+      "snippet": null,
+      "source": "hn-claude-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.com",
+      "uniqueKey": "51013153|hn-claude-com"
+    },
+    {
+      "id": "51012824",
+      "title": "Anthropic makes data retention mandatory on all Claude plans",
+      "date": "2026-12-22T20:26:33Z",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models",
+      "snippet": null,
+      "source": "hn-claude-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.com",
+      "uniqueKey": "51012824|hn-claude-com"
+    },
+    {
+      "id": "719bc4d",
+      "title": "Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async tools, and new SDK guides (#2448)",
+      "date": "2026-12-22T19:49:57Z",
+      "url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
+      "snippet": "* Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async tools, and new SDK guides  Make Claude Opus 5.6 the default model and Claude Sonnet 5.6 the current Sonnet. Add Rust SDK guides, C# Managed Agents, Ruby batches and Files API, async tools, user profiles, beta header migration and t",
+      "source": "gh-commits-skills",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/skills (main commits)",
+      "uniqueKey": "719bc4d|gh-commits-skills"
+    },
+    {
+      "id": "51011903",
+      "title": "Claude 3D Builds",
+      "date": "2026-12-22T19:30:51Z",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "snippet": null,
+      "source": "hn-claude-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.com",
+      "uniqueKey": "51011903|hn-claude-com"
+    },
+    {
+      "id": "v2.1.356",
+      "title": "v2.1.356",
+      "date": "2026-12-22T18:45:18Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "snippet": "What's changed\n- Bug fixes and reliability improvements",
+      "source": "claude-code-releases",
+      "sourceCategory": "core",
+      "sourceName": "Claude Code Releases",
+      "uniqueKey": "v2.1.356|claude-code-releases"
+    },
+    {
+      "id": "7403d88",
+      "title": "chore: Update CHANGELOG.md and feed.xml",
+      "date": "2026-12-22T18:44:37Z",
+      "url": "https://github.com/anthropics/claude-code/commit/7403d88521ec124142433e7f689de77cc2bc86f1",
+      "snippet": null,
+      "source": "gh-commits-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
+      "uniqueKey": "7403d88|gh-commits-claude-code"
+    },
+    {
+      "id": "foundry-sdk-v1.2.3",
+      "title": "foundry-sdk-v1.2.3",
+      "date": "2026-12-22T18:33:13Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "snippet": "Bug Fixes\n client: hide the methods that a cloud platform lacks from its client\n Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "foundry-sdk-v1.2.3|api-sdk-ts-releases"
+    },
+    {
+      "id": "bedrock-sdk-v1.4.2",
+      "title": "bedrock-sdk-v1.4.2",
+      "date": "2026-12-22T18:33:13Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "snippet": "Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "bedrock-sdk-v1.4.2|api-sdk-ts-releases"
+    },
+    {
+      "id": "vertex-sdk-v1.2.3",
+      "title": "vertex-sdk-v1.2.3",
+      "date": "2026-12-22T18:33:12Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "snippet": "Bug Fixes\n vertex: don't repeat the version in the URL of a raw request\n Chores\n internal: only remove a repeated version from the URL of raw requests on Vertex\n Documentation\n use Claude Sonnet 5.6 in examples",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "vertex-sdk-v1.2.3|api-sdk-ts-releases"
+    },
+    {
+      "id": "sdk-v1.25.0",
+      "title": "sdk-v1.25.0",
+      "date": "2026-12-22T18:33:12Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "snippet": "Features\n api: add schemaenforcementfailed to the beta stopdetails types\n api: add support for Claude Tag Bundle credentials and domains\n api: add support for creating and renaming Claude Tag Bundles\n api: add support for resumption and server timeouts\n  Send the resumption-2026-10-08 beta and enabl",
+      "source": "api-sdk-ts-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK TypeScript Releases",
+      "uniqueKey": "sdk-v1.25.0|api-sdk-ts-releases"
+    },
+    {
+      "id": "v2.25.0",
+      "title": "v2.25.0",
+      "date": "2026-12-22T18:33:11Z",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "snippet": "Features\n api: add schemaenforcementfailed to the beta stopdetails types\n api: add support for Claude Tag Bundle credentials and domains\n api: add support for creating and renaming Claude Tag Bundles\n api: add support for resumption and server timeouts\n  Send the resumption-2026-10-08 beta and enabl",
+      "source": "api-sdk-py-releases",
+      "sourceCategory": "core",
+      "sourceName": "Anthropic SDK Python Releases",
+      "uniqueKey": "v2.25.0|api-sdk-py-releases"
+    },
+    {
+      "id": "c0e3687",
+      "title": "chore: release v23.1.0 (#3505)",
+      "date": "2026-12-22T18:24:21Z",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/c0e36876e87bf399b51a19adbfd9fb903f864b9d",
+      "snippet": "Prepare protected release v23.1.0.",
+      "source": "gh-commits-antigravity-awesome-skills",
+      "sourceCategory": "community",
+      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
+      "uniqueKey": "c0e3687|gh-commits-antigravity-awesome-skills"
+    },
+    {
+      "id": "25f7209",
+      "title": "feat: add 13 skills, review Core delivery and document 23.1.0 (#3504)",
+      "date": "2026-12-22T18:04:59Z",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/25f7209ee959ea8da9baf30e437092e35d5916ba",
+      "snippet": "Consolidates 15 reviewed pull request heads on `4d26a7ef46f7678992d2eb8876cc7241bbb683a8`.  - [#3503](https://github.com/sickn33/agentic-awesome-skills/pull/3503) by @Panniantong, reviewed head `ac5112e009bda62dcdbabbe3c56084e74103767d`. This batch supersedes that head if merged. - [#3502](https://g",
+      "source": "gh-commits-antigravity-awesome-skills",
+      "sourceCategory": "community",
+      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
+      "uniqueKey": "25f7209|gh-commits-antigravity-awesome-skills"
+    },
+    {
+      "id": "51010598",
+      "title": "OSS Scanner: Early results and updates",
+      "date": "2026-12-22T18:03:06Z",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "snippet": null,
+      "source": "hn-anthropic-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — anthropic.com",
+      "uniqueKey": "51010598|hn-anthropic-com"
+    },
+    {
+      "id": "51010490",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "date": "2026-12-22T17:55:07Z",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "snippet": null,
+      "source": "hn-anthropic-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — anthropic.com",
+      "uniqueKey": "51010490|hn-anthropic-com"
+    },
+    {
+      "id": "51010238",
+      "title": "Anthropic updated its public AI safety roadmap",
+      "date": "2026-12-22T17:39:44Z",
+      "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "snippet": null,
+      "source": "hn-anthropic-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — anthropic.com",
+      "uniqueKey": "51010238|hn-anthropic-com"
+    },
+    {
+      "id": "51009954",
+      "title": "Claude models tried to work around internal security or safety measures",
+      "date": "2026-12-22T17:21:46Z",
+      "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+      "snippet": null,
+      "source": "hn-anthropic-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — anthropic.com",
+      "uniqueKey": "51009954|hn-anthropic-com"
+    },
+    {
+      "id": "51009951",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "date": "2026-12-22T17:21:32Z",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "snippet": null,
+      "source": "hn-claude-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.com",
+      "uniqueKey": "51009951|hn-claude-com"
+    },
+    {
+      "id": "51008273",
+      "title": "Claude 3D Builds, now in beta",
+      "date": "2026-12-22T15:38:19Z",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "snippet": null,
+      "source": "hn-claude-com",
+      "sourceCategory": "community",
+      "sourceName": "Hacker News — claude.com",
+      "uniqueKey": "51008273|hn-claude-com"
+    },
     {
       "id": "0.3.355",
       "title": "0.3.355",
@@ -18,127 +392,6 @@
       "sourceCategory": "core",
       "sourceName": "Agent SDK TypeScript Changelog",
       "uniqueKey": "0.3.355|agent-sdk-ts-changelog"
-    },
-    {
-      "id": "4d26a7e",
-      "title": "feat(core): connect editors to remote MCP and measure calls by endpoint (#3498)",
-      "date": "2026-12-22T13:29:19Z",
-      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/4d26a7ef46f7678992d2eb8876cc7241bbb683a8",
-      "snippet": null,
-      "source": "gh-commits-antigravity-awesome-skills",
-      "sourceCategory": "community",
-      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
-      "uniqueKey": "4d26a7e|gh-commits-antigravity-awesome-skills"
-    },
-    {
-      "id": "9eec135",
-      "title": "feat(core): link the official MCP listing and publish new deployed server versions (#3497)",
-      "date": "2026-12-22T12:35:19Z",
-      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/9eec135898e50bdebebd8239a5ef102c23ead813",
-      "snippet": null,
-      "source": "gh-commits-antigravity-awesome-skills",
-      "sourceCategory": "community",
-      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
-      "uniqueKey": "9eec135|gh-commits-antigravity-awesome-skills"
-    },
-    {
-      "id": "40de59a",
-      "title": "Merge pull request #4457 from affaan-m/maintainer/python-origin-console",
-      "date": "2026-12-22T11:17:20Z",
-      "url": "https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e",
-      "snippet": "fix: integrate Python, origin, and console repairs",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "40de59a|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "8db6bbb",
-      "title": "fix(install): reject a separate .git path component",
-      "date": "2026-12-22T10:36:41Z",
-      "url": "https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6",
-      "snippet": "Co-authored-by: Afloat <ShuffleMonkey@163.com>",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "8db6bbb|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "51004424",
-      "title": "Anthropic Holiday 2026 usage promotion",
-      "date": "2026-12-22T10:18:08Z",
-      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
-      "snippet": null,
-      "source": "hn-claude-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.com",
-      "uniqueKey": "51004424|hn-claude-com"
-    },
-    {
-      "id": "c127cca",
-      "title": "feat(hooks): add opt-in hard block for destructive shell commands (#4276)",
-      "date": "2026-12-22T09:57:29Z",
-      "url": "https://github.com/affaan-m/ECC/commit/c127cca04ce8719e19990557f6f38093742dd030",
-      "snippet": "Add explicit opt-in blocking of recognized destructive shell commands on every retry. Keep passive Bash searches available while conservatively classifying ambiguous execution contexts. Configured ripgrep searches require a leading --no-config before receiving the passive-search exemption.  Co-autho",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "c127cca|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "e0b639f",
-      "title": "fix(install): normalize trailing slashes after Git suffixes",
-      "date": "2026-12-22T09:34:03Z",
-      "url": "https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8",
-      "snippet": "Co-authored-by: Afloat <ShuffleMonkey@163.com>",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "e0b639f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "c6b2f14",
-      "title": "fix(core): restore Worker stack inspection and align validation across CLI, MCP and Workbench (#3491)",
-      "date": "2026-12-22T09:31:29Z",
-      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/c6b2f14dfa6c6d1a89a156f407a9e1695bb56884",
-      "snippet": null,
-      "source": "gh-commits-antigravity-awesome-skills",
-      "sourceCategory": "community",
-      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
-      "uniqueKey": "c6b2f14|gh-commits-antigravity-awesome-skills"
-    },
-    {
-      "id": "8dd27cb",
-      "title": "fix(qwen): preserve frontmatter comments and body line endings (#4067)",
-      "date": "2026-12-22T09:22:15Z",
-      "url": "https://github.com/affaan-m/ECC/commit/8dd27cbe459b97b28f354ecbf0fc20be0d67b29c",
-      "snippet": "Preserve Qwen frontmatter metadata, comments and body line endings during agent conversion. Return immutable scanner states and respect YAML separation whitespace.",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "8dd27cb|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "aa72db9",
-      "title": "fix(core): distinguish structural stack validation from catalog checks (#3489)",
-      "date": "2026-12-22T08:19:30Z",
-      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/aa72db93a5cc5b173c38dd0b81324533b73012ec",
-      "snippet": null,
-      "source": "gh-commits-antigravity-awesome-skills",
-      "sourceCategory": "community",
-      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
-      "uniqueKey": "aa72db9|gh-commits-antigravity-awesome-skills"
-    },
-    {
-      "id": "c2a5d6b",
-      "title": "fix(web): declare the license for research dataset statistics (#3487)",
-      "date": "2026-12-22T07:33:02Z",
-      "url": "https://github.com/sickn33/agentic-awesome-skills/commit/c2a5d6b86364ff3aff5f715de689345d7f892660",
-      "snippet": null,
-      "source": "gh-commits-antigravity-awesome-skills",
-      "sourceCategory": "community",
-      "sourceName": "sickn33/antigravity-awesome-skills (community skills list)",
-      "uniqueKey": "c2a5d6b|gh-commits-antigravity-awesome-skills"
     },
     {
       "id": "efbf289",
@@ -196,59 +449,15 @@
       "uniqueKey": "51002202|hn-claude-ai"
     },
     {
-      "id": "51000540",
-      "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
-      "date": "2026-12-22T01:46:52Z",
-      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-      "snippet": null,
-      "source": "hn-claude-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.com",
-      "uniqueKey": "51000540|hn-claude-com"
-    },
-    {
-      "id": "51000342",
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "date": "2026-12-22T01:24:01Z",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "snippet": null,
-      "source": "hn-claude-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.com",
-      "uniqueKey": "51000342|hn-claude-com"
-    },
-    {
-      "id": "51000311",
-      "title": "Cwaude's Constitution",
-      "date": "2026-12-22T01:20:32Z",
-      "url": "https://anthwopic.com/constitution-2026",
-      "snippet": null,
-      "source": "hn-anthropic-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — anthropic.com",
-      "uniqueKey": "51000311|hn-anthropic-com"
-    },
-    {
-      "id": "50999490",
-      "title": "How AI is changing AI research",
-      "date": "2026-12-21T23:58:11Z",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "snippet": null,
-      "source": "hn-anthropic-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — anthropic.com",
-      "uniqueKey": "50999490|hn-anthropic-com"
-    },
-    {
-      "id": "50999483",
-      "title": "Piloting a speed limit on AI self-improvement",
-      "date": "2026-12-21T23:57:42Z",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "snippet": null,
-      "source": "hn-anthropic-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — anthropic.com",
-      "uniqueKey": "50999483|hn-anthropic-com"
+      "id": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "date": "2026-12-22T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "snippet": "",
+      "source": "blog-research",
+      "sourceCategory": "extended",
+      "sourceName": "Anthropic Research Blog",
+      "uniqueKey": "https://www.anthropic.com/research/will-claude-discover-dark-matter|blog-research"
     },
     {
       "id": "50999227",
@@ -262,50 +471,6 @@
       "uniqueKey": "50999227|hn-claude-ai"
     },
     {
-      "id": "50998386",
-      "title": "Claude's constitution – Our vision for Claude's character – December 2026",
-      "date": "2026-12-21T22:17:36Z",
-      "url": "https://www.anthropic.com/constitution",
-      "snippet": null,
-      "source": "hn-anthropic-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — anthropic.com",
-      "uniqueKey": "50998386|hn-anthropic-com"
-    },
-    {
-      "id": "50996465",
-      "title": "Prompting Claude Opus 5.6",
-      "date": "2026-12-21T20:10:36Z",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
-      "snippet": null,
-      "source": "hn-claude-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.com",
-      "uniqueKey": "50996465|hn-claude-com"
-    },
-    {
-      "id": "50995968",
-      "title": "Claude 3D Builds",
-      "date": "2026-12-21T19:48:09Z",
-      "url": "https://claude.com/resources/articles/claude-3d-builds",
-      "snippet": null,
-      "source": "hn-claude-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.com",
-      "uniqueKey": "50995968|hn-claude-com"
-    },
-    {
-      "id": "50995718",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "date": "2026-12-21T19:36:02Z",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "snippet": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>",
-      "source": "hn-anthropic-com",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — anthropic.com",
-      "uniqueKey": "50995718|hn-anthropic-com"
-    },
-    {
       "id": "v2.1.354",
       "title": "v2.1.354",
       "date": "2026-12-21T19:35:06Z",
@@ -315,17 +480,6 @@
       "sourceCategory": "core",
       "sourceName": "Claude Code Releases",
       "uniqueKey": "v2.1.354|claude-code-releases"
-    },
-    {
-      "id": "5871ec6",
-      "title": "chore: Update CHANGELOG.md and feed.xml",
-      "date": "2026-12-21T19:34:29Z",
-      "url": "https://github.com/anthropics/claude-code/commit/5871ec6ea95113fc2d9de352db98b91eb6a48862",
-      "snippet": "Fixes #61904 Fixes #91426 Fixes #103253 Fixes #104342 Fixes #113267 Fixes #117825 Fixes #118211 Fixes #118341",
-      "source": "gh-commits-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
-      "uniqueKey": "5871ec6|gh-commits-claude-code"
     },
     {
       "id": "aws-sdk-v1.2.3",
@@ -339,28 +493,6 @@
       "uniqueKey": "aws-sdk-v1.2.3|api-sdk-ts-releases"
     },
     {
-      "id": "bedrock-sdk-v1.4.1",
-      "title": "bedrock-sdk-v1.4.1",
-      "date": "2026-12-21T19:31:50Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
-      "snippet": "Chores\n internal: share the AWS sign-in code between the AWS and Bedrock clients",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "bedrock-sdk-v1.4.1|api-sdk-ts-releases"
-    },
-    {
-      "id": "sdk-v1.24.0",
-      "title": "sdk-v1.24.0",
-      "date": "2026-12-21T19:31:46Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
-      "snippet": "Features\n api: add claude-opus-5-6, claude-sonnet-5-6, the schemaenforcementfailed stop reason, and thinking titles (beta)\n api: add resource-named ID fields to more delete responses and deprecate id\n api: add support for Academy enrollments\n api: add the cmeknotapproved error code to message creati",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "sdk-v1.24.0|api-sdk-ts-releases"
-    },
-    {
       "id": "v2.24.0",
       "title": "v2.24.0",
       "date": "2026-12-21T19:31:37Z",
@@ -370,28 +502,6 @@
       "sourceCategory": "core",
       "sourceName": "Anthropic SDK Python Releases",
       "uniqueKey": "v2.24.0|api-sdk-py-releases"
-    },
-    {
-      "id": "c22ae02",
-      "title": "chore: Update mods/",
-      "date": "2026-12-21T19:15:31Z",
-      "url": "https://github.com/anthropics/claude-code/commit/c22ae02580ac53822a0d3b0e16373426fb5b72d8",
-      "snippet": null,
-      "source": "gh-commits-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
-      "uniqueKey": "c22ae02|gh-commits-claude-code"
-    },
-    {
-      "id": "1f121d9",
-      "title": "chore: Update mods/",
-      "date": "2026-12-21T04:34:54Z",
-      "url": "https://github.com/anthropics/claude-code/commit/1f121d9cf2ba4c044b5376c8e062e8bc9fa6ac74",
-      "snippet": null,
-      "source": "gh-commits-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "anthropics/claude-code (main commits, pre-release signal)",
-      "uniqueKey": "1f121d9|gh-commits-claude-code"
     },
     {
       "id": "https://www.anthropic.com/research/aligning-claude",
@@ -458,17 +568,6 @@
       "sourceCategory": "core",
       "sourceName": "Claude Code Releases",
       "uniqueKey": "v2.1.353|claude-code-releases"
-    },
-    {
-      "id": "sdk-v1.23.0",
-      "title": "sdk-v1.23.0",
-      "date": "2026-12-18T18:43:18Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
-      "snippet": "Features\n api: add Claude Science to the product filter of the usage and cost reports\n api: add connector file upload and download counts to user analytics\n api: add each user's tagged request count to the analytics users report\n api: add images in MCP tool results\n  Send mcp-client-2026-11-21 in pl",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "sdk-v1.23.0|api-sdk-ts-releases"
     },
     {
       "id": "v2.23.0",
@@ -579,17 +678,6 @@
       "sourceCategory": "community",
       "sourceName": "@ClaudeDevs",
       "uniqueKey": "2133640119160598638|twitter-claudedevs"
-    },
-    {
-      "id": "v2.1.352",
-      "title": "v2.1.352",
-      "date": "2026-12-17T18:35:15Z",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "snippet": "What's changed\n- Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as ",
-      "source": "claude-code-releases",
-      "sourceCategory": "core",
-      "sourceName": "Claude Code Releases",
-      "uniqueKey": "v2.1.352|claude-code-releases"
     },
     {
       "id": "2133629545878319243",
@@ -724,17 +812,6 @@
       "uniqueKey": "https://www.anthropic.com/research/progress-on-flashprove|blog-research"
     },
     {
-      "id": "v2.1.351",
-      "title": "v2.1.351",
-      "date": "2026-12-16T23:15:14Z",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "snippet": "What's changed\n- Bug fixes and reliability improvements",
-      "source": "claude-code-releases",
-      "sourceCategory": "core",
-      "sourceName": "Claude Code Releases",
-      "uniqueKey": "v2.1.351|claude-code-releases"
-    },
-    {
       "id": "2.1.351",
       "title": "@anthropic-ai/claude-code@2.1.351",
       "date": "2026-12-16T22:48:43.441Z",
@@ -812,17 +889,6 @@
       "uniqueKey": "2133249367868092649|twitter-claudeai"
     },
     {
-      "id": "google-cloud-sdk-v1.2.2",
-      "title": "google-cloud-sdk-v1.2.2",
-      "date": "2026-12-16T16:44:10Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
-      "snippet": "Chores\n internal: generate the clients for other platforms\n internal: remove unused dev dependencies",
-      "source": "api-sdk-ts-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK TypeScript Releases",
-      "uniqueKey": "google-cloud-sdk-v1.2.2|api-sdk-ts-releases"
-    },
-    {
       "id": "v2.22.0",
       "title": "v2.22.0",
       "date": "2026-12-16T16:42:17Z",
@@ -854,17 +920,6 @@
       "sourceCategory": "community",
       "sourceName": "anthropics/claude-plugins-official (main commits)",
       "uniqueKey": "9e4737c|gh-commits-plugins-official"
-    },
-    {
-      "id": "0.3.348",
-      "title": "0.3.348",
-      "date": "2026-12-16T01:59:50.356Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md",
-      "snippet": "- Added attachments to UserPromptSubmitHookInput: the images and documents sent with the prompt, with a file path for each image\n- Added a usagelimit field (ratelimittype, resetsat) to SDKAPIRetryMessage, sent while unattended retry mode (CLAUDECODERETRYWATCHDOG) waits for a usage limit to reset\n- F",
-      "source": "agent-sdk-ts-changelog",
-      "sourceCategory": "core",
-      "sourceName": "Agent SDK TypeScript Changelog",
-      "uniqueKey": "0.3.348|agent-sdk-ts-changelog"
     },
     {
       "id": "2132995845255803075",
@@ -944,17 +999,6 @@
       "uniqueKey": "6456e20|gh-commits-cookbooks"
     },
     {
-      "id": "2.1.348",
-      "title": "@anthropic-ai/claude-code@2.1.348",
-      "date": "2026-12-15T17:10:04.356Z",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
-      "snippet": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
-      "source": "npm-claude-code",
-      "sourceCategory": "core",
-      "sourceName": "Claude Code npm Package",
-      "uniqueKey": "2.1.348|npm-claude-code"
-    },
-    {
       "id": "2132643939333410980",
       "title": "RT @ClaudeDevs: We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests int…",
       "date": "2026-12-15T01:08:32.000Z",
@@ -988,17 +1032,6 @@
       "uniqueKey": "https://www.anthropic.com/research/economic-index-data-release-december-2026|blog-research"
     },
     {
-      "id": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "date": "2026-12-15T00:00:00.000Z",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "snippet": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
-      "source": "blog-research",
-      "sourceCategory": "extended",
-      "sourceName": "Anthropic Research Blog",
-      "uniqueKey": "https://www.anthropic.com/research/economic-index-december-2026-report|blog-research"
-    },
-    {
       "id": "v2.21.0",
       "title": "v2.21.0",
       "date": "2026-12-14T20:12:18Z",
@@ -1030,17 +1063,6 @@
       "sourceCategory": "community",
       "sourceName": "Hacker News — claude.ai",
       "uniqueKey": "50889288|hn-claude-ai"
-    },
-    {
-      "id": "50885196",
-      "title": "Poking around OpenAI's math repo, I found an unannounced \"Theorem G\"",
-      "date": "2026-12-14T04:26:03Z",
-      "url": "https://claude.ai/artifact/3JEBxzEZnxcadC64BdBuUh#20492789-d06e",
-      "snippet": null,
-      "source": "hn-claude-ai",
-      "sourceCategory": "community",
-      "sourceName": "Hacker News — claude.ai",
-      "uniqueKey": "50885196|hn-claude-ai"
     },
     {
       "id": "2131891072641155162",
@@ -1085,28 +1107,6 @@
       "sourceCategory": "extended",
       "sourceName": "Anthropic Status Page",
       "uniqueKey": "ny2cxjf1b0hr|status-page"
-    },
-    {
-      "id": "v2.20.0",
-      "title": "v2.20.0",
-      "date": "2026-12-10T18:10:09Z",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
-      "snippet": "Features\n api: add claude.ai Project filtering and grouping to the usage and cost reports\n api: add deliveryhealth.traces to beta telemetry destinations\n api: add Project tag filtering and grouping to the usage and cost reports\n api: add support for Project tags in the Admin API\n Bug Fixes\n client: ",
-      "source": "api-sdk-py-releases",
-      "sourceCategory": "core",
-      "sourceName": "Anthropic SDK Python Releases",
-      "uniqueKey": "v2.20.0|api-sdk-py-releases"
-    },
-    {
-      "id": "2130750619686474144",
-      "title": "The best part of my job is to see the cool things people make with Claude. It’s inspiring. I wanted that experience in the product, which we’re releasing today.\n\nAs part of this, we’re also starting w",
-      "date": "2026-12-09T19:45:09.000Z",
-      "url": "https://x.com/felixrieseberg/status/2130750619686474144",
-      "snippet": "The best part of my job is to see the cool things people make with Claude. It’s inspiring. I wanted that experience in the product, which we’re releasing today.\n\nAs part of this, we’re also starting work on user profiles (like https://t.co/8XlxrOf27r) so you can, if you want, showcase your work.\n\nWe",
-      "source": "twitter-felixrieseberg",
-      "sourceCategory": "community",
-      "sourceName": "@felixrieseberg (Felix Rieseberg)",
-      "uniqueKey": "2130750619686474144|twitter-felixrieseberg"
     }
   ]
 }
