@@ -6,7 +6,16 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 13:18:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:28:38 GMT</lastBuildDate>
+    <item>
+      <title>v2.1.358</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
+      <guid isPermaLink="false">v2.1.358</guid>
+      <pubDate>Thu, 24 Dec 2026 03:55:01 GMT</pubDate>
+      <category>claude-code-releases</category>
+      <description>What&apos;s changed
+- Windows: Improved auto mode to check an rm in Git Bash whose target isn&apos;t written out, such as cd out &amp;&amp; rm -rf , instead of asking or refusing</description>
+    </item>
     <item>
       <title>v2.1.357</title>
       <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
@@ -507,17 +516,6 @@
       <description>What&apos;s changed
 - Added CLAUDECODERETRYWATCHDOGMAXUSAGELIMITWAITMS so unattended retry mode (CLAUDECODERETRYWATCHDOG) ends a request at a usage limit that resets too far away instead of waiting
 - Added OpenTelemetry tracing guidance to the claude-api skill, including setting up trace destinations wit</description>
-    </item>
-    <item>
-      <title>v2.1.300</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.300</link>
-      <guid isPermaLink="false">v2.1.300</guid>
-      <pubDate>Wed, 14 Oct 2026 18:24:25 GMT</pubDate>
-      <category>claude-code-releases</category>
-      <description>What&apos;s changed
-- Added virtualText to a mod&apos;s prompt decorations: text drawn in the prompt box that never enters the draft or the submitted prompt
-- Added cachecreation5mtokens and cachecreation1htokens to the OpenTelemetry apirequest event, splitting cache writes by lifetime
-- Added $.ui.view({ age</description>
     </item>
   </channel>
 </rss>
