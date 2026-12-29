@@ -5,9 +5,86 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-28T15:51:03.669Z",
+  "generated": "2026-12-29T14:42:56.941Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "b5aa19e",
+      "title": "Revert \"fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)\" (#4604)",
+      "date": "2026-12-29T00:17:44Z",
+      "url": "https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+      "snippet": "This reverts commit aa53ef14b8b27b56d504a1612e75b16efe16cbbf.",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "b5aa19e|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "aa53ef1",
+      "title": "fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)",
+      "date": "2026-12-28T22:49:21Z",
+      "url": "https://github.com/affaan-m/ECC/commit/aa53ef14b8b27b56d504a1612e75b16efe16cbbf",
+      "snippet": "* fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture  * fix(hooks): avoid false governance secret alerts and detect escaped-line tokens  * fix(hooks): exempt only complete env refs and handle control-char escapes  * fix(hooks): separate raw and ser",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "aa53ef1|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "c142035",
+      "title": "Merge pull request #4600 from haelyra/maintainer/plan-canvas-markdown-fixes",
+      "date": "2026-12-28T22:19:43Z",
+      "url": "https://github.com/affaan-m/ECC/commit/c142035b501b4168681223f6ad3417e30ea6a594",
+      "snippet": "fix(plan-canvas): preserve list items and complete link targets",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "c142035|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "5c589b6",
+      "title": "fix(gateguard): classify commands that follow a shell reserved word (#4494)",
+      "date": "2026-12-28T21:47:40Z",
+      "url": "https://github.com/affaan-m/ECC/commit/5c589b6968c23a3abbf4f08b83d0cfba54ec8bb0",
+      "snippet": "* fix(gateguard): classify commands that follow a shell reserved word  `if [ -d dist ]; then rm -rf dist; fi` splits into `then rm -rf dist`, so the classifier took `then` for the command and let the delete through. The same happened after `!`, if, elif, else, while, until, do and coproc, for every ",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "5c589b6|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "6acabc2",
+      "title": "fix(hooks): accept quote marks inside unquoted Hookify values (#4490)",
+      "date": "2026-12-28T21:15:53Z",
+      "url": "https://github.com/affaan-m/ECC/commit/6acabc299e46ac0a3df496d80a99e1463bda78df",
+      "snippet": "* fix(hooks): accept quote marks inside unquoted Hookify values  A rule file was skipped as \"unterminated quoted scalar\" when an unquoted value ended in a quote mark, and an apostrophe in a value kept the comment after it. Only a quote mark that starts the value opens a quoted one.  Co-Authored-By: ",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "6acabc2|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "e1e022e",
+      "title": "fix(plan-canvas): keep parentheses in angle-bracketed addresses",
+      "date": "2026-12-28T20:47:25Z",
+      "url": "https://github.com/affaan-m/ECC/commit/e1e022ed3b07e8f3b20e5f4f2968b3e5e0a2a050",
+      "snippet": "Co-authored-by: Jivhesh <129664601+Jivhesh@users.noreply.github.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "e1e022e|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "957202a",
+      "title": "fix(control-pane): order ancestor ecc2.toml paths root-to-leaf so closer configs win (#4547)",
+      "date": "2026-12-28T20:38:07Z",
+      "url": "https://github.com/affaan-m/ECC/commit/957202ab354defc87beb1eca755de696de8e5098",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "957202a|gh-commits-everything-claude-code"
+    },
     {
       "id": "1ac9ecb",
       "title": "feat(cli): expose mcp-inventory through ecc and publish it (#4486)",
@@ -18,6 +95,39 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "1ac9ecb|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "530faa4",
+      "title": "fix(plan-canvas): keep long gaps in link targets fast",
+      "date": "2026-12-23T15:30:08Z",
+      "url": "https://github.com/affaan-m/ECC/commit/530faa489382ede157e358dfd0f6215a19c9c708",
+      "snippet": "The address before a title could be empty, so a long run of spaces was split between the leading and the separating gap in every possible way. 80,000 spaces blocked the page for seconds.  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "530faa4|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "bd711c0",
+      "title": "fix(plan-canvas): keep images and code spans out of link addresses",
+      "date": "2026-12-23T15:02:31Z",
+      "url": "https://github.com/affaan-m/ECC/commit/bd711c09e581fbd6f5b71e0b228fb8adc5613837",
+      "snippet": "Their placeholder passed the address check and was replaced by markup inside the attribute afterwards. Such a link is now shown as its text.  A title may also hold a bracket of its own, and the text of a blocked image keeps its bold and italics.  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.co",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "bd711c0|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "5d120e4",
+      "title": "fix(plan-canvas): link to the whole address when it has brackets or a title",
+      "date": "2026-12-23T14:22:41Z",
+      "url": "https://github.com/affaan-m/ECC/commit/5d120e432ab2dbb4e8b56c839f1c9e0459b84899",
+      "snippet": "The address ended at the first \")\", so links to paths such as app/(auth)/login/page.tsx went to \"app/(auth\". A title or angle brackets around the address became part of it, and a label with a pair of square brackets was no link at all.  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "5d120e4|gh-commits-everything-claude-code"
     },
     {
       "id": "88e768f",
@@ -447,116 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "d7018b0|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "ad25611",
-      "title": "Merge remote-tracking branch 'origin/main' into fix/session-security-scan-repairs",
-      "date": "2026-12-19T09:42:28Z",
-      "url": "https://github.com/affaan-m/ECC/commit/ad2561170c44a03556c43dbe4465aeb2628cd04c",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "ad25611|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "b3f1fcd",
-      "title": "fix(hooks): reuse shared linter execution wrapper",
-      "date": "2026-12-19T09:37:14Z",
-      "url": "https://github.com/affaan-m/ECC/commit/b3f1fcd120bf78978a35024eeecf73b9865637bb",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "b3f1fcd|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "823bfb0",
-      "title": "fix(hooks): preserve existing interpreter resolution",
-      "date": "2026-12-19T09:29:10Z",
-      "url": "https://github.com/affaan-m/ECC/commit/823bfb0ba529d6b453a039367861fd428efb7485",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "823bfb0|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "d0146ae",
-      "title": "feat(verification-loop): distinguish cached test results between edits (#4364)",
-      "date": "2026-12-19T09:16:17Z",
-      "url": "https://github.com/affaan-m/ECC/commit/d0146aed24541332f6acd8c448cc9bc731b509cc",
-      "snippet": "* feat(verification-loop): distinguish cached test results between edits  * fix(verification-loop): isolate mise from checkout configuration  * docs(verification-loop): clarify local cache evidence boundaries  Keep optional cached checks local and let a fresh passing affected suite supersede stale c",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "d0146ae|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "0c710cd",
-      "title": "fix(hooks): bound Windows system-root validation",
-      "date": "2026-12-19T09:07:54Z",
-      "url": "https://github.com/affaan-m/ECC/commit/0c710cd4170167c4debe07eb67508200b5b7472e",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "0c710cd|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "4c6408f",
-      "title": "fix(hooks): resolve Windows system interpreter",
-      "date": "2026-12-19T08:59:23Z",
-      "url": "https://github.com/affaan-m/ECC/commit/4c6408fce9e4ee0c06c30fe513f9145e08eb9984",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "4c6408f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "562bd36",
-      "title": "fix(hooks): pin Windows system interpreter",
-      "date": "2026-12-19T08:41:23Z",
-      "url": "https://github.com/affaan-m/ECC/commit/562bd360ef0135b8254cce436636f516dbcdba55",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "562bd36|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "fe844e5",
-      "title": "fix(hooks): use fixed Windows command interpreter",
-      "date": "2026-12-19T08:30:11Z",
-      "url": "https://github.com/affaan-m/ECC/commit/fe844e593502ae98cc3be8a1c84a53bed4907c6e",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "fe844e5|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "b0e25d5",
-      "title": "Merge pull request #4355 from affaan-m/integrate/config-health-localization-and-session-fixes",
-      "date": "2026-12-18T11:23:25Z",
-      "url": "https://github.com/affaan-m/ECC/commit/b0e25d51328206f43155691d772f06473fc3c18d",
-      "snippet": "fix: integrate parser, localization, and session repairs",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "b0e25d5|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "1f52653",
-      "title": "docs: check the active Codex plugin cache explicitly",
-      "date": "2026-12-18T10:40:39Z",
-      "url": "https://github.com/affaan-m/ECC/commit/1f52653e9b2b971847d728b3739bf4cb4a417ddb",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "1f52653|gh-commits-everything-claude-code"
     }
   ]
 }

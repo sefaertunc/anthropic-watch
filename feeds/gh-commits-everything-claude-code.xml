@@ -6,7 +6,63 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 15:51:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:42:56 GMT</lastBuildDate>
+    <item>
+      <title>Revert &quot;fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)&quot; (#4604)</title>
+      <link>https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34</link>
+      <guid isPermaLink="false">b5aa19e</guid>
+      <pubDate>Tue, 29 Dec 2026 00:17:44 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>This reverts commit aa53ef14b8b27b56d504a1612e75b16efe16cbbf.</description>
+    </item>
+    <item>
+      <title>fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)</title>
+      <link>https://github.com/affaan-m/ECC/commit/aa53ef14b8b27b56d504a1612e75b16efe16cbbf</link>
+      <guid isPermaLink="false">aa53ef1</guid>
+      <pubDate>Mon, 28 Dec 2026 22:49:21 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture  * fix(hooks): avoid false governance secret alerts and detect escaped-line tokens  * fix(hooks): exempt only complete env refs and handle control-char escapes  * fix(hooks): separate raw and ser</description>
+    </item>
+    <item>
+      <title>Merge pull request #4600 from haelyra/maintainer/plan-canvas-markdown-fixes</title>
+      <link>https://github.com/affaan-m/ECC/commit/c142035b501b4168681223f6ad3417e30ea6a594</link>
+      <guid isPermaLink="false">c142035</guid>
+      <pubDate>Mon, 28 Dec 2026 22:19:43 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix(plan-canvas): preserve list items and complete link targets</description>
+    </item>
+    <item>
+      <title>fix(gateguard): classify commands that follow a shell reserved word (#4494)</title>
+      <link>https://github.com/affaan-m/ECC/commit/5c589b6968c23a3abbf4f08b83d0cfba54ec8bb0</link>
+      <guid isPermaLink="false">5c589b6</guid>
+      <pubDate>Mon, 28 Dec 2026 21:47:40 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(gateguard): classify commands that follow a shell reserved word  `if [ -d dist ]; then rm -rf dist; fi` splits into `then rm -rf dist`, so the classifier took `then` for the command and let the delete through. The same happened after `!`, if, elif, else, while, until, do and coproc, for every </description>
+    </item>
+    <item>
+      <title>fix(hooks): accept quote marks inside unquoted Hookify values (#4490)</title>
+      <link>https://github.com/affaan-m/ECC/commit/6acabc299e46ac0a3df496d80a99e1463bda78df</link>
+      <guid isPermaLink="false">6acabc2</guid>
+      <pubDate>Mon, 28 Dec 2026 21:15:53 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(hooks): accept quote marks inside unquoted Hookify values  A rule file was skipped as &quot;unterminated quoted scalar&quot; when an unquoted value ended in a quote mark, and an apostrophe in a value kept the comment after it. Only a quote mark that starts the value opens a quoted one.  Co-Authored-By: </description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): keep parentheses in angle-bracketed addresses</title>
+      <link>https://github.com/affaan-m/ECC/commit/e1e022ed3b07e8f3b20e5f4f2968b3e5e0a2a050</link>
+      <guid isPermaLink="false">e1e022e</guid>
+      <pubDate>Mon, 28 Dec 2026 20:47:25 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: Jivhesh &lt;129664601+Jivhesh@users.noreply.github.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(control-pane): order ancestor ecc2.toml paths root-to-leaf so closer configs win (#4547)</title>
+      <link>https://github.com/affaan-m/ECC/commit/957202ab354defc87beb1eca755de696de8e5098</link>
+      <guid isPermaLink="false">957202a</guid>
+      <pubDate>Mon, 28 Dec 2026 20:38:07 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
     <item>
       <title>feat(cli): expose mcp-inventory through ecc and publish it (#4486)</title>
       <link>https://github.com/affaan-m/ECC/commit/1ac9ecb1785281ed310d049b8561e09f8df6888e</link>
@@ -14,6 +70,30 @@
       <pubDate>Mon, 28 Dec 2026 13:19:49 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description>Co-authored-by: GhaziTrueAlpha &lt;GhaziTrueAlpha@users.noreply.github.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): keep long gaps in link targets fast</title>
+      <link>https://github.com/affaan-m/ECC/commit/530faa489382ede157e358dfd0f6215a19c9c708</link>
+      <guid isPermaLink="false">530faa4</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:08 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>The address before a title could be empty, so a long run of spaces was split between the leading and the separating gap in every possible way. 80,000 spaces blocked the page for seconds.  Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): keep images and code spans out of link addresses</title>
+      <link>https://github.com/affaan-m/ECC/commit/bd711c09e581fbd6f5b71e0b228fb8adc5613837</link>
+      <guid isPermaLink="false">bd711c0</guid>
+      <pubDate>Wed, 23 Dec 2026 15:02:31 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Their placeholder passed the address check and was replaced by markup inside the attribute afterwards. Such a link is now shown as its text.  A title may also hold a bracket of its own, and the text of a blocked image keeps its bold and italics.  Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.co</description>
+    </item>
+    <item>
+      <title>fix(plan-canvas): link to the whole address when it has brackets or a title</title>
+      <link>https://github.com/affaan-m/ECC/commit/5d120e432ab2dbb4e8b56c839f1c9e0459b84899</link>
+      <guid isPermaLink="false">5d120e4</guid>
+      <pubDate>Wed, 23 Dec 2026 14:22:41 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>The address ended at the first &quot;)&quot;, so links to paths such as app/(auth)/login/page.tsx went to &quot;app/(auth&quot;. A title or angle brackets around the address became part of it, and a label with a pair of square brackets was no link at all.  Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt;</description>
     </item>
     <item>
       <title>fix(project-detect): count Symfony as a backend for fullstack projects (#4474)</title>
@@ -324,86 +404,6 @@
       <link>https://github.com/affaan-m/ECC/commit/d7018b070e1a761f207276c904f40b3e173b12a0</link>
       <guid isPermaLink="false">d7018b0</guid>
       <pubDate>Sat, 19 Dec 2026 09:51:41 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge remote-tracking branch &apos;origin/main&apos; into fix/session-security-scan-repairs</title>
-      <link>https://github.com/affaan-m/ECC/commit/ad2561170c44a03556c43dbe4465aeb2628cd04c</link>
-      <guid isPermaLink="false">ad25611</guid>
-      <pubDate>Sat, 19 Dec 2026 09:42:28 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): reuse shared linter execution wrapper</title>
-      <link>https://github.com/affaan-m/ECC/commit/b3f1fcd120bf78978a35024eeecf73b9865637bb</link>
-      <guid isPermaLink="false">b3f1fcd</guid>
-      <pubDate>Sat, 19 Dec 2026 09:37:14 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): preserve existing interpreter resolution</title>
-      <link>https://github.com/affaan-m/ECC/commit/823bfb0ba529d6b453a039367861fd428efb7485</link>
-      <guid isPermaLink="false">823bfb0</guid>
-      <pubDate>Sat, 19 Dec 2026 09:29:10 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>feat(verification-loop): distinguish cached test results between edits (#4364)</title>
-      <link>https://github.com/affaan-m/ECC/commit/d0146aed24541332f6acd8c448cc9bc731b509cc</link>
-      <guid isPermaLink="false">d0146ae</guid>
-      <pubDate>Sat, 19 Dec 2026 09:16:17 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>* feat(verification-loop): distinguish cached test results between edits  * fix(verification-loop): isolate mise from checkout configuration  * docs(verification-loop): clarify local cache evidence boundaries  Keep optional cached checks local and let a fresh passing affected suite supersede stale c</description>
-    </item>
-    <item>
-      <title>fix(hooks): bound Windows system-root validation</title>
-      <link>https://github.com/affaan-m/ECC/commit/0c710cd4170167c4debe07eb67508200b5b7472e</link>
-      <guid isPermaLink="false">0c710cd</guid>
-      <pubDate>Sat, 19 Dec 2026 09:07:54 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): resolve Windows system interpreter</title>
-      <link>https://github.com/affaan-m/ECC/commit/4c6408fce9e4ee0c06c30fe513f9145e08eb9984</link>
-      <guid isPermaLink="false">4c6408f</guid>
-      <pubDate>Sat, 19 Dec 2026 08:59:23 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): pin Windows system interpreter</title>
-      <link>https://github.com/affaan-m/ECC/commit/562bd360ef0135b8254cce436636f516dbcdba55</link>
-      <guid isPermaLink="false">562bd36</guid>
-      <pubDate>Sat, 19 Dec 2026 08:41:23 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): use fixed Windows command interpreter</title>
-      <link>https://github.com/affaan-m/ECC/commit/fe844e593502ae98cc3be8a1c84a53bed4907c6e</link>
-      <guid isPermaLink="false">fe844e5</guid>
-      <pubDate>Sat, 19 Dec 2026 08:30:11 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4355 from affaan-m/integrate/config-health-localization-and-session-fixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/b0e25d51328206f43155691d772f06473fc3c18d</link>
-      <guid isPermaLink="false">b0e25d5</guid>
-      <pubDate>Fri, 18 Dec 2026 11:23:25 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix: integrate parser, localization, and session repairs</description>
-    </item>
-    <item>
-      <title>docs: check the active Codex plugin cache explicitly</title>
-      <link>https://github.com/affaan-m/ECC/commit/1f52653e9b2b971847d728b3739bf4cb4a417ddb</link>
-      <guid isPermaLink="false">1f52653</guid>
-      <pubDate>Fri, 18 Dec 2026 10:40:39 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description/>
     </item>
