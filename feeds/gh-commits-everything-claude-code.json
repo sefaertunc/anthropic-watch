@@ -5,9 +5,119 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2026-12-30T13:50:24.626Z",
+  "generated": "2026-12-31T14:02:11.920Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "e9d7b7f",
+      "title": "fix(opencode): read coverage-final.json in the check-coverage tool (#4567)",
+      "date": "2026-12-31T08:51:19Z",
+      "url": "https://github.com/affaan-m/ECC/commit/e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "snippet": "* fix(opencode): read coverage-final.json in the check-coverage tool  The tool only understood coverage-summary.json. For coverage-final.json, which Jest and Vitest write by default, it always reported 0% coverage.  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>  * fix(opencode): skip malfo",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "e9d7b7f|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "7e3676f",
+      "title": "docs(opencode): link to official installation instructions (#4533)",
+      "date": "2026-12-31T07:42:16Z",
+      "url": "https://github.com/affaan-m/ECC/commit/7e3676fc8a22ccf69e78c358bf08357f931130bb",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "7e3676f|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "e6e4310",
+      "title": "Merge pull request #4642 from affaan-m/maintainer/merge-pass-reliability",
+      "date": "2026-12-30T16:17:00Z",
+      "url": "https://github.com/affaan-m/ECC/commit/e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+      "snippet": "fix: integrate reviewed reliability and security repairs",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "e6e4310|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "a902459",
+      "title": "Merge remote-tracking branch 'origin/main' into maintainer/merge-pass-reliability",
+      "date": "2026-12-30T15:12:59Z",
+      "url": "https://github.com/affaan-m/ECC/commit/a90245991597cb7e178a862dbf0d380277440d96",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "a902459|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "cee9338",
+      "title": "Merge pull request #4641 from affaan-m/maintainer/hook-canvas-input-fixes",
+      "date": "2026-12-30T14:55:39Z",
+      "url": "https://github.com/affaan-m/ECC/commit/cee93380560afc2de2105d5e9f25ff724a6bad3c",
+      "snippet": "fix: preserve hook and canvas input boundaries",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "cee9338|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "7b2118b",
+      "title": "test(utils): assert shell-specific quote behavior",
+      "date": "2026-12-30T14:40:01Z",
+      "url": "https://github.com/affaan-m/ECC/commit/7b2118b8a23dc36bdf8a448795f17a48e90e0291",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "7b2118b|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "8b6ea82",
+      "title": "fix(hooks): preserve nested heredoc scan context",
+      "date": "2026-12-30T14:26:00Z",
+      "url": "https://github.com/affaan-m/ECC/commit/8b6ea82ad50430ee996343501bd9f5e33c0324e8",
+      "snippet": "Co-authored-by: xqnode <xqnode@163.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "8b6ea82|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "68322c0",
+      "title": "fix(memory-vault): skip unrelated prefixes before budget use",
+      "date": "2026-12-30T14:05:52Z",
+      "url": "https://github.com/affaan-m/ECC/commit/68322c07ca380df86dcb6c43df269f8f1be9cf05",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "68322c0|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "126ae9a",
+      "title": "fix(memory-vault): recognize JSON whitespace and Markdown JWTs",
+      "date": "2026-12-30T13:52:14Z",
+      "url": "https://github.com/affaan-m/ECC/commit/126ae9ad113850fcfe31ec1da2f63b5879783d29",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "126ae9a|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "8f52ebd",
+      "title": "fix(hooks): share heredoc body range scanning",
+      "date": "2026-12-30T13:50:14Z",
+      "url": "https://github.com/affaan-m/ECC/commit/8f52ebdc640877f1dfa8811e66af2d9d68f5f987",
+      "snippet": "Co-authored-by: xqnode <xqnode@163.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "8f52ebd|gh-commits-everything-claude-code"
+    },
     {
       "id": "20601d7",
       "title": "fix(hooks): remove deprecated MultiEdit from PreToolUse matchers (#4529)",
@@ -447,116 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "c8027a9|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "04bb16f",
-      "title": "fix: preserve credential names and password delimiters",
-      "date": "2026-12-21T11:17:27Z",
-      "url": "https://github.com/affaan-m/ECC/commit/04bb16fc501a829ddb8051734cc7a9ff5c11422a",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "04bb16f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "0626b3d",
-      "title": "Merge pull request #4400 from affaan-m/stewardship/adapter-lifecycle-fixes",
-      "date": "2026-12-20T11:43:03Z",
-      "url": "https://github.com/affaan-m/ECC/commit/0626b3df297b10e45e30ddb4e403cfa4a95ea505",
-      "snippet": "fix: integrate adapter lifecycle and documentation repairs",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "0626b3d|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "6c45ef8",
-      "title": "Merge remote-tracking branch 'origin/main' into stewardship/adapter-lifecycle-fixes",
-      "date": "2026-12-20T11:12:26Z",
-      "url": "https://github.com/affaan-m/ECC/commit/6c45ef857a11b9f284532ad22f9bf62a3d893b80",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "6c45ef8|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "831f8b4",
-      "title": "Merge pull request #4396 from affaan-m/stewardship/hook-codex-fixes",
-      "date": "2026-12-20T10:40:43Z",
-      "url": "https://github.com/affaan-m/ECC/commit/831f8b447c4e58be4561bc9f26e576a9ddd23bd8",
-      "snippet": "fix: integrate hook and Codex reliability repairs",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "831f8b4|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "f653fd6",
-      "title": "fix: reject forged legacy merge stage records",
-      "date": "2026-12-20T10:15:57Z",
-      "url": "https://github.com/affaan-m/ECC/commit/f653fd6e633e9a71b135940a471449bc3e93f5a1",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "f653fd6|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "00de521",
-      "title": "fix: bind existing skill triggers to the refreshed registry",
-      "date": "2026-12-20T09:42:23Z",
-      "url": "https://github.com/affaan-m/ECC/commit/00de521eb09ee455b08ba98ebb762fe9587625e3",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "00de521|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "502567f",
-      "title": "fix: distinguish clean legacy deletions from delete-edit conflicts",
-      "date": "2026-12-20T09:19:52Z",
-      "url": "https://github.com/affaan-m/ECC/commit/502567f2f2b91f7d72153ab583d368e7a82221a7",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "502567f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "5e0cf6a",
-      "title": "fix: keep Codex configuration out of parse diagnostics",
-      "date": "2026-12-20T09:13:15Z",
-      "url": "https://github.com/affaan-m/ECC/commit/5e0cf6ac621e1698f3d6ea68d7cb626172cd73b4",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "5e0cf6a|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "7813a5a",
-      "title": "fix: retain legacy delete-edit conflicts and isolate Git fixtures",
-      "date": "2026-12-20T09:11:50Z",
-      "url": "https://github.com/affaan-m/ECC/commit/7813a5a11c7afb9935045b327e23c6946f936dff",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "7813a5a|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "f8d46ab",
-      "title": "fix: preserve activity actions and complete config removal",
-      "date": "2026-12-20T08:57:34Z",
-      "url": "https://github.com/affaan-m/ECC/commit/f8d46abb41dcf58054eb09fbaf12ca78454c2aa0",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "f8d46ab|gh-commits-everything-claude-code"
     }
   ]
 }

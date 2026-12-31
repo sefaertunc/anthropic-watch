@@ -6,7 +6,87 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 13:50:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:02:11 GMT</lastBuildDate>
+    <item>
+      <title>fix(opencode): read coverage-final.json in the check-coverage tool (#4567)</title>
+      <link>https://github.com/affaan-m/ECC/commit/e9d7b7fea1f123b175ae11730b3ddb9af27930d9</link>
+      <guid isPermaLink="false">e9d7b7f</guid>
+      <pubDate>Thu, 31 Dec 2026 08:51:19 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(opencode): read coverage-final.json in the check-coverage tool  The tool only understood coverage-summary.json. For coverage-final.json, which Jest and Vitest write by default, it always reported 0% coverage.  Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt;  * fix(opencode): skip malfo</description>
+    </item>
+    <item>
+      <title>docs(opencode): link to official installation instructions (#4533)</title>
+      <link>https://github.com/affaan-m/ECC/commit/7e3676fc8a22ccf69e78c358bf08357f931130bb</link>
+      <guid isPermaLink="false">7e3676f</guid>
+      <pubDate>Thu, 31 Dec 2026 07:42:16 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>Merge pull request #4642 from affaan-m/maintainer/merge-pass-reliability</title>
+      <link>https://github.com/affaan-m/ECC/commit/e6e43109fa6c1226ccdfa479bb968d3fa311b21e</link>
+      <guid isPermaLink="false">e6e4310</guid>
+      <pubDate>Wed, 30 Dec 2026 16:17:00 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix: integrate reviewed reliability and security repairs</description>
+    </item>
+    <item>
+      <title>Merge remote-tracking branch &apos;origin/main&apos; into maintainer/merge-pass-reliability</title>
+      <link>https://github.com/affaan-m/ECC/commit/a90245991597cb7e178a862dbf0d380277440d96</link>
+      <guid isPermaLink="false">a902459</guid>
+      <pubDate>Wed, 30 Dec 2026 15:12:59 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>Merge pull request #4641 from affaan-m/maintainer/hook-canvas-input-fixes</title>
+      <link>https://github.com/affaan-m/ECC/commit/cee93380560afc2de2105d5e9f25ff724a6bad3c</link>
+      <guid isPermaLink="false">cee9338</guid>
+      <pubDate>Wed, 30 Dec 2026 14:55:39 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix: preserve hook and canvas input boundaries</description>
+    </item>
+    <item>
+      <title>test(utils): assert shell-specific quote behavior</title>
+      <link>https://github.com/affaan-m/ECC/commit/7b2118b8a23dc36bdf8a448795f17a48e90e0291</link>
+      <guid isPermaLink="false">7b2118b</guid>
+      <pubDate>Wed, 30 Dec 2026 14:40:01 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): preserve nested heredoc scan context</title>
+      <link>https://github.com/affaan-m/ECC/commit/8b6ea82ad50430ee996343501bd9f5e33c0324e8</link>
+      <guid isPermaLink="false">8b6ea82</guid>
+      <pubDate>Wed, 30 Dec 2026 14:26:00 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: xqnode &lt;xqnode@163.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(memory-vault): skip unrelated prefixes before budget use</title>
+      <link>https://github.com/affaan-m/ECC/commit/68322c07ca380df86dcb6c43df269f8f1be9cf05</link>
+      <guid isPermaLink="false">68322c0</guid>
+      <pubDate>Wed, 30 Dec 2026 14:05:52 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(memory-vault): recognize JSON whitespace and Markdown JWTs</title>
+      <link>https://github.com/affaan-m/ECC/commit/126ae9ad113850fcfe31ec1da2f63b5879783d29</link>
+      <guid isPermaLink="false">126ae9a</guid>
+      <pubDate>Wed, 30 Dec 2026 13:52:14 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(hooks): share heredoc body range scanning</title>
+      <link>https://github.com/affaan-m/ECC/commit/8f52ebdc640877f1dfa8811e66af2d9d68f5f987</link>
+      <guid isPermaLink="false">8f52ebd</guid>
+      <pubDate>Wed, 30 Dec 2026 13:50:14 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: xqnode &lt;xqnode@163.com&gt;</description>
+    </item>
     <item>
       <title>fix(hooks): remove deprecated MultiEdit from PreToolUse matchers (#4529)</title>
       <link>https://github.com/affaan-m/ECC/commit/20601d77d71c3a2b67ce175f622610251143ff4e</link>
@@ -324,86 +404,6 @@
       <link>https://github.com/affaan-m/ECC/commit/c8027a9054372f01019f13ea2a21a9c094f09525</link>
       <guid isPermaLink="false">c8027a9</guid>
       <pubDate>Mon, 21 Dec 2026 11:17:29 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: preserve credential names and password delimiters</title>
-      <link>https://github.com/affaan-m/ECC/commit/04bb16fc501a829ddb8051734cc7a9ff5c11422a</link>
-      <guid isPermaLink="false">04bb16f</guid>
-      <pubDate>Mon, 21 Dec 2026 11:17:27 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4400 from affaan-m/stewardship/adapter-lifecycle-fixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/0626b3df297b10e45e30ddb4e403cfa4a95ea505</link>
-      <guid isPermaLink="false">0626b3d</guid>
-      <pubDate>Sun, 20 Dec 2026 11:43:03 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix: integrate adapter lifecycle and documentation repairs</description>
-    </item>
-    <item>
-      <title>Merge remote-tracking branch &apos;origin/main&apos; into stewardship/adapter-lifecycle-fixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/6c45ef857a11b9f284532ad22f9bf62a3d893b80</link>
-      <guid isPermaLink="false">6c45ef8</guid>
-      <pubDate>Sun, 20 Dec 2026 11:12:26 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>Merge pull request #4396 from affaan-m/stewardship/hook-codex-fixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/831f8b447c4e58be4561bc9f26e576a9ddd23bd8</link>
-      <guid isPermaLink="false">831f8b4</guid>
-      <pubDate>Sun, 20 Dec 2026 10:40:43 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>fix: integrate hook and Codex reliability repairs</description>
-    </item>
-    <item>
-      <title>fix: reject forged legacy merge stage records</title>
-      <link>https://github.com/affaan-m/ECC/commit/f653fd6e633e9a71b135940a471449bc3e93f5a1</link>
-      <guid isPermaLink="false">f653fd6</guid>
-      <pubDate>Sun, 20 Dec 2026 10:15:57 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: bind existing skill triggers to the refreshed registry</title>
-      <link>https://github.com/affaan-m/ECC/commit/00de521eb09ee455b08ba98ebb762fe9587625e3</link>
-      <guid isPermaLink="false">00de521</guid>
-      <pubDate>Sun, 20 Dec 2026 09:42:23 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: distinguish clean legacy deletions from delete-edit conflicts</title>
-      <link>https://github.com/affaan-m/ECC/commit/502567f2f2b91f7d72153ab583d368e7a82221a7</link>
-      <guid isPermaLink="false">502567f</guid>
-      <pubDate>Sun, 20 Dec 2026 09:19:52 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: keep Codex configuration out of parse diagnostics</title>
-      <link>https://github.com/affaan-m/ECC/commit/5e0cf6ac621e1698f3d6ea68d7cb626172cd73b4</link>
-      <guid isPermaLink="false">5e0cf6a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:13:15 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: retain legacy delete-edit conflicts and isolate Git fixtures</title>
-      <link>https://github.com/affaan-m/ECC/commit/7813a5a11c7afb9935045b327e23c6946f936dff</link>
-      <guid isPermaLink="false">7813a5a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:11:50 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix: preserve activity actions and complete config removal</title>
-      <link>https://github.com/affaan-m/ECC/commit/f8d46abb41dcf58054eb09fbaf12ca78454c2aa0</link>
-      <guid isPermaLink="false">f8d46ab</guid>
-      <pubDate>Sun, 20 Dec 2026 08:57:34 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description/>
     </item>
