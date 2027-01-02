@@ -6,7 +6,63 @@
     <description>Monitoring Anthropic sources for changes</description>
     <generator>anthropic-watch</generator>
     <ttl>1440</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 14:41:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:14:44 GMT</lastBuildDate>
+    <item>
+      <title>Merge pull request #4590 from affaan-m/integrate-desktop-notify-markup</title>
+      <link>https://github.com/affaan-m/ECC/commit/e5e497c2be90cdb09475a470ab25b2eee4df7840</link>
+      <guid isPermaLink="false">e5e497c</guid>
+      <pubDate>Sat, 02 Jan 2027 12:16:18 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>fix(hooks): preserve text in desktop notification summaries</description>
+    </item>
+    <item>
+      <title>Merge main into integrate-desktop-notify-markup</title>
+      <link>https://github.com/affaan-m/ECC/commit/88adfc368b38850a05d61c9bb381940b2955912c</link>
+      <guid isPermaLink="false">88adfc3</guid>
+      <pubDate>Sat, 02 Jan 2027 11:42:35 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
+    <item>
+      <title>fix(worktrees): keep locked worktrees out of cleanup plans (#4686)</title>
+      <link>https://github.com/affaan-m/ECC/commit/f6d4705220ca5c11868a56792b00c6bff67ac12a</link>
+      <guid isPermaLink="false">f6d4705</guid>
+      <pubDate>Sat, 02 Jan 2027 11:13:48 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>* fix(worktrees): keep locked worktrees out of cleanup plans  * test(worktrees): count locked cleanup checks in the suite runner</description>
+    </item>
+    <item>
+      <title>fix(lib): normalize unbracketed IPv6 hosts in buildAllowedHostnames (#4682)</title>
+      <link>https://github.com/affaan-m/ECC/commit/59f89e525fb95a842ab7f2115a747b5fcc91e738</link>
+      <guid isPermaLink="false">59f89e5</guid>
+      <pubDate>Sat, 02 Jan 2027 10:38:18 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Co-authored-by: haelyra &lt;49814733+haelyra@users.noreply.github.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(orchestration): look up plan sessions by the name the orchestrator uses (#4537)</title>
+      <link>https://github.com/affaan-m/ECC/commit/69baee72db04d2efd75c63567f240263f7de2162</link>
+      <guid isPermaLink="false">69baee7</guid>
+      <pubDate>Sat, 02 Jan 2027 10:12:14 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>orchestrate-worktrees.js slugifies sessionName and falls back to the repo folder name, but orchestration-status.js used the raw value. A plan named &quot;Workflow Audit&quot; was reported missing, and a plan without a name crashed.  Co-authored-by: Claude Code &lt;noreply@anthropic.com&gt;</description>
+    </item>
+    <item>
+      <title>fix(hooks): stop the dev server from killing the user&apos;s tmux session (#4560)</title>
+      <link>https://github.com/affaan-m/ECC/commit/0c45ed811ae58b3a2bd261a70ef96908d40ddf47</link>
+      <guid isPermaLink="false">0c45ed8</guid>
+      <pubDate>Sat, 02 Jan 2027 08:50:09 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description>Before it runs `npm run dev` in tmux, the hook kills any session named after the project folder. Anyone who keeps their own session under that name lost everything running in it, including the agent when it ran there. ECC&apos;s worktree orchestrator uses the same name by default, so its workers were kil</description>
+    </item>
+    <item>
+      <title>fix(sessions): resolve saved aliases when inspecting a Claude session (#4662)</title>
+      <link>https://github.com/affaan-m/ECC/commit/b8c2d820c62b4581ee36a41ec4604bab0b64c64c</link>
+      <guid isPermaLink="false">b8c2d82</guid>
+      <pubDate>Sat, 02 Jan 2027 07:37:14 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
+    </item>
     <item>
       <title>ci: allow coverage jobs to finish (#4683)</title>
       <link>https://github.com/affaan-m/ECC/commit/d2ea884e813acaef74362f09a53f4a5d6626ecdd</link>
@@ -22,6 +78,14 @@
       <pubDate>Fri, 01 Jan 2027 12:58:44 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description>feat(context): project Claude listing and discover synced skills</description>
+    </item>
+    <item>
+      <title>Merge main into integrate-desktop-notify-markup</title>
+      <link>https://github.com/affaan-m/ECC/commit/d01cd7c5827477a4e4afc09eb1745ccd9cf3d7d1</link>
+      <guid isPermaLink="false">d01cd7c</guid>
+      <pubDate>Fri, 01 Jan 2027 11:52:23 GMT</pubDate>
+      <category>gh-commits-everything-claude-code</category>
+      <description/>
     </item>
     <item>
       <title>test(context): clean up synced fixture formatting</title>
@@ -342,70 +406,6 @@
       <pubDate>Tue, 22 Dec 2026 11:17:20 GMT</pubDate>
       <category>gh-commits-everything-claude-code</category>
       <description>fix: integrate Python, origin, and console repairs</description>
-    </item>
-    <item>
-      <title>fix(install): reject a separate .git path component</title>
-      <link>https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6</link>
-      <guid isPermaLink="false">8db6bbb</guid>
-      <pubDate>Tue, 22 Dec 2026 10:36:41 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
-    </item>
-    <item>
-      <title>feat(hooks): add opt-in hard block for destructive shell commands (#4276)</title>
-      <link>https://github.com/affaan-m/ECC/commit/c127cca04ce8719e19990557f6f38093742dd030</link>
-      <guid isPermaLink="false">c127cca</guid>
-      <pubDate>Tue, 22 Dec 2026 09:57:29 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Add explicit opt-in blocking of recognized destructive shell commands on every retry. Keep passive Bash searches available while conservatively classifying ambiguous execution contexts. Configured ripgrep searches require a leading --no-config before receiving the passive-search exemption.  Co-autho</description>
-    </item>
-    <item>
-      <title>fix(install): normalize trailing slashes after Git suffixes</title>
-      <link>https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8</link>
-      <guid isPermaLink="false">e0b639f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:34:03 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Co-authored-by: Afloat &lt;ShuffleMonkey@163.com&gt;</description>
-    </item>
-    <item>
-      <title>fix(qwen): preserve frontmatter comments and body line endings (#4067)</title>
-      <link>https://github.com/affaan-m/ECC/commit/8dd27cbe459b97b28f354ecbf0fc20be0d67b29c</link>
-      <guid isPermaLink="false">8dd27cb</guid>
-      <pubDate>Tue, 22 Dec 2026 09:22:15 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Preserve Qwen frontmatter metadata, comments and body line endings during agent conversion. Return immutable scanner states and respect YAML separation whitespace.</description>
-    </item>
-    <item>
-      <title>fix(hooks): preserve session notes when the first summary is written (#4427)</title>
-      <link>https://github.com/affaan-m/ECC/commit/292c2a2396ab88bf441be853fc5fbcd9a6ac6714</link>
-      <guid isPermaLink="false">292c2a2</guid>
-      <pubDate>Tue, 22 Dec 2026 08:18:33 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description>Preserve edited session templates and legacy handoff sections when writing the first summary. Keep completed summaries loadable when notes quote the placeholder.</description>
-    </item>
-    <item>
-      <title>fix(install): recognize explicit default ports on GitHub marketplace origins</title>
-      <link>https://github.com/affaan-m/ECC/commit/5cd2eb0292a7990a8672a62775486a533558922a</link>
-      <guid isPermaLink="false">5cd2eb0</guid>
-      <pubDate>Tue, 22 Dec 2026 05:58:58 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(hooks): warn about console.log in directories like javascripts/</title>
-      <link>https://github.com/affaan-m/ECC/commit/d1bca598cfb1fe27f7825ccc400d872c5ae18215</link>
-      <guid isPermaLink="false">d1bca59</guid>
-      <pubDate>Tue, 22 Dec 2026 04:12:15 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
-    </item>
-    <item>
-      <title>fix(project-detect): recognize escaped TOML project and dependency keys</title>
-      <link>https://github.com/affaan-m/ECC/commit/8d1889103deb9987101dd7c1082786d4f82c0e10</link>
-      <guid isPermaLink="false">8d18891</guid>
-      <pubDate>Mon, 21 Dec 2026 23:58:58 GMT</pubDate>
-      <category>gh-commits-everything-claude-code</category>
-      <description/>
     </item>
   </channel>
 </rss>

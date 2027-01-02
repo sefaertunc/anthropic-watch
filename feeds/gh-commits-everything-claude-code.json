@@ -5,9 +5,86 @@
   "home_page_url": "https://sefaertunc.github.io/anthropic-watch/",
   "generator": "anthropic-watch",
   "ttl": 1440,
-  "generated": "2027-01-01T14:41:40.780Z",
+  "generated": "2027-01-02T13:14:44.130Z",
   "itemCount": 50,
   "items": [
+    {
+      "id": "e5e497c",
+      "title": "Merge pull request #4590 from affaan-m/integrate-desktop-notify-markup",
+      "date": "2027-01-02T12:16:18Z",
+      "url": "https://github.com/affaan-m/ECC/commit/e5e497c2be90cdb09475a470ab25b2eee4df7840",
+      "snippet": "fix(hooks): preserve text in desktop notification summaries",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "e5e497c|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "88adfc3",
+      "title": "Merge main into integrate-desktop-notify-markup",
+      "date": "2027-01-02T11:42:35Z",
+      "url": "https://github.com/affaan-m/ECC/commit/88adfc368b38850a05d61c9bb381940b2955912c",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "88adfc3|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "f6d4705",
+      "title": "fix(worktrees): keep locked worktrees out of cleanup plans (#4686)",
+      "date": "2027-01-02T11:13:48Z",
+      "url": "https://github.com/affaan-m/ECC/commit/f6d4705220ca5c11868a56792b00c6bff67ac12a",
+      "snippet": "* fix(worktrees): keep locked worktrees out of cleanup plans  * test(worktrees): count locked cleanup checks in the suite runner",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "f6d4705|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "59f89e5",
+      "title": "fix(lib): normalize unbracketed IPv6 hosts in buildAllowedHostnames (#4682)",
+      "date": "2027-01-02T10:38:18Z",
+      "url": "https://github.com/affaan-m/ECC/commit/59f89e525fb95a842ab7f2115a747b5fcc91e738",
+      "snippet": "Co-authored-by: haelyra <49814733+haelyra@users.noreply.github.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "59f89e5|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "69baee7",
+      "title": "fix(orchestration): look up plan sessions by the name the orchestrator uses (#4537)",
+      "date": "2027-01-02T10:12:14Z",
+      "url": "https://github.com/affaan-m/ECC/commit/69baee72db04d2efd75c63567f240263f7de2162",
+      "snippet": "orchestrate-worktrees.js slugifies sessionName and falls back to the repo folder name, but orchestration-status.js used the raw value. A plan named \"Workflow Audit\" was reported missing, and a plan without a name crashed.  Co-authored-by: Claude Code <noreply@anthropic.com>",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "69baee7|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "0c45ed8",
+      "title": "fix(hooks): stop the dev server from killing the user's tmux session (#4560)",
+      "date": "2027-01-02T08:50:09Z",
+      "url": "https://github.com/affaan-m/ECC/commit/0c45ed811ae58b3a2bd261a70ef96908d40ddf47",
+      "snippet": "Before it runs `npm run dev` in tmux, the hook kills any session named after the project folder. Anyone who keeps their own session under that name lost everything running in it, including the agent when it ran there. ECC's worktree orchestrator uses the same name by default, so its workers were kil",
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "0c45ed8|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "b8c2d82",
+      "title": "fix(sessions): resolve saved aliases when inspecting a Claude session (#4662)",
+      "date": "2027-01-02T07:37:14Z",
+      "url": "https://github.com/affaan-m/ECC/commit/b8c2d820c62b4581ee36a41ec4604bab0b64c64c",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "b8c2d82|gh-commits-everything-claude-code"
+    },
     {
       "id": "d2ea884",
       "title": "ci: allow coverage jobs to finish (#4683)",
@@ -29,6 +106,17 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "72d0fe2|gh-commits-everything-claude-code"
+    },
+    {
+      "id": "d01cd7c",
+      "title": "Merge main into integrate-desktop-notify-markup",
+      "date": "2027-01-01T11:52:23Z",
+      "url": "https://github.com/affaan-m/ECC/commit/d01cd7c5827477a4e4afc09eb1745ccd9cf3d7d1",
+      "snippet": null,
+      "source": "gh-commits-everything-claude-code",
+      "sourceCategory": "community",
+      "sourceName": "affaan-m/everything-claude-code (community resource list)",
+      "uniqueKey": "d01cd7c|gh-commits-everything-claude-code"
     },
     {
       "id": "786797c",
@@ -469,94 +557,6 @@
       "sourceCategory": "community",
       "sourceName": "affaan-m/everything-claude-code (community resource list)",
       "uniqueKey": "40de59a|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "8db6bbb",
-      "title": "fix(install): reject a separate .git path component",
-      "date": "2026-12-22T10:36:41Z",
-      "url": "https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6",
-      "snippet": "Co-authored-by: Afloat <ShuffleMonkey@163.com>",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "8db6bbb|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "c127cca",
-      "title": "feat(hooks): add opt-in hard block for destructive shell commands (#4276)",
-      "date": "2026-12-22T09:57:29Z",
-      "url": "https://github.com/affaan-m/ECC/commit/c127cca04ce8719e19990557f6f38093742dd030",
-      "snippet": "Add explicit opt-in blocking of recognized destructive shell commands on every retry. Keep passive Bash searches available while conservatively classifying ambiguous execution contexts. Configured ripgrep searches require a leading --no-config before receiving the passive-search exemption.  Co-autho",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "c127cca|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "e0b639f",
-      "title": "fix(install): normalize trailing slashes after Git suffixes",
-      "date": "2026-12-22T09:34:03Z",
-      "url": "https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8",
-      "snippet": "Co-authored-by: Afloat <ShuffleMonkey@163.com>",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "e0b639f|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "8dd27cb",
-      "title": "fix(qwen): preserve frontmatter comments and body line endings (#4067)",
-      "date": "2026-12-22T09:22:15Z",
-      "url": "https://github.com/affaan-m/ECC/commit/8dd27cbe459b97b28f354ecbf0fc20be0d67b29c",
-      "snippet": "Preserve Qwen frontmatter metadata, comments and body line endings during agent conversion. Return immutable scanner states and respect YAML separation whitespace.",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "8dd27cb|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "292c2a2",
-      "title": "fix(hooks): preserve session notes when the first summary is written (#4427)",
-      "date": "2026-12-22T08:18:33Z",
-      "url": "https://github.com/affaan-m/ECC/commit/292c2a2396ab88bf441be853fc5fbcd9a6ac6714",
-      "snippet": "Preserve edited session templates and legacy handoff sections when writing the first summary. Keep completed summaries loadable when notes quote the placeholder.",
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "292c2a2|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "5cd2eb0",
-      "title": "fix(install): recognize explicit default ports on GitHub marketplace origins",
-      "date": "2026-12-22T05:58:58Z",
-      "url": "https://github.com/affaan-m/ECC/commit/5cd2eb0292a7990a8672a62775486a533558922a",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "5cd2eb0|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "d1bca59",
-      "title": "fix(hooks): warn about console.log in directories like javascripts/",
-      "date": "2026-12-22T04:12:15Z",
-      "url": "https://github.com/affaan-m/ECC/commit/d1bca598cfb1fe27f7825ccc400d872c5ae18215",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "d1bca59|gh-commits-everything-claude-code"
-    },
-    {
-      "id": "8d18891",
-      "title": "fix(project-detect): recognize escaped TOML project and dependency keys",
-      "date": "2026-12-21T23:58:58Z",
-      "url": "https://github.com/affaan-m/ECC/commit/8d1889103deb9987101dd7c1082786d4f82c0e10",
-      "snippet": null,
-      "source": "gh-commits-everything-claude-code",
-      "sourceCategory": "community",
-      "sourceName": "affaan-m/everything-claude-code (community resource list)",
-      "uniqueKey": "8d18891|gh-commits-everything-claude-code"
     }
   ]
 }
